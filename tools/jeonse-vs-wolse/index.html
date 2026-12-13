@@ -617,7 +617,7 @@
     /* 배지 */
     var implied = (inp.dj > inp.dw) ? (inp.rent * 12) / (inp.dj - inp.dw) * 100 : 0;
     var badges = [];
-    badges.push({ cls: 'info', text: '내 전환율 ' + fmt(r1(implied), 2) + '%' });
+    badges.push({ cls: 'info', text: '내 전환율 ' + fmt(implied, 2) + '%' });
     if (implied > LEGAL_RATE) badges.push({ cls: 'danger', text: '법정 상한 5.25% 초과' });
     if (w.rate > 0) badges.push({ cls: 'ok', text: '월세 세액공제 ' + fmt(w.rate * 100) + '%' });
     else badges.push({ cls: 'warn', text: '월세 세액공제 대상 아님' });
@@ -661,10 +661,10 @@
       '전세대출 보증료·중개수수료·이사비, 월세 인상과 보증금 상승은 반영하지 않았습니다.';
 
     /* 손익분기 전환율 */
-    el('implied-rate').textContent = inp.dj > inp.dw ? fmt(r1(implied), 2) + '%' : '—';
+    el('implied-rate').textContent = inp.dj > inp.dw ? fmt(implied, 2) + '%' : '—';
     var bep = breakEvenRate(inp, j.total);
-    el('bep-rate').textContent = bep === null ? '범위 밖' : fmt(r1(bep), 2) + '%';
-    el('legal-rate').textContent = fmt(r1(LEGAL_RATE), 2) + '%';
+    el('bep-rate').textContent = bep === null ? '범위 밖' : fmt(bep, 2) + '%';
+    el('legal-rate').textContent = fmt(LEGAL_RATE, 2) + '%';
 
     var verdict, vsub, note;
     if (inp.dj <= inp.dw) {
@@ -679,17 +679,17 @@
       var gap = implied - bep;
       if (gap < -0.05) {
         verdict = '월세가 유리';
-        vsub = '내 전환율이 손익분기보다 ' + fmt(r1(-gap), 2) + '%p 낮습니다.';
+        vsub = '내 전환율이 손익분기보다 ' + fmt(-gap, 2) + '%p 낮습니다.';
       } else if (gap > 0.05) {
         verdict = '전세가 유리';
-        vsub = '내 전환율이 손익분기보다 ' + fmt(r1(gap), 2) + '%p 높습니다.';
+        vsub = '내 전환율이 손익분기보다 ' + fmt(gap, 2) + '%p 높습니다.';
       } else {
         verdict = '거의 같음';
-        vsub = '내 전환율과 손익분기가 ' + fmt(r1(Math.abs(gap)), 2) + '%p 차이입니다.';
+        vsub = '내 전환율과 손익분기가 ' + fmt(Math.abs(gap), 2) + '%p 차이입니다.';
       }
-      note = '내 계약 전환율 ' + fmt(r1(implied), 2) + '%는 (월세 ' + fmt(inp.rent) + '만원 × 12) ÷ (전세보증금 ' +
+      note = '내 계약 전환율 ' + fmt(implied, 2) + '%는 (월세 ' + fmt(inp.rent) + '만원 × 12) ÷ (전세보증금 ' +
         fmt(inp.dj) + '만원 − 월세보증금 ' + fmt(inp.dw) + '만원)으로 계산했습니다. ' +
-        '법정 상한 ' + fmt(r1(LEGAL_RATE), 2) + '%(기준금리 ' + fmt(BASE_RATE, 2) + '% + 2%p)를 넘으면 임대인이 전환율을 낮춰야 할 수 있습니다.';
+        '법정 상한 ' + fmt(LEGAL_RATE, 2) + '%(기준금리 ' + fmt(BASE_RATE, 2) + '% + 2%p)를 넘으면 임대인이 전환율을 낮춰야 할 수 있습니다.';
     }
     el('verdict').textContent = verdict;
     el('verdict-sub').textContent = vsub;

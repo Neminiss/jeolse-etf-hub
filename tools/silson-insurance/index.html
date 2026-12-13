@@ -756,11 +756,13 @@
     var keepGain = altMin - keep10;           /* 유지가 유리할 때의 차이 */
 
     /* 상단 결과 */
-    var heroValue;
+    var heroValue, heroLabel;
     if (best.key === 'keep') {
-      heroValue = keepGain < 1 ? '세 가지 모두 비슷' : '현재 보험료 유지 · 10년 ' + fmt(r1(keepGain)) + '만원 유리';
+      heroLabel = '10년 누적 기준 · ' + GENS[inp.gen].label + ' 유지가 유리';
+      heroValue = keepGain < 1 ? '거의 같음' : fmt(r1(keepGain)) + '만원 유리';
     } else {
-      heroValue = saving < 1 ? '세 가지 모두 비슷' : best.name + ' · 10년 ' + fmt(r1(saving)) + '만원 절감';
+      heroLabel = '10년 누적 기준 · ' + best.name + '이 유리';
+      heroValue = saving < 1 ? '거의 같음' : fmt(r1(saving)) + '만원 절감';
     }
     el('hero-value').textContent = heroValue;
 
@@ -775,7 +777,7 @@
       heroSub = '1년차 총비용 ' + fmt(r1(best.rows[0].total)) + '만원 → 10년차 ' + fmt(r1(best.rows[9].total)) + '만원 (연령·물가 반영)';
     }
     el('hero-sub').textContent = heroSub;
-    el('hero-label').textContent = '10년 누적 기준 유리한 선택 (입력값 기준)';
+    el('hero-label').textContent = heroLabel;
 
     /* 배지 */
     var badges = [];
