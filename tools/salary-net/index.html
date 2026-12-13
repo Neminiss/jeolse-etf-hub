@@ -703,7 +703,7 @@
     if (inp.meal > 20) badges.push({ cls: 'warn', text: '식대 20만원 초과분 과세' });
     if (r.child > 0) badges.push({ cls: 'ok', text: '자녀세액공제 ' + man(r.child) });
     if (inp.deps > 1) badges.push({ cls: 'ok', text: '부양가족 ' + inp.deps + '명 공제' });
-    if (r.effective >= 0.2) badges.push({ cls: 'danger', text: '실효 공제율 20% 이상' });
+    if (r.effective >= 0.25) badges.push({ cls: 'danger', text: '실효 공제율 25% 이상' });
     var bh = '';
     for (var i = 0; i < badges.length; i++) bh += '<span class="badge ' + badges[i].cls + '">' + badges[i].text + '</span>';
     el('salary-badges').innerHTML = bh;
