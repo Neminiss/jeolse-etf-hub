@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026·2027 절세 계산기 | RIA 양도세·ISA·배당소득세·건보료 한 번에</title>
+<meta name="description" content="RIA(국내시장복귀계좌) 양도세 감면, ISA vs 일반계좌 세후 수익, 배당·이자 금융소득 2,000만원 종합과세와 건보료 1,000만원 기준까지 3가지 계산기로 1분 만에 확인하세요. 2026년 세법 기준, 설치 없이 무료.">
+<meta name="keywords" content="RIA 국내시장복귀계좌, 양도소득세 계산기, ISA 계산기, 배당소득세, 금융소득종합과세, 건강보험료 피부양자, 절세 계산기, 2026 세법">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2026·2027 절세 계산기 | RIA·ISA·배당소득세·건보료">
+<meta property="og:description" content="RIA 양도세 감면액, ISA 세후 수익률, 금융소득 종합과세·건보료 기준선을 3가지 계산기로 즉시 확인. 2026년 세법 기준 참고용.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/">
+<!-- og:image: 배포 후 1200×630 이미지를 올리고 아래 주석을 해제하세요.
+<meta property="og:image" content="https://neminiss.github.io/jeolse-etf-hub/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+-->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026·2027 절세 계산기 | RIA·ISA·배당소득세·건보료">
+<meta name="twitter:description" content="RIA 양도세 감면, ISA 세후 수익률, 금융소득 종합과세·건보료 기준선을 무료로 계산하세요.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+<!--
+  Google AdSense 연결 방법
+  1) https://adsense.google.com 에서 사이트를 추가하고 심사를 요청합니다.
+  2) 승인되면 아래 스크립트의 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꿉니다.
+  3) 본문의 <aside class="ad-slot"> 안쪽 주석 위치에 광고 단위 코드를 넣습니다.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/#app",
+      "name": "2026·2027 절세 계산기 허브 (RIA·ISA·배당소득세·건보료)",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "RIA(국내시장복귀계좌) 양도소득세 감면, ISA와 일반계좌의 세후 수익률 비교, 배당·이자 금융소득 종합과세 및 건강보험료 기준선을 계산하는 무료 웹 도구입니다.",
+      "featureList": [
+        "RIA 국내시장복귀계좌 양도세 절세 계산 (기간별 공제율·조정비율 반영)",
+        "ISA vs 일반계좌 세후 수익률 비교 (200만/400만원 비과세, 9.9% 분리과세)",
+        "금융소득 2,000만원 종합과세·건보료 1,000만원 기준 체크"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/#website",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/",
+      "name": "절세ETF허브",
+      "inLanguage": "ko-KR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "RIA 국내시장복귀계좌란 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2025년 12월 23일 이전에 보유하던 해외주식을 RIA 계좌로 옮겨 2026년 12월 31일까지 매도하고, 매도대금을 원화로 환전해 1년간 국내 상장주식·국내주식형 펀드(ETF 포함)·예탁금으로 운용하면 해외주식 양도소득세를 매도 시기에 따라 최대 100% 공제해 주는 제도입니다. 1인 합산 납입(매도) 한도는 5,000만원입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "RIA 공제율은 매도 시기에 따라 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "해외주식 매도 결제일을 기준으로 2026년 1월 1일~5월 31일 매도는 양도소득금액의 100%, 6월 1일~7월 31일은 80%, 8월 1일~12월 31일은 50%를 공제합니다. 계좌 개설일이 아니라 매도 결제일이 기준입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "다른 계좌에서 해외주식이나 해외 ETF를 사면 RIA 혜택이 줄어드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "줄어듭니다. RIA 외 계좌(연금계좌·ISA 포함)에서 해외주식, 국내상장 해외투자 ETF·ETN, 해외주식형 펀드를 순매수하면 조정비율 = 1 - (RIA 외 순매수금액 ÷ RIA 내 매도금액)이 적용됩니다. 금액은 기간별 공제율(100/80/50%)을 곱해 계산하며, 순매수금액이 매도금액보다 크면 공제가 0이 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ISA 비과세 한도와 세율은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ISA는 계좌 내 순이익 기준으로 일반형 200만원, 서민형·농어민형 400만원까지 비과세하고 초과분에는 9.9%(지방소득세 포함) 분리과세합니다. 분리과세이므로 금융소득종합과세에 합산되지 않습니다. 납입한도는 연 2,000만원, 총 1억원이고 의무가입기간은 3년입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "금융소득이 2,000만원을 넘으면 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이자·배당 합계가 연 2,000만원을 넘으면 초과분이 다른 소득과 합산되어 6~45% 기본세율로 종합과세됩니다. 원천징수된 15.4%는 기납부세액으로 차감됩니다. 건강보험은 별도로 이자·배당 1,000만원을 기준으로 삼습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "건강보험료와 피부양자 기준은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "지역가입자는 이자·배당이 연 1,000만원을 넘으면 초과분이 아니라 금액 전액이 보험료 소득에 반영됩니다(2026년 보험료율 7.19%, 장기요양 0.9448%). 직장가입자의 피부양자는 연간 합산소득 2,000만원을 넘으면 자격을 잃고, 재산세 과세표준이 5억4,000만원을 넘으면 소득 기준이 1,000만원으로 낮아지며 9억원을 넘으면 소득과 관계없이 탈락합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>
+  // 첫 페인트 전에 저장된 테마를 적용해 깜빡임을 막습니다.
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersLight ? 'light' : 'dark'));
+    } catch (e) { /* 저장소 접근이 막혀 있으면 기본 다크 유지 */ }
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#calculators">계산기로 바로 가기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="절세ETF허브 홈">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="30" height="30" rx="9" fill="url(#bg)"></rect>
+        <path d="M8 21.5 13 15l4 3.2 6.5-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <circle cx="23.5" cy="10.2" r="1.9" fill="#6ee7b7"></circle>
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#0f766e"></stop>
+            <stop offset="1" stop-color="#1d4ed8"></stop>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="#calculators">계산기</a>
+      <a href="#guide">절세 가이드</a>
+      <a href="#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 세법 기준 · 무료 · 설치 없음</p>
+      <h1>2026·2027 절세 계산기<br><span class="grad">RIA · ISA · 배당소득세 · 건보료</span></h1>
+      <p class="lead">
+        해외주식을 팔아 국내로 돌아오면 세금이 얼마나 줄까요? ISA와 일반계좌는 3년 뒤 얼마나 차이 날까요?
+        배당을 조금 더 받으면 건보료가 얼마나 오를까요? 세 가지 계산기로 숫자부터 확인하세요.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">RIA 최대 <strong>100%</strong> 공제</span>
+        <span class="chip" role="listitem">ISA <strong>400만원</strong> 비과세</span>
+        <span class="chip" role="listitem">금융소득 <strong>2,000만원</strong> 종합과세</span>
+        <span class="chip" role="listitem">건보료 <strong>1,000만원</strong> 기준</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calculators">계산 시작하기</a>
+        <a class="btn btn-ghost" href="#guide">2026년 달라진 점 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 세액·보험료는 개인 상황과 신고 내용에 따라 달라질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- 상단 광고 슬롯 -->
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calculators">
+    <div class="section-head">
+      <h2>3가지 절세 계산기</h2>
+      <p>탭을 눌러 바꾸면 입력값은 그대로 유지되고, 숫자를 넣는 즉시 결과가 갱신됩니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="tabs" role="tablist" aria-label="절세 계산기 선택">
+        <button class="tab is-active" id="tab-ria" type="button" role="tab" aria-selected="true" aria-controls="panel-ria" data-tab="ria">
+          <span class="tab-no">①</span> RIA 양도세 절세
+        </button>
+        <button class="tab" id="tab-isa" type="button" role="tab" aria-selected="false" aria-controls="panel-isa" data-tab="isa" tabindex="-1">
+          <span class="tab-no">②</span> ISA vs 일반계좌
+        </button>
+        <button class="tab" id="tab-health" type="button" role="tab" aria-selected="false" aria-controls="panel-health" data-tab="health" tabindex="-1">
+          <span class="tab-no">③</span> 금융소득·건보료
+        </button>
+      </div>
+
+      <!-- ===================== ① RIA ===================== -->
+      <div class="panel is-active" id="panel-ria" role="tabpanel" aria-labelledby="tab-ria" tabindex="0">
+        <div class="panel-head">
+          <h3>RIA(국내시장복귀계좌) 양도세 절세 계산기</h3>
+          <p>2025년 12월 23일 이전 보유 해외주식을 RIA로 옮겨 2026년에 매도할 때, 매도 시기별 공제율과 타 계좌 해외상품 순매수에 따른 조정비율을 반영해 예상 감면세액을 계산합니다.</p>
+        </div>
+
+        <div class="calc-grid">
+          <form class="inputs" id="form-ria" novalidate>
+            <div class="field">
+              <label for="ria-sales">RIA 계좌에서 매도한 해외주식 금액</label>
+              <div class="input-wrap">
+                <input id="ria-sales" type="number" inputmode="numeric" min="0" step="100" value="5000">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">매도 결제일 기준 금액. 1인 합산 납입한도는 5,000만원입니다.</p>
+            </div>
+
+            <div class="field">
+              <label for="ria-gain">양도차익(양도소득금액)</label>
+              <div class="input-wrap">
+                <input id="ria-gain" type="number" inputmode="numeric" min="0" step="10" value="1500">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">매도금액 − 취득금액 − 필요경비. 연간 모든 해외주식 손익을 통산한 금액을 넣고, 손실이면 0으로 두세요.</p>
+            </div>
+
+            <div class="field">
+              <label for="ria-period">매도 시기 (결제일 기준)</label>
+              <div class="input-wrap">
+                <select id="ria-period">
+                  <option value="0" selected>2026년 1~5월 · 공제 100%</option>
+                  <option value="1">2026년 6~7월 · 공제 80%</option>
+                  <option value="2">2026년 8~12월 · 공제 50%</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="switch">
+              <input type="checkbox" id="ria-split">
+              <span>기간별로 나눠 매도했어요 (상세 입력)</span>
+            </label>
+
+            <div class="split-fields hidden" id="ria-split-fields">
+              <div class="split-row split-head" aria-hidden="true">
+                <span>기간 (공제율)</span><span>매도금액</span><span>양도차익</span>
+              </div>
+              <div class="split-row">
+                <label for="ria-sales-0">1~5월 <em>100%</em></label>
+                <div class="input-wrap sm"><input id="ria-sales-0" type="number" min="0" step="100" value="0"><span class="unit">만원</span></div>
+                <div class="input-wrap sm"><input id="ria-gain-0" type="number" min="0" step="10" value="0"><span class="unit">만원</span></div>
+              </div>
+              <div class="split-row">
+                <label for="ria-sales-1">6~7월 <em>80%</em></label>
+                <div class="input-wrap sm"><input id="ria-sales-1" type="number" min="0" step="100" value="0"><span class="unit">만원</span></div>
+                <div class="input-wrap sm"><input id="ria-gain-1" type="number" min="0" step="10" value="0"><span class="unit">만원</span></div>
+              </div>
+              <div class="split-row">
+                <label for="ria-sales-2">8~12월 <em>50%</em></label>
+                <div class="input-wrap sm"><input id="ria-sales-2" type="number" min="0" step="100" value="0"><span class="unit">만원</span></div>
+                <div class="input-wrap sm"><input id="ria-gain-2" type="number" min="0" step="10" value="0"><span class="unit">만원</span></div>
+              </div>
+              <p class="hint">여러 날에 나눠 매도했다면 기간별로 입력하세요. 매도금액·순매수금액에 각 기간의 공제율 가중치가 곱해집니다.</p>
+            </div>
+
+            <label class="switch">
+              <input type="checkbox" id="ria-net-toggle">
+              <span>다른 계좌에서 해외주식·해외 ETF를 순매수했어요</span>
+            </label>
+
+            <div class="net-fields hidden" id="ria-net-fields">
+              <div class="field">
+                <label for="ria-net">RIA 외 계좌 해외상품 순매수금액</label>
+                <div class="input-wrap">
+                  <input id="ria-net" type="number" inputmode="numeric" step="10" value="0">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">연금계좌·ISA 포함 모든 계좌의 해외주식, 국내상장 해외 ETF·ETN, 해외주식형 펀드 순매수. 순매도면 음수로 입력하세요.</p>
+              </div>
+              <div class="field">
+                <label for="ria-net-period">순매수 시기</label>
+                <div class="input-wrap">
+                  <select id="ria-net-period">
+                    <option value="0" selected>2026년 1~5월 · 가중치 100%</option>
+                    <option value="1">2026년 6~7월 · 가중치 80%</option>
+                    <option value="2">2026년 8~12월 · 가중치 50%</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-ghost btn-sm" type="button" id="reset-ria">초기화</button>
+              <span class="instant-note">입력 즉시 자동 계산</span>
+            </div>
+          </form>
+
+          <div class="outputs" id="out-ria" aria-live="polite">
+            <div class="result-hero">
+              <span class="result-label">예상 절세액</span>
+              <strong class="result-value" id="ria-saved">—</strong>
+              <span class="result-sub" id="ria-saved-sub"></span>
+            </div>
+            <div class="bars" id="ria-bars"></div>
+            <div class="badges" id="ria-badges"></div>
+            <div class="table-scroll">
+              <table class="detail-table">
+                <caption class="sr-only">RIA 양도세 계산 상세</caption>
+                <tbody id="ria-table"></tbody>
+              </table>
+            </div>
+            <p class="note" id="ria-note"></p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h4>RIA 자주 묻는 질문</h4>
+          <details>
+            <summary>RIA 국내시장복귀계좌란 무엇인가요?</summary>
+            <div class="faq-body">
+              <p>2025년 12월 23일 이전에 보유하던 해외주식을 RIA 계좌로 옮겨 2026년 12월 31일까지 매도하고, 매도대금을 원화로 환전해 1년간 국내 상장주식·국내주식형 펀드(ETF 포함)·예탁금으로 운용하면 해외주식 양도소득세를 공제받는 제도입니다(조세특례제한법 제91조의26). 1인 합산 납입(매도) 한도는 5,000만원이고, 증권사별 1인 1계좌를 만들 수 있습니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>공제율은 왜 매도 시기마다 다른가요?</summary>
+            <div class="faq-body">
+              <p>국내시장 복귀 시기를 앞당기도록 유도하기 위해 매도 결제일 기준으로 차등 적용합니다. 2026년 1월 1일~5월 31일 매도는 양도소득금액의 100%, 6월 1일~7월 31일은 80%, 8월 1일~12월 31일은 50%입니다. 계좌 개설일이나 해외주식 입고일이 아니라 <strong>매도 결제일</strong>이 기준입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>다른 계좌에서 해외주식·해외 ETF를 사면 혜택이 줄어드나요?</summary>
+            <div class="faq-body">
+              <p>줄어듭니다. RIA 외 계좌(연금계좌·ISA 포함)에서 해외주식, 국내상장 해외투자 ETF·ETN, 해외주식형 펀드를 순매수하면 <strong>조정비율 = 1 − (RIA 외 순매수금액 ÷ RIA 내 매도금액)</strong>이 적용됩니다. 두 금액 모두 기간별 공제율(100/80/50%)을 곱해 계산하며, 순매수금액이 매도금액보다 크면 조정비율이 0이 되어 공제가 사라집니다. RIA 개설 전 2026년 중 매수분도 포함됩니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>1년 안에 돈을 인출하면 어떻게 되나요?</summary>
+            <div class="faq-body">
+              <p>납입일부터 1년 안에 납입금을 인출하면 감면이 전부 취소되고, 공제받은 세액을 인출일이 속한 달의 말일부터 2개월 이내에 이자상당가산액과 함께 납부해야 합니다. 사망, 천재지변, 3개월 이상 입원·요양이 필요한 질병 등 부득이한 사유는 예외입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>양도소득세는 어떤 순서로 계산하나요?</summary>
+            <div class="faq-body">
+              <p>(연간 양도소득금액 − 기본공제 250만원 − RIA 공제액) × 22%입니다. 22%는 소득세 20%와 지방소득세 2%를 합한 해외주식 단일세율입니다. RIA 공제액은 기본공제를 빼기 전 양도소득금액을 기준으로 먼저 계산한 뒤 마지막에 차감합니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>2027년에도 RIA 혜택이 있나요?</summary>
+            <div class="faq-body">
+              <p>현행 법은 2026년 12월 31일까지 양도분에만 적용되는 한시 제도입니다. 2027년 이후 적용 여부는 국회에서 연장·폐지를 정해야 하므로, 신규 계좌 개설 전에 증권사 공지와 법령 개정 내용을 확인하세요.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ===================== ② ISA ===================== -->
+      <div class="panel" id="panel-isa" role="tabpanel" aria-labelledby="tab-isa" tabindex="0" hidden>
+        <div class="panel-head">
+          <h3>ISA vs 일반계좌 세후 수익률 비교기</h3>
+          <p>같은 원금·수익률이라도 계좌에 따라 3년 뒤 손에 쥐는 금액이 달라집니다. 비과세 한도(200만/400만원)와 9.9% 분리과세, 일반계좌 15.4% 과세를 나란히 비교합니다.</p>
+        </div>
+
+        <div class="calc-grid">
+          <form class="inputs" id="form-isa" novalidate>
+            <div class="field">
+              <label for="isa-principal">총 투자원금</label>
+              <div class="input-wrap">
+                <input id="isa-principal" type="number" inputmode="numeric" min="0" step="100" value="5000">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">ISA는 연 2,000만원, 총 1억원까지 납입할 수 있습니다.</p>
+            </div>
+
+            <div class="field">
+              <label for="isa-rate">예상 연 수익률 (배당 포함)</label>
+              <div class="input-wrap">
+                <input id="isa-rate" type="number" inputmode="decimal" min="-100" max="100" step="0.1" value="6">
+                <span class="unit">%</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="isa-years">투자기간</label>
+              <div class="input-wrap">
+                <select id="isa-years">
+                  <option value="1">1년</option>
+                  <option value="3">3년 (의무가입)</option>
+                  <option value="5" selected>5년</option>
+                  <option value="10">10년</option>
+                  <option value="20">20년</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="isa-type">적용 비과세 한도</label>
+              <div class="input-wrap">
+                <select id="isa-type">
+                  <option value="200" selected>일반형 · 200만원</option>
+                  <option value="400">서민형·농어민형 · 400만원</option>
+                </select>
+              </div>
+              <p class="hint">서민형은 총급여 5,000만원 또는 종합소득 3,800만원 이하가 대상입니다.</p>
+            </div>
+
+            <div class="field">
+              <label for="isa-taxable">과세대상 수익 비중</label>
+              <div class="input-wrap">
+                <input id="isa-taxable" type="number" inputmode="numeric" min="0" max="100" step="5" value="100">
+                <span class="unit">%</span>
+              </div>
+              <p class="hint">배당·이자·ETF·펀드 수익은 과세, 국내 상장주식 매매차익은 비과세입니다. 배당형 ETF만 담으면 100%로 두세요.</p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-ghost btn-sm" type="button" id="reset-isa">초기화</button>
+              <span class="instant-note">만기 일괄 과세 가정</span>
+            </div>
+          </form>
+
+          <div class="outputs" id="out-isa" aria-live="polite">
+            <div class="result-hero">
+              <span class="result-label" id="isa-hero-label">세후 수익 (일반형 ISA)</span>
+              <strong class="result-value" id="isa-after">—</strong>
+              <span class="result-sub" id="isa-sub"></span>
+            </div>
+            <div class="bars" id="isa-bars"></div>
+            <div class="badges" id="isa-badges"></div>
+            <div class="table-scroll">
+              <table class="detail-table wide">
+                <caption class="sr-only">ISA와 일반계좌 세후 수익 비교</caption>
+                <thead>
+                  <tr><th scope="col">구분</th><th scope="col">ISA 일반형</th><th scope="col">ISA 서민형</th><th scope="col">일반계좌</th></tr>
+                </thead>
+                <tbody id="isa-table"></tbody>
+              </table>
+            </div>
+            <p class="note" id="isa-note"></p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h4>ISA 자주 묻는 질문</h4>
+          <details>
+            <summary>ISA 비과세 한도와 세율은 어떻게 되나요?</summary>
+            <div class="faq-body">
+              <p>계좌 안에서 발생한 순이익(손익통산 후)을 기준으로 일반형은 200만원, 서민형·농어민형은 400만원까지 비과세하고, 초과분은 9.9%(지방소득세 포함)로 분리과세합니다. 분리과세이므로 금융소득종합과세에 합산되지 않습니다. 납입한도는 연 2,000만원·총 1억원, 의무가입기간은 3년입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>ISA 한도가 4,000만원·비과세 500만원으로 늘어났다던데요?</summary>
+            <div class="faq-body">
+              <p>확대 개편안은 여러 차례 논의됐지만 2026년 12월 현재 법에 반영되지 않았습니다. 현행 기준(연 2,000만원·총 1억원, 비과세 200만/400만원)이 그대로 적용되며, 2026년 세제개편안의 생산적금융 ISA 등은 국회 심사 중인 사항입니다. 가입한 금융사 앱에 표시된 내 계좌의 한도가 기준입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>3년을 못 채우고 해지하면 세금이 추징되나요?</summary>
+            <div class="faq-body">
+              <p>의무가입기간 3년을 채우지 못하면 그동안 받은 비과세·9.9% 분리과세 혜택이 사라지고, 과세대상 수익에 일반 세율(15.4%)이 적용되어 감면받은 세금이 추징될 수 있습니다. 납입원금 범위 안에서의 중도인출은 가능하지만, 인출한 금액만큼 한도는 다시 생기지 않습니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>ISA 만기 후 연금계좌로 옮기면 무엇이 좋나요?</summary>
+            <div class="faq-body">
+              <p>만기일부터 60일 이내에 만기자금을 연금저축·IRP로 이전하면 이전 금액의 10%, 최대 300만원까지 세액공제 대상 납입한도가 늘어납니다. 노후 자금으로 이어갈 생각이라면 만기 전에 이전 계획을 세워 두는 편이 좋습니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>일반계좌와 실제 차이는 얼마나 되나요?</summary>
+            <div class="faq-body">
+              <p>일반계좌에서는 이자·배당·ETF 분배금·펀드 이익에 15.4%가 붙고, 국내 상장주식 매매차익은 비과세입니다. ISA는 같은 과세대상 수익을 200만/400만원까지 비과세하고 초과분만 9.9%로 과세하며, 계좌 안 손익통산이 됩니다. 다만 국내주식 매매차익만 있는 경우 절세 효과는 크지 않습니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>ISA에 담을 수 없는 상품이 있나요?</summary>
+            <div class="faq-body">
+              <p>운용 방식에 따라 다릅니다. 중개형은 국내 상장주식·ETF·펀드·채권 등을 직접 담을 수 있지만, 신탁형·일임형은 국내 상장주식 직접 매매가 되지 않습니다. 해외 상장주식을 직접 담을 수는 없고, 국내 상장 해외형 ETF는 담을 수 있습니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ===================== ③ 금융소득·건보료 ===================== -->
+      <div class="panel" id="panel-health" role="tabpanel" aria-labelledby="tab-health" tabindex="0" hidden>
+        <div class="panel-head">
+          <h3>배당·이자 금융소득 &amp; 건보료 체크기</h3>
+          <p>세금은 2,000만원, 건보료는 1,000만원, 피부양자는 합산 2,000만원. 세 개의 문턱을 한 번에 확인하고, 넘었을 때 달라지는 부담을 가늠해 보세요.</p>
+        </div>
+
+        <div class="calc-grid">
+          <form class="inputs" id="form-health" novalidate>
+            <div class="field">
+              <label for="hc-interest">연간 이자소득</label>
+              <div class="input-wrap">
+                <input id="hc-interest" type="number" inputmode="numeric" min="0" step="10" value="400">
+                <span class="unit">만원</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="hc-dividend">연간 배당소득</label>
+              <div class="input-wrap">
+                <input id="hc-dividend" type="number" inputmode="numeric" min="0" step="10" value="700">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">국내·해외 배당, ETF 분배금, 펀드 분배금을 합산해 입력하세요.</p>
+            </div>
+
+            <div class="field">
+              <label for="hc-other">금융소득 외 연간 소득</label>
+              <div class="input-wrap">
+                <input id="hc-other" type="number" inputmode="numeric" min="0" step="100" value="0">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">근로·사업·공적연금 소득. 피부양자 합산소득 판정에만 사용합니다.</p>
+            </div>
+
+            <div class="field">
+              <label for="hc-type">가입자 유형</label>
+              <div class="input-wrap">
+                <select id="hc-type">
+                  <option value="region" selected>지역가입자</option>
+                  <option value="dependent">직장가입자 피부양자</option>
+                  <option value="worker">직장가입자 (월급 외 소득)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="hc-property">재산세 과세표준 (선택)</label>
+              <div class="input-wrap">
+                <input id="hc-property" type="number" inputmode="decimal" min="0" step="0.1" value="0">
+                <span class="unit">억원</span>
+              </div>
+              <p class="hint">피부양자 재산 요건 확인용. 주택은 공시가격의 약 60% 수준이며, 모르면 0으로 두세요.</p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-ghost btn-sm" type="button" id="reset-health">초기화</button>
+              <span class="instant-note">2026년 보험료율 7.19%</span>
+            </div>
+          </form>
+
+          <div class="outputs" id="out-health" aria-live="polite">
+            <div class="result-hero">
+              <span class="result-label" id="hc-hero-label">건강보험료 월 추가 부담</span>
+              <strong class="result-value" id="hc-hero-value">—</strong>
+              <span class="result-sub" id="hc-hero-sub"></span>
+            </div>
+
+            <div class="meters" id="hc-meters">
+              <div class="meter">
+                <div class="meter-head"><span>금융소득 합계 <em>종합과세 2,000만원</em></span><span id="hc-meter-fin-val">—</span></div>
+                <div class="meter-track"><div class="meter-fill" id="hc-meter-fin-fill"></div><span class="meter-mark" style="left:50%"></span></div>
+              </div>
+              <div class="meter">
+                <div class="meter-head"><span>건보료 반영 기준 <em>1,000만원</em></span><span id="hc-meter-hi-val">—</span></div>
+                <div class="meter-track"><div class="meter-fill" id="hc-meter-hi-fill"></div><span class="meter-mark" style="left:100%"></span></div>
+              </div>
+              <div class="meter">
+                <div class="meter-head"><span>피부양자 합산소득 <em>2,000만원</em></span><span id="hc-meter-dep-val">—</span></div>
+                <div class="meter-track"><div class="meter-fill" id="hc-meter-dep-fill"></div><span class="meter-mark" style="left:100%"></span></div>
+              </div>
+            </div>
+
+            <div class="badges" id="hc-badges"></div>
+            <div class="table-scroll">
+              <table class="detail-table">
+                <caption class="sr-only">금융소득·건보료 계산 상세</caption>
+                <tbody id="hc-table"></tbody>
+              </table>
+            </div>
+            <p class="note" id="hc-note"></p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <h4>금융소득·건강보험료 자주 묻는 질문</h4>
+          <details>
+            <summary>금융소득 2,000만원을 넘으면 세금은 어떻게 달라지나요?</summary>
+            <div class="faq-body">
+              <p>이자·배당 합계가 연 2,000만원을 넘으면 <strong>초과분</strong>이 다른 종합소득과 합산되어 6~45% 기본세율로 과세됩니다. 이미 원천징수된 15.4%는 기납부세액으로 빼고, 배당소득에는 배당세액공제가 적용됩니다. 2,000만원 이하이면 15.4% 원천징수로 종결됩니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>건보료는 왜 1,000만원이 기준인가요?</summary>
+            <div class="faq-body">
+              <p>건강보험은 이자·배당이 연 1,000만원을 넘으면 <strong>초과분이 아니라 금액 전액</strong>을 소득으로 반영합니다. 999만원은 반영되지 않지만 1,001만원이면 1,001만원 전부가 보험료 산정에 들어갑니다. 2026년 보험료율은 7.19%, 장기요양보험료율은 0.9448%입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>피부양자 자격은 언제 잃나요?</summary>
+            <div class="faq-body">
+              <p>연간 합산소득이 2,000만원을 넘으면 자격을 잃고 지역가입자로 전환됩니다. 금융소득은 1,000만원을 넘을 때 전액 합산됩니다. 재산세 과세표준이 5억4,000만원을 넘고 9억원 이하이면 소득 기준이 1,000만원으로 낮아지고, 9억원을 넘으면 소득과 관계없이 탈락합니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>ISA 수익도 건보료에 반영되나요?</summary>
+            <div class="faq-body">
+              <p>비과세 요건을 갖춘 ISA 수익은 건강보험료 산정 소득에서 제외됩니다. 일반계좌의 이자·배당은 1,000만원 기준에 포함되므로, 배당을 늘릴 때는 ISA 안에서 굴리는 것이 건보료 측면에서 유리할 수 있습니다. 다만 제도 해석은 바뀔 수 있어 공단 안내를 확인하세요.</p>
+            </div>
+          </details>
+          <details>
+            <summary>고배당기업 배당 분리과세는 무엇인가요?</summary>
+            <div class="faq-body">
+              <p>2026년 1월 1일 이후 지급되는 배당부터, 요건을 갖춘 고배당 상장법인의 현금배당은 다른 소득과 합산하지 않고 14%·20%·25%·30%의 4단계 누진세율로 분리과세할 수 있습니다(지방소득세 별도, 2028년 귀속분까지). 자동 적용이 아니라 다음 해 5월 종합소득세 신고 때 분리과세신청서를 내야 합니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>직장가입자인데 월급 외 소득이 있으면요?</summary>
+            <div class="faq-body">
+              <p>보수 외 소득이 연 2,000만원을 넘으면 초과분을 12로 나눈 금액에 7.19%를 곱한 소득월액보험료가 건강보험료에 더해집니다. 이자·배당도 보수 외 소득에 포함되며, 연말정산이 아니라 다음 해 11월 보험료부터 반영됩니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 중단 광고 슬롯 -->
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯 (모바일 300×250, PC 728×90 권장).</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>2026년 절세, 무엇이 달라졌나</h2>
+      <p>계산기 숫자를 읽기 전에 알아 두면 좋은 4가지입니다. 2026년 12월 13일 기준 법령·공단 안내를 확인해 정리했습니다.</p>
+    </div>
+
+    <article class="prose">
+      <h3>1. RIA(국내시장복귀계좌) — 해외주식 팔아 국내로 오면 양도세 최대 100% 공제</h3>
+      <p>2025년 12월 23일 이전에 보유하던 해외주식을 RIA 계좌로 옮겨 2026년 12월 31일까지 매도하면, 매도 결제일이 빠를수록 양도소득세를 많이 돌려받습니다. 1~5월 매도는 양도소득금액의 100%, 6~7월 80%, 8~12월 50%를 공제합니다. 매도대금은 원화로 환전해 1년간 국내 상장주식·국내주식형 펀드(ETF 포함)·예탁금으로 운용해야 하며, 중간에 원금을 빼면 혜택이 전부 취소됩니다. 1인 합산 한도는 5,000만원입니다.</p>
+      <p>주의할 점은 <strong>조정비율</strong>입니다. RIA가 아닌 다른 계좌(연금계좌·ISA 포함)에서 해외주식이나 국내상장 해외 ETF를 순매수하면, 그 금액에 비례해 공제액이 줄어듭니다. 국내로 복귀한다면서 다른 계좌로 해외 투자를 늘리면 혜택이 상쇄되는 구조입니다.</p>
+
+      <h3>2. ISA — 한도 확대는 아직, 현행 200만/400만원 비과세 유지</h3>
+      <p>ISA는 계좌 안 순이익을 일반형 200만원, 서민형·농어민형 400만원까지 비과세하고 초과분을 9.9%로 분리과세합니다. 납입한도는 연 2,000만원·총 1억원, 의무가입기간은 3년입니다. 2026년에 연 4,000만원·비과세 500만원으로 늘리는 개편안이 거론됐지만 법에 반영되지 않았고, 정부안의 생산적금융 ISA는 국회 심사 중입니다. 검색에서 보이는 확대 수치는 시행 여부를 먼저 확인해야 합니다.</p>
+      <p>ISA의 진짜 가치는 세율 차이(15.4% → 9.9%)보다 <strong>손익통산</strong>과 <strong>금융소득종합과세 제외</strong>에 있습니다. 배당·이자 수익이 연 2,000만원을 넘길 것 같다면 ISA 안에서 굴리는 것이 세금과 건보료 모두에 유리할 수 있습니다.</p>
+
+      <h3>3. 배당소득 — 고배당기업 분리과세 14~30% 신설</h3>
+      <p>2026년 1월 1일 이후 지급되는 배당부터, 배당성향 40% 이상(또는 25% 이상이면서 배당 10% 이상 증가)인 고배당 상장법인의 현금배당은 종합과세 대신 14·20·25·30% 4단계 분리과세를 선택할 수 있습니다. 자동 적용이 아니므로 다음 해 5월 신고 때 신청해야 하며, 2028년 귀속 배당까지 한시 적용됩니다. 건보료 반영 여부는 아직 확정되지 않아 공단 안내를 확인해야 합니다.</p>
+
+      <h3>4. 건강보험 — 1,000만원과 2,000만원, 두 개의 문턱</h3>
+      <p>세금의 금융소득종합과세 기준은 2,000만원, 건보료의 금융소득 반영 기준은 1,000만원입니다. 지역가입자는 이자·배당이 1,000만원을 넘으면 전액이 보험료 소득에 더해지고, 피부양자는 합산소득 2,000만원을 넘으면 자격을 잃습니다. 2026년 건강보험료율은 7.19%, 장기요양보험료율은 0.9448%입니다. 배당을 20만원 더 받으려다 연간 보험료가 80만원 넘게 늘어나는 구간이 실제로 존재합니다.</p>
+
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>2026년 절세·건보료 기준 한눈에 보기</caption>
+          <thead>
+            <tr><th scope="col">구분</th><th scope="col">기준</th><th scope="col">넘으면</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>RIA 양도세 공제</td><td>2025.12.23 보유 해외주식, 한도 5,000만원</td><td>매도 시기별 100/80/50% 공제</td></tr>
+            <tr><td>해외주식 양도세</td><td>연 250만원 기본공제</td><td>초과분 × 22%</td></tr>
+            <tr><td>ISA 비과세</td><td>일반형 200만 / 서민형 400만원</td><td>초과분 9.9% 분리과세</td></tr>
+            <tr><td>금융소득종합과세</td><td>이자·배당 연 2,000만원</td><td>초과분 다른 소득과 합산, 6~45%</td></tr>
+            <tr><td>건보료 소득 반영</td><td>이자·배당 연 1,000만원</td><td>전액 반영, 7.19% + 장기요양</td></tr>
+            <tr><td>피부양자 자격</td><td>합산소득 2,000만원</td><td>지역가입자 전환</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">근거: 조세특례제한법 제91조의26·제91조의18·제104조의27, 소득세법 제94조·제103조·제104조, 국민건강보험법 시행규칙 별표 1의2, 국민건강보험공단 2026년 보험료율 안내. 세법은 개정될 수 있으므로 신고·가입 전 최신 법령과 금융사 안내를 확인하세요.</p>
+    </article>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>계좌를 고르기 전에 수수료와 상품 구성을 비교해 보세요. 2026년 기준 ISA·RIA 개설 조건과 배당형 ETF 보수를 정리했습니다.</p>
+    <!-- 제휴 링크: data-affiliate 값에 맞춰 href="#"을 실제 제휴 URL로 교체하세요. -->
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="#" rel="sponsored nofollow noopener" data-affiliate="broker-1">
+        <span class="tool-tag">증권사 비교</span>
+        <h3>ISA·RIA 계좌 수수료 비교</h3>
+        <p>중개형 ISA와 RIA를 함께 운영하는 증권사의 계좌 개설 조건과 온라인 수수료를 비교합니다.</p>
+        <span class="tool-cta">비교 보기 →</span>
+      </a>
+      <a class="tool-card" href="#" rel="sponsored nofollow noopener" data-affiliate="etf-list">
+        <span class="tool-tag">ETF 정보</span>
+        <h3>배당형 ETF 총보수 정리</h3>
+        <p>분배금·총보수·추적오차를 기준으로 국내 상장 배당형 ETF를 정리한 목록입니다.</p>
+        <span class="tool-cta">목록 보기 →</span>
+      </a>
+      <a class="tool-card" href="#" rel="sponsored nofollow noopener" data-affiliate="book-1">
+        <span class="tool-tag">재테크 도서</span>
+        <h3>절세·배당 투자 입문서 3권</h3>
+        <p>ISA·연금계좌·배당소득 과세를 처음부터 설명하는 책을 골라 소개합니다.</p>
+        <span class="tool-cta">책 보기 →</span>
+      </a>
+    </div>
+    <p class="affiliate-disclosure">이 페이지의 일부 링크는 제휴 링크로, 가입·구매 시 운영자에게 소정의 수수료가 지급될 수 있습니다. 상품 추천은 정보 제공 목적이며 투자 권유가 아닙니다. 수수료가 결과에 영향을 주지 않습니다.</p>
+  </section>
+
+  <!-- 하단 광고 슬롯 -->
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 금액은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+      <!-- 배포 전 문의 이메일을 넣으세요. 예: <li>문의: contact@내도메인</li> -->
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="#calculators">계산기</a>
+      <a href="#guide">절세 가이드</a>
+      <a href="#tools">제휴·도구</a>
+      <a href="#privacy">개인정보·쿠키</a>
+    </nav>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 단순 추정으로, 세무·법률·투자 자문이 아닙니다. 실제 세액과 보험료는 개인의 소득·재산·거래 내역과 법령 해석에 따라 달라질 수 있습니다. 신고·가입 전 국세청, 국민건강보험공단, 금융회사 또는 세무 전문가에게 확인하세요.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script src="app.js"></script>
+</body>
+</html>

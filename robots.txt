@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# 이미지 검색 노출 허용
+User-agent: Googlebot-Image
+Allow: /
+
+# AdSense 크롤러
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://neminiss.github.io/jeolse-etf-hub/sitemap.xml
