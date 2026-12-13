@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대환대출 손익분기 계산기 | 주담대·전세 갈아타기 + 스트레스 DSR 한도 (2026)</title>
+<meta name="description" content="기존 대출 잔액·금리·남은 기간과 대환 금리·중도상환수수료·부대비용을 넣으면 월 상환액 차이, 총 이자 절감액, 손익분기 개월 수, 순이익을 바로 계산합니다. 2026년 하반기 스트레스 DSR 가산금리(수도권 3.0%·지방 0.75%)를 반영한 간이 한도 시뮬레이터 포함. 무료·설치 없음.">
+<meta name="keywords" content="대환대출 계산기, 주담대 갈아타기, 전세대출 대환, 손익분기, 중도상환수수료, 스트레스 DSR, DSR 한도 계산, 2026 주담대 금리, 대출 이자 절감">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="대환대출 손익분기 계산기 | 주담대·전세 갈아타기 (2026)">
+<meta property="og:description" content="중도상환수수료와 부대비용을 넣으면 몇 개월 만에 본전인지 바로 나옵니다. 스트레스 DSR 한도까지 한 페이지에서 확인하세요.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="대환대출 손익분기 계산기 | 주담대·전세 갈아타기 (2026)">
+<meta name="twitter:description" content="월 상환액 차이·총 이자 절감·손익분기 개월·순이익 즉시 계산. 2026년 스트레스 DSR 반영.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+
+<!--
+  Google AdSense 연결 방법
+  1) https://adsense.google.com 에서 사이트를 추가하고 심사를 요청합니다.
+  2) 승인되면 아래 스크립트의 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꿉니다.
+  3) 본문의 <aside class="ad-slot"> 안쪽 주석 위치에 광고 단위 코드를 넣습니다.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/#app",
+      "name": "대환대출 손익분기·스트레스 DSR 한도 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "LoanCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "기존 대출 잔액·금리·남은 기간과 대환 금리·중도상환수수료·부대비용을 입력하면 월 상환액 차이, 총 이자 절감액, 손익분기 개월 수, 순이익을 계산합니다. 2026년 하반기 스트레스 DSR 가산금리를 반영한 간이 DSR 한도 시뮬레이터를 함께 제공합니다.",
+      "featureList": [
+        "주담대·전세대출 대환 손익분기 개월 수와 순이익 계산",
+        "중도상환수수료·인지세·국민주택채권 할인·말소비용 반영",
+        "원리금균등·원금균등 상환 방식별 비교",
+        "2026년 하반기 스트레스 DSR(수도권 3.0%·지방 0.75%) 간이 한도 계산",
+        "DSR 40%·50% 규제별 최대 대출 가능 금액 역산"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "대환대출 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "대환 손익분기 개월 수는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "중도상환수수료와 부대비용을 합한 총비용을, 대환 후 매달 줄어드는 상환액으로 나눈 값입니다. 예를 들어 총비용이 420만원이고 월 상환액이 11만 6,500원 줄면 약 37개월 만에 본전을 회수합니다. 남은 대출 기간이 손익분기보다 짧으면 대환해도 이득이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "중도상환수수료는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "은행권 주택담보대출은 통상 최대 1.2~1.4% 수준이고, 대출 실행 후 3년 동안 매달 조금씩 줄어 3년이 지나면 0이 되는 3년 슬라이딩 방식이 일반적입니다. 실제 요율은 금융회사와 상품, 대출 경과 기간에 따라 다르므로 대출 약정서나 은행 앱의 상환 예정 금액으로 확인해야 합니다. 이 계산기는 입력한 요율로 계산합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "스트레스 DSR이 무엇이고 2026년 가산금리는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "스트레스 DSR은 대출 한도를 계산할 때 실제 금리에 미래 금리 상승 가능성을 더해 보수적으로 심사하는 제도입니다. 2026년 하반기 기준으로 수도권·규제지역 주택담보대출에는 스트레스금리 3.0%를 100% 적용하고, 지방 주택담보대출에는 1.5%를 50% 적용해 실효 0.75%(2026년 12월 31일까지 유예), 그 밖의 대출에는 1.5%를 적용합니다. 신용대출은 총 잔액이 1억원을 초과할 때만 적용됩니다. 실제 이자에는 가산금리가 붙지 않고 한도 계산에만 쓰입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주담대 금리가 5%에 가까운데 지금 갈아타도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 10월 신규 취급 기준 예금은행 주택담보대출 평균금리는 연 4.98%, 전세자금대출은 4.63%로 2012년 3월 이후 가장 높은 수준입니다. 금리가 높을수록 기존 대출과의 차이가 커져 대환이 유리해질 수 있습니다. 다만 금리차가 0.3~0.5%포인트 이상이고, 손익분기 개월이 남은 기간의 절반 이내이거나 2~3년 안에 회수되는 경우에 검토하는 것이 일반적입니다. 우대금리 조건과 고정·변동 여부를 함께 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전세대출도 갈아탈 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가능하지만 주담대와 절차가 다릅니다. 보증기관(주택도시보증공사·한국주택금융공사·서울보증보험) 보증을 새로 받거나 변경해야 하고 보증료가 추가될 수 있습니다. 전세대출은 DSR 산정 방식이 주담대와 달라 이 계산기의 DSR 결과를 그대로 적용하기 어렵습니다. 이사 예정이거나 계약 갱신 시점에 맞춰 비교하는 편이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대환 절차와 걸리는 기간은 얼마나 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "신규 금융회사 심사·승인 → 신규 대출 실행 및 기존 대출 상환 → 기존 근저당권 말소와 신규 근저당권 설정 순서로 진행되며, 보통 1~3주 걸립니다. 이 기간에 인지세(대출금 1억~10억 15만원, 은행과 50% 부담), 국민주택채권 매입·할인 비용(채권최고액의 1%, 즉시매도 할인 부담), 기존 근저당 말소 비용이 발생합니다. 등록면허세와 설정 법무사 비용은 약관에 따라 은행이 부담하는 경우가 많지만 계약서로 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "원금균등과 원리금균등은 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원리금균등은 매달 내는 총액이 같고 초기에는 이자 비중이 큽니다. 원금균등은 매달 갚는 원금이 같아 초기 상환액이 많지만 총이자는 적습니다. 같은 금리·기간이라면 원금균등의 총이자가 더 적고, 초기 현금 흐름은 원리금균등이 편합니다. 이 계산기의 원금균등 월 상환액은 기간 전체의 평균값으로 표시합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .form-group{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .group-title{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  .group-desc{margin:-4px 0 0;color:var(--muted);font-size:.76rem;line-height:1.5}
+  .field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .summary-table td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .summary-table th.amt{text-align:right}
+  .summary-table tr.is-key th,.summary-table tr.is-key td{background:var(--surface-2);font-weight:800;color:var(--text)}
+  .summary-table tr.is-total th,.summary-table tr.is-total td{border-top:2px solid var(--line-strong);font-weight:800;color:var(--text)}
+  .inline-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .check-list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:16px}
+  .check-card{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow-sm)}
+  .check-card h3{margin:0 0 6px;font-size:.95rem;font-weight:800}
+  .check-card p{margin:0;color:var(--muted);font-size:.83rem;line-height:1.65}
+  .rate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+  .rate-card{padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .rate-card span{display:block;color:var(--muted);font-size:.75rem;font-weight:700}
+  .rate-card strong{display:block;margin-top:4px;font-size:1.35rem;font-variant-numeric:tabular-nums}
+  .rate-card em{display:block;margin-top:2px;font-style:normal;color:var(--muted);font-size:.72rem}
+  .meter-wrap{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+  .meter-head{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--text-soft);font-weight:700}
+  .meter-track{position:relative;height:10px;margin-top:8px;border-radius:999px;background:var(--surface-3)}
+  .meter-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#10b981,#34d399);transition:width .35s ease}
+  .meter-fill.over{background:linear-gradient(90deg,#f59e0b,#f87171)}
+  .meter-mark{position:absolute;top:-4px;width:2px;height:18px;background:var(--text-soft);border-radius:2px}
+  .meter-scale{display:flex;justify-content:space-between;margin-top:6px;color:var(--muted);font-size:.72rem}
+  @media (max-width:520px){.field-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgloan)"></rect>
+        <path d="M9 21.5V10.5h3.2l3.3 6.6 3.3-6.6H22v11h-2.6v-7l-2.8 5.4h-2.2L11.6 14.5v7Z" fill="#fff"></path>
+        <defs><linearGradient id="bgloan" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../year-end-tax/">연말정산</a>
+      <a href="./" aria-current="page">대환대출</a>
+      <a href="../../#calculators">절세 계산기</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 12월 기준 금리 · 무료 · 설치 없음</p>
+      <h1>대출 갈아타기<br><span class="grad">손익분기 · 스트레스 DSR 한도</span></h1>
+      <p class="lead">
+        금리를 0.7%포인트 낮추면 매달 얼마가 줄고, 중도상환수수료와 부대비용은 몇 개월 만에 회수할까요?
+        기존 대출과 대환 조건을 넣으면 본전 시점과 순이익을 바로 계산합니다. 스트레스 DSR 한도도 함께 확인하세요.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">주담대 평균 <strong>4.98%</strong></span>
+        <span class="chip" role="listitem">전세대출 <strong>4.63%</strong></span>
+        <span class="chip" role="listitem">중도상환수수료 <strong>1.2%</strong></span>
+        <span class="chip" role="listitem">스트레스 DSR <strong>3.0%p</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">손익분기 계산하기</a>
+        <a class="btn btn-ghost" href="#dsr">DSR 한도 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 금리·수수료·심사 결과는 금융회사와 개인 조건에 따라 달라집니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>대환대출 손익분기 계산기</h2>
+      <p>왼쪽에 기존 대출과 대환 조건을 넣으면 오른쪽에서 월 상환액 차이와 본전 시점이 즉시 계산됩니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>대출 조건 입력</h3>
+        <p>금액은 만원 단위입니다. 부대비용은 ‘자동 추정’을 누르면 국민주택채권 할인·인지세·말소비용 기준으로 채워집니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="loan-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 기존 대출</h3>
+            <div class="field">
+              <label for="balance">대출 잔액</label>
+              <div class="input-wrap">
+                <input id="balance" type="number" inputmode="numeric" min="0" step="100" value="30000">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">현재 남은 원금. 3억원이면 30,000으로 입력합니다.</p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="oldRate">기존 금리 (연)</label>
+                <div class="input-wrap">
+                  <input id="oldRate" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="4.98">
+                  <span class="unit">%</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="oldMonths">남은 기간</label>
+                <div class="input-wrap">
+                  <input id="oldMonths" type="number" inputmode="numeric" min="1" max="600" step="1" value="300">
+                  <span class="unit">개월</span>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="method">상환 방식</label>
+              <div class="input-wrap">
+                <select id="method">
+                  <option value="equalPayment" selected>원리금균등분할 (매달 같은 금액)</option>
+                  <option value="equalPrincipal">원금균등분할 (원금 고정, 이자 감소)</option>
+                </select>
+              </div>
+              <p class="hint">원금균등은 기간 전체의 평균 월 상환액으로 비교합니다.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 대환 조건</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="newRate">대환 금리 (연)</label>
+                <div class="input-wrap">
+                  <input id="newRate" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="4.30">
+                  <span class="unit">%</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="newMonths">대환 기간</label>
+                <div class="input-wrap">
+                  <input id="newMonths" type="number" inputmode="numeric" min="1" max="600" step="1" value="300">
+                  <span class="unit">개월</span>
+                </div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="feeRate">중도상환수수료율</label>
+                <div class="input-wrap">
+                  <input id="feeRate" type="number" inputmode="decimal" min="0" max="5" step="0.01" value="1.2">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">통상 최대 1.2~1.4%, 3년 슬라이딩. 3년 경과 시 0%.</p>
+              </div>
+              <div class="field">
+                <label for="extraCost">부대비용</label>
+                <div class="input-wrap">
+                  <input id="extraCost" type="number" inputmode="numeric" min="0" step="1" value="60">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">인지세·채권 할인·말소비용 등</p>
+              </div>
+            </div>
+            <div class="inline-actions">
+              <button class="btn btn-ghost btn-sm" type="button" id="est-cost-btn">부대비용 자동 추정</button>
+              <span class="hint">채권최고액 120%, 채권 할인율 10% 가정</span>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-loan-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="loan-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="loan-label">만기까지 순이익</span>
+            <strong class="result-value" id="loan-value">—</strong>
+            <span class="result-sub" id="loan-sub"></span>
+          </div>
+
+          <div class="badges" id="loan-badges"></div>
+
+          <div class="bars" id="loan-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>대환 손익 계산 내역 (단위: 원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액</th></tr></thead>
+              <tbody id="loan-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="loan-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="dsr">
+    <div class="section-head">
+      <h2>스트레스 DSR 간이 한도 계산기</h2>
+      <p>대환 후 내 소득으로 신규 대출이 가능한지 확인하세요. 금리·기간·상환 방식은 위 계산기의 대환 조건을 그대로 사용합니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>소득·기타 대출 입력</h3>
+        <p>2026년 하반기 행정지도 기준입니다. 2027년 1월 이후 지방 주담대 기준은 바뀔 수 있어 지역 선택으로 조정할 수 있습니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="dsr-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 소득과 기타 대출</h3>
+            <div class="field">
+              <label for="income">연소득</label>
+              <div class="input-wrap">
+                <input id="income" type="number" inputmode="numeric" min="1" step="100" value="8000">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">근로소득이면 총급여, 사업소득이면 소득금액 기준. DSR은 세전 소득으로 계산합니다.</p>
+            </div>
+            <div class="field">
+              <label for="otherAnnual">기타 대출 연간 원리금 (대환 대상 제외)</label>
+              <div class="input-wrap">
+                <input id="otherAnnual" type="number" inputmode="numeric" min="0" step="10" value="0">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">신용대출·카드론 등 다른 대출의 연간 원리금 합계. 없으면 0.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 신규 대출과 규제</h3>
+            <div class="field">
+              <label for="dsrLoan">신규(대환) 대출 금액</label>
+              <div class="input-wrap">
+                <input id="dsrLoan" type="number" inputmode="numeric" min="0" step="100" value="30000">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">대환하려는 금액. 기존 대출을 모두 상환하는 경우 잔액과 같습니다.</p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="dsrLimit">DSR 규제 한도</label>
+                <div class="input-wrap">
+                  <input id="dsrLimit" type="number" inputmode="decimal" min="1" max="100" step="1" value="40">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">은행권 40%, 2금융권 50%</p>
+              </div>
+              <div class="field">
+                <label for="region">지역·담보 유형</label>
+                <div class="input-wrap">
+                  <select id="region">
+                    <option value="capital" selected>수도권·규제지역 주담대 (3.0%p)</option>
+                    <option value="local">지방 주담대 (1.5%p × 50% = 0.75%p)</option>
+                    <option value="other">기타·신용대출 (1.5%p)</option>
+                    <option value="custom">직접 입력</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="field hidden" id="custom-wrap" style="display:none">
+              <label for="customAddon">스트레스 가산금리 (직접)</label>
+              <div class="input-wrap">
+                <input id="customAddon" type="number" inputmode="decimal" min="0" max="10" step="0.05" value="3">
+                <span class="unit">%p</span>
+              </div>
+            </div>
+            <p class="hint">지방 주담대 0.75%p는 2026년 12월 31일까지 적용되는 3단계 유예 기준입니다. 신용대출은 총 잔액 1억원 초과 시만 스트레스 금리가 붙습니다.</p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-dsr-btn">초기화</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="dsr-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label">스트레스 DSR (신규 대출 포함)</span>
+            <strong class="result-value" id="dsr-value">—</strong>
+            <span class="result-sub" id="dsr-sub"></span>
+          </div>
+
+          <div class="meter-wrap">
+            <div class="meter-head"><span>DSR / 규제 한도</span><span id="dsr-ratio">—</span></div>
+            <div class="meter-track"><div class="meter-fill" id="dsr-fill"></div><div class="meter-mark" id="dsr-mark" style="left:40%"></div></div>
+            <div class="meter-scale"><span>0%</span><span id="dsr-scale-limit">40%</span><span>100%</span></div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>DSR 계산 내역 (단위: 만원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액</th></tr></thead>
+              <tbody id="dsr-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="dsr-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell" id="check">
+    <div class="section-head">
+      <h2>대환 전에 확인할 4가지</h2>
+      <p>금리만 보고 결정하면 비용을 놓치기 쉽습니다. 아래 순서대로 확인하세요.</p>
+    </div>
+    <div class="check-list">
+      <article class="check-card">
+        <h3>① 실제 적용 금리 확인</h3>
+        <p>광고 금리는 우대금리를 모두 충족했을 때의 최저금리인 경우가 많습니다. 급여이체·카드 실적·자동이체 조건과 우대 유지 기간을 확인하고, 조건을 못 지키면 금리가 얼마나 오르는지 물어보세요.</p>
+      </article>
+      <article class="check-card">
+        <h3>② 중도상환수수료 계산</h3>
+        <p>기존 대출을 중도 상환할 때 남은 원금에 수수료율을 곱합니다. 3년 슬라이딩이면 경과 기간에 따라 요율이 줄어듭니다. 은행 앱에서 ‘중도상환 예상 금액’을 조회하면 정확한 금액을 볼 수 있습니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>③ 부대비용까지 포함</h3>
+        <p>인지세(1억~10억 15만원, 은행과 절반), 국민주택채권 매입 후 즉시매도 할인, 기존 근저당 말소 비용이 발생합니다. 설정 등록면허세·법무사 비용은 약관에 따라 부담 주체가 다릅니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>④ DSR과 신용점수</h3>
+        <p>대환 심사에서도 DSR 40%(은행권)를 봅니다. 신규 대출 실행 직후 기존 대출이 상환되므로 총부채는 같지만, 심사 시점에는 두 대출이 함께 잡힐 수 있습니다. 단기간 여러 곳에 신청하면 신용점수에 불리할 수 있어 한두 곳으로 좁히세요.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="shell guide" id="basis">
+    <div class="section-head">
+      <h2>2026년 12월 금리와 비용 기준</h2>
+      <p>한국은행·금융위원회가 2026년 12월에 발표한 자료를 기준으로 정리했습니다.</p>
+    </div>
+
+    <div class="prose">
+      <div class="rate-grid">
+        <div class="rate-card"><span>주담대 평균 (신규)</span><strong>4.98%</strong><em>2026년 10월 · 2012년 3월 이후 최고</em></div>
+        <div class="rate-card"><span>전세자금대출 평균</span><strong>4.63%</strong><em>2026년 10월</em></div>
+        <div class="rate-card"><span>일반신용대출 평균</span><strong>6.43%</strong><em>2026년 10월</em></div>
+        <div class="rate-card"><span>한국은행 기준금리</span><strong>3.25%</strong><em>2026년 11월 26일 인상</em></div>
+      </div>
+      <p class="source-note">출처: 한국은행 「2026년 10월 금융기관 가중평균금리」, 한국은행 기준금리 공시(2026.11.26). 금리는 매달 바뀌므로 실제 조건은 금융회사에서 확인하세요.</p>
+
+      <h3>1. 중도상환수수료</h3>
+      <p>은행권 주택담보대출의 중도상환수수료는 통상 최대 1.2~1.4%이고, 대출 실행일부터 3년 동안 매달 조금씩 줄어드는 3년 슬라이딩 방식이 일반적입니다. 3년이 지나면 수수료가 0이 됩니다. 상품별로 요율과 슬라이딩 기간이 다르므로 약정서의 ‘중도상환수수료율’과 경과 기간을 확인해야 합니다. 이 계산기는 입력한 요율을 남은 원금에 곱해 계산합니다.</p>
+
+      <h3>2. 대환 때 발생하는 부대비용</h3>
+      <div class="table-wrap">
+        <table class="summary-table">
+          <thead><tr><th scope="col">항목</th><th scope="col">기준</th><th scope="col">부담</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">인지세 (대출약정서)</th><td>5천만원 이하 비과세, 5천만~1억 7만원, 1억~10억 15만원, 10억 초과 35만원</td><td>은행과 50%씩</td></tr>
+            <tr><th scope="row">국민주택채권</th><td>채권최고액(설정금액)의 1%, 2천만원 이상. 즉시매도 할인율만큼 실부담</td><td>차주</td></tr>
+            <tr><th scope="row">등록면허세·지방교육세</th><td>채권최고액의 0.2% + 그 20%</td><td>약관에 따라 은행 부담이 일반적</td></tr>
+            <tr><th scope="row">설정 법무사 비용</th><td>견적별 상이(통상 20~40만원)</td><td>약관에 따라 은행 부담이 일반적</td></tr>
+            <tr><th scope="row">기존 근저당 말소</th><td>법무사 15~20만원 + 등기신청수수료</td><td>차주</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">‘부대비용 자동 추정’은 채권최고액을 잔액의 120%, 국민주택채권 할인율을 10%로 가정하고 인지세 절반과 말소비용을 더합니다. 설정비를 차주가 부담하는 약관이라면 30~100만원을 더 넣으세요.</p>
+
+      <h3>3. 스트레스 DSR (2026년 하반기 기준)</h3>
+      <div class="table-wrap">
+        <table class="summary-table">
+          <thead><tr><th scope="col">구분</th><th scope="col">스트레스금리</th><th scope="col">적용비율</th><th scope="col">실효 가산</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">수도권·규제지역 주담대</th><td>3.0%</td><td>100%</td><td>3.0%p</td></tr>
+            <tr><th scope="row">지방 주담대 (규제지역 제외)</th><td>1.5%</td><td>50%</td><td>0.75%p</td></tr>
+            <tr><th scope="row">기타 대출·신용대출</th><td>1.5%</td><td>100%</td><td>1.5%p</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">출처: 금융위원회 「3단계 스트레스 DSR 행정지도 변경시행」(2026.6.30), 금융위 보도자료(2025.5.20). 지방 주담대 50% 유예는 2026년 12월 31일까지이며, 이후 기준은 개정 고시에 따라 달라질 수 있습니다. 신용대출은 총 잔액 1억원 초과 시만 적용되고, 만기 5년 이상 고정금리는 스트레스 금리가 면제됩니다.</p>
+
+      <h3>4. DSR 한도</h3>
+      <p>총부채원리금상환비율(DSR)은 모든 대출의 연간 원리금 상환액을 연소득으로 나눈 값입니다. 은행권은 40%, 2금융권은 50%가 적용됩니다. 스트레스 DSR은 이 계산에서 실제 금리 대신 ‘실제 금리 + 스트레스 가산금리’를 써서 한도를 보수적으로 산정합니다. 실제 이자에는 가산금리가 붙지 않습니다.</p>
+      <p class="source-note">근거: 금융위원회 가계부채 관리 방안 및 스트레스 DSR 행정지도, 은행연합회 안내. 계산 결과는 간이 추정이며 금융회사 심사 결과와 다를 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>대환대출과 스트레스 DSR에 대해 가장 많이 묻는 7가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>대환 손익분기 개월 수는 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>중도상환수수료와 부대비용을 합한 총비용을, 대환 후 매달 줄어드는 상환액으로 나눈 값입니다. 예를 들어 총비용이 420만원이고 월 상환액이 11만 6,500원 줄면 약 37개월 만에 본전을 회수합니다. <strong>남은 대출 기간이 손익분기보다 짧으면 대환해도 이득이 없습니다.</strong></p></div>
+      </details>
+      <details>
+        <summary>중도상환수수료는 얼마인가요?</summary>
+        <div class="faq-body"><p>은행권 주택담보대출은 통상 최대 1.2~1.4% 수준이고, 대출 실행 후 3년 동안 매달 조금씩 줄어 3년이 지나면 0이 되는 3년 슬라이딩 방식이 일반적입니다. 실제 요율은 금융회사와 상품, 대출 경과 기간에 따라 다르므로 대출 약정서나 은행 앱의 상환 예정 금액으로 확인해야 합니다. 이 계산기는 입력한 요율로 계산합니다.</p></div>
+      </details>
+      <details>
+        <summary>스트레스 DSR이 무엇이고 2026년 가산금리는 얼마인가요?</summary>
+        <div class="faq-body"><p>스트레스 DSR은 대출 한도를 계산할 때 실제 금리에 미래 금리 상승 가능성을 더해 보수적으로 심사하는 제도입니다. 2026년 하반기 기준으로 수도권·규제지역 주택담보대출에는 스트레스금리 3.0%를 100% 적용하고, 지방 주택담보대출에는 1.5%를 50% 적용해 실효 0.75%(2026년 12월 31일까지 유예), 그 밖의 대출에는 1.5%를 적용합니다. 신용대출은 총 잔액이 1억원을 초과할 때만 적용됩니다. 실제 이자에는 가산금리가 붙지 않고 한도 계산에만 쓰입니다.</p></div>
+      </details>
+      <details>
+        <summary>주담대 금리가 5%에 가까운데 지금 갈아타도 되나요?</summary>
+        <div class="faq-body"><p>2026년 10월 신규 취급 기준 예금은행 주택담보대출 평균금리는 연 4.98%, 전세자금대출은 4.63%로 2012년 3월 이후 가장 높은 수준입니다. 금리가 높을수록 기존 대출과의 차이가 커져 대환이 유리해질 수 있습니다. 다만 금리차가 0.3~0.5%포인트 이상이고, 손익분기 개월이 남은 기간의 절반 이내이거나 2~3년 안에 회수되는 경우에 검토하는 것이 일반적입니다. 우대금리 조건과 고정·변동 여부를 함께 확인하세요.</p></div>
+      </details>
+      <details>
+        <summary>전세대출도 갈아탈 수 있나요?</summary>
+        <div class="faq-body"><p>가능하지만 주담대와 절차가 다릅니다. 보증기관(주택도시보증공사·한국주택금융공사·서울보증보험) 보증을 새로 받거나 변경해야 하고 보증료가 추가될 수 있습니다. 전세대출은 DSR 산정 방식이 주담대와 달라 이 계산기의 DSR 결과를 그대로 적용하기 어렵습니다. 이사 예정이거나 계약 갱신 시점에 맞춰 비교하는 편이 좋습니다.</p></div>
+      </details>
+      <details>
+        <summary>대환 절차와 걸리는 기간은 얼마나 되나요?</summary>
+        <div class="faq-body"><p>신규 금융회사 심사·승인 → 신규 대출 실행 및 기존 대출 상환 → 기존 근저당권 말소와 신규 근저당권 설정 순서로 진행되며, 보통 1~3주 걸립니다. 이 기간에 인지세(대출금 1억~10억 15만원, 은행과 50% 부담), 국민주택채권 매입·할인 비용(채권최고액의 1%, 즉시매도 할인 부담), 기존 근저당 말소 비용이 발생합니다. 등록면허세와 설정 법무사 비용은 약관에 따라 은행이 부담하는 경우가 많지만 계약서로 확인해야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>원금균등과 원리금균등은 어떻게 다른가요?</summary>
+        <div class="faq-body"><p>원리금균등은 매달 내는 총액이 같고 초기에는 이자 비중이 큽니다. 원금균등은 매달 갚는 원금이 같아 초기 상환액이 많지만 총이자는 적습니다. 같은 금리·기간이라면 원금균등의 총이자가 더 적고, 초기 현금 흐름은 원리금균등이 편합니다. 이 계산기의 원금균등 월 상환액은 기간 전체의 평균값으로 표시합니다.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>대환 조건을 비교했다면, 연말정산 환급액과 연금계좌 수수료도 함께 확인해 보세요.</p>
+      <!-- 제휴 링크: data-affiliate 값에 맞춰 href를 실제 제휴 URL로 교체하세요. -->
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="https://finlife.fss.or.kr" rel="noopener" target="_blank" data-affiliate="loan-compare">
+        <span class="tool-tag">대출 금리 비교</span>
+        <h3>금융상품 한눈에</h3>
+        <p>금융감독원 공식 사이트에서 은행별 주담대·전세대출·신용대출 금리와 한도를 비교할 수 있습니다.</p>
+        <span class="tool-cta">금리 비교하기 →</span>
+      </a>
+      <a class="tool-card" href="https://www.kinfa.or.kr" rel="noopener" target="_blank" data-affiliate="policy-loan">
+        <span class="tool-tag">정책대출</span>
+        <h3>서민금융진흥원 대출 조회</h3>
+        <p>버팀목·신생아특례 등 정책대출 자격과 금리를 확인하고, 금융복지 상담을 신청할 수 있습니다.</p>
+        <span class="tool-cta">자격 확인하기 →</span>
+      </a>
+      <a class="tool-card" href="../year-end-tax/" data-affiliate="internal-tax">
+        <span class="tool-tag">연말정산</span>
+        <h3>2026년 귀속 환급액 계산기</h3>
+        <p>월세·연금저축·고향사랑기부를 반영한 예상 환급액과 12월 막차 절세 효과를 계산합니다.</p>
+        <span class="tool-cta">계산해 보기 →</span>
+      </a>
+    </div>
+    <p class="affiliate-disclosure">이 페이지의 일부 링크는 제휴 링크로, 가입 시 운영자에게 소정의 수수료가 지급될 수 있습니다. 금리·한도는 금융회사 심사 결과에 따라 달라지며, 이 사이트는 대출을 중개하지 않습니다.</p>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 대출 잔액·금리·소득은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="../../">홈</a>
+      <a href="./">대환대출 계산기</a>
+      <a href="../year-end-tax/">연말정산 계산기</a>
+      <a href="../../#calculators">절세 계산기</a>
+      <a href="#privacy">개인정보·쿠키</a>
+    </nav>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 단순 추정으로, 금융·법률·투자 자문이 아닙니다. 실제 금리·수수료·한도는 금융회사 심사와 약정에 따라 달라질 수 있습니다. 대출 실행 전 금융회사 상담과 약정서 확인을 권합니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ============================================================
+     대출 계산 코어 (금액 단위: 만원)
+     ============================================================ */
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+
+  function monthlyPayment(principal, ratePct, months) {
+    if (months <= 0) return 0;
+    if (principal <= 0) return 0;
+    var r = ratePct / 100 / 12;
+    if (r === 0) return principal / months;
+    return principal * r / (1 - Math.pow(1 + r, -months));
+  }
+
+  function totalInterest(principal, ratePct, months, method) {
+    if (months <= 0 || principal <= 0) return 0;
+    var r = ratePct / 100 / 12;
+    if (method === 'equalPrincipal') return principal * r * (months + 1) / 2;
+    return monthlyPayment(principal, ratePct, months) * months - principal;
+  }
+
+  function avgMonthlyPayment(principal, ratePct, months, method) {
+    if (method === 'equalPrincipal') {
+      if (months <= 0) return 0;
+      return principal / months + totalInterest(principal, ratePct, months, method) / months;
+    }
+    return monthlyPayment(principal, ratePct, months);
+  }
+
+  function refinance(inp) {
+    var P = Math.max(0, num(inp.balance));
+    var oldRate = Math.max(0, num(inp.oldRate));
+    var oldMonths = Math.max(1, Math.round(num(inp.oldMonths)));
+    var newRate = Math.max(0, num(inp.newRate));
+    var newMonths = Math.max(1, Math.round(num(inp.newMonths)));
+    var method = inp.method === 'equalPrincipal' ? 'equalPrincipal' : 'equalPayment';
+
+    var oldMonthly = avgMonthlyPayment(P, oldRate, oldMonths, method);
+    var newMonthly = avgMonthlyPayment(P, newRate, newMonths, method);
+    var oldInterest = totalInterest(P, oldRate, oldMonths, method);
+    var newInterest = totalInterest(P, newRate, newMonths, method);
+    var fee = P * Math.max(0, num(inp.feeRate)) / 100;
+    var extra = Math.max(0, num(inp.extraCost));
+    var cost = fee + extra;
+    var monthlySave = oldMonthly - newMonthly;
+    var interestSave = oldInterest - newInterest;
+    var net = interestSave - cost;
+    var sameTerm = (newMonths === oldMonths);
+    var bep = (sameTerm && monthlySave > 0) ? cost / monthlySave : Infinity;
+
+    return {
+      balance: P,
+      oldRate: oldRate,
+      oldMonths: oldMonths,
+      newRate: newRate,
+      newMonths: newMonths,
+      method: method,
+      oldMonthly: oldMonthly,
+      newMonthly: newMonthly,
+      monthlySave: monthlySave,
+      oldInterest: oldInterest,
+      newInterest: newInterest,
+      interestSave: interestSave,
+      oldTotal: P + oldInterest,
+      newTotal: P + newInterest,
+      fee: fee,
+      extra: extra,
+      cost: cost,
+      net: net,
+      bep: bep,
+      sameTerm: sameTerm,
+      bepWithinTerm: sameTerm && isFinite(bep) && bep <= newMonths,
+      rateGap: oldRate - newRate
+    };
+  }
+
+  /* 부대비용 추정 */
+  function stampDuty(amount) {
+    if (amount <= 5000) return 0;
+    if (amount <= 10000) return 7;
+    if (amount <= 100000) return 15;
+    return 35;
+  }
+  function estimateExtraCost(balance) {
+    var P = Math.max(0, num(balance));
+    var maxClaim = P * 1.2;
+    var bondDiscount = maxClaim * 0.01 * 0.10; // 국민주택채권 1% 매입, 즉시매도 할인 10% 가정
+    var stamp = stampDuty(P) / 2;              // 인지세 은행과 50%
+    var release = 15 + 1.5;                    // 기존 근저당 말소 법무사 + 등기신청수수료
+    return bondDiscount + stamp + release;
+  }
+
+  function annualPaymentPerUnit(ratePct, months, method) {
+    if (months <= 0) return 0;
+    var r = ratePct / 100 / 12;
+    if (method === 'equalPrincipal') {
+      // DSR은 원금균등의 첫해(연간 원리금이 가장 큰 해)를 기준으로 봅니다.
+      return 12 / months + ratePct / 100;
+    }
+    if (r === 0) return 12 / months;
+    return 12 * (r / (1 - Math.pow(1 + r, -months)));
+  }
+
+  function dsrCalc(inp, loan) {
+    var income = Math.max(1, num(inp.income));
+    var otherAnnual = Math.max(0, num(inp.otherAnnual));
+    var newLoan = Math.max(0, num(inp.dsrLoan));
+    var limit = clamp(num(inp.dsrLimit), 1, 100);
+    var addon = 0;
+    if (inp.region === 'capital') addon = 3.0;
+    else if (inp.region === 'local') addon = 1.5 * 0.5;
+    else if (inp.region === 'other') addon = 1.5;
+    else addon = Math.max(0, num(inp.customAddon));
+
+    var stressRate = loan.newRate + addon;
+    var coef = annualPaymentPerUnit(stressRate, loan.newMonths, loan.method);
+    var annualNew = newLoan * coef;
+    var annualTotal = otherAnnual + annualNew;
+    var dsr = annualTotal / income * 100;
+    var maxLoan = (income * limit / 100 - otherAnnual) / (coef > 0 ? coef : 1);
+    var baseDsr = (otherAnnual + loan.oldMonthly * 12) / income * 100;
+
+    return {
+      income: income,
+      otherAnnual: otherAnnual,
+      newLoan: newLoan,
+      limit: limit,
+      addon: addon,
+      stressRate: stressRate,
+      coef: coef,
+      annualNew: annualNew,
+      annualTotal: annualTotal,
+      dsr: dsr,
+      maxLoan: Math.max(0, maxLoan),
+      headroom: maxLoan - newLoan,
+      baseDsr: baseDsr,
+      withinLimit: dsr <= limit
+    };
+  }
+
+  /* ============================================================
+     화면 렌더링
+     ============================================================ */
+  function comma(n) {
+    return String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function won(man) {
+    var w = Math.round(num(man) * 10000);
+    return (w < 0 ? '−' : '') + comma(w) + '원';
+  }
+  function man(v) {
+    v = num(v);
+    var sign = v < 0 ? '−' : '';
+    var abs = Math.abs(v);
+    if (abs >= 10000) {
+      var w = Math.round(abs);
+      var eok = Math.floor(w / 10000);
+      var rest = w % 10000;
+      return sign + eok + '억' + (rest ? ' ' + comma(rest) + '만' : '') + '원';
+    }
+    return sign + comma(Math.round(abs * 10) / 10) + '만원';
+  }
+  function pct(v, digits) {
+    var d = (digits === undefined) ? 2 : digits;
+    return (Math.round(num(v) * Math.pow(10, d)) / Math.pow(10, d)).toFixed(d) + '%';
+  }
+  function el(id) { return document.getElementById(id); }
+  function setText(id, text) { var e = el(id); if (e) e.textContent = text; }
+  function fmtMonths(m) {
+    if (!isFinite(m)) return '회수 어려움';
+    var mm = Math.ceil(m);
+    if (mm < 12) return mm + '개월';
+    var y = Math.floor(mm / 12), rest = mm % 12;
+    return mm + '개월 (' + y + '년' + (rest ? ' ' + rest + '개월' : '') + ')';
+  }
+
+  function row(label, value, opts) {
+    opts = opts || {};
+    var cls = opts.cls ? ' class="' + opts.cls + '"' : '';
+    var note = opts.note ? '<br><span style="font-size:.74rem;color:var(--muted);font-weight:500">' + opts.note + '</span>' : '';
+    return '<tr' + cls + '><th scope="row">' + label + note + '</th><td class="amt">' + value + '</td></tr>';
+  }
+
+  function readLoanInputs() {
+    function g(id) { var e = el(id); return e ? num(e.value) : 0; }
+    var methodEl = el('method');
+    return {
+      balance: g('balance'),
+      oldRate: g('oldRate'),
+      oldMonths: g('oldMonths'),
+      method: methodEl ? methodEl.value : 'equalPayment',
+      newRate: g('newRate'),
+      newMonths: g('newMonths'),
+      feeRate: g('feeRate'),
+      extraCost: g('extraCost')
+    };
+  }
+
+  function readDsrInputs() {
+    function g(id) { var e = el(id); return e ? num(e.value) : 0; }
+    var regionEl = el('region');
+    return {
+      income: g('income'),
+      otherAnnual: g('otherAnnual'),
+      dsrLoan: g('dsrLoan'),
+      dsrLimit: g('dsrLimit'),
+      region: regionEl ? regionEl.value : 'capital',
+      customAddon: g('customAddon')
+    };
+  }
+
+  function renderLoan(loan) {
+    var net = loan.net;
+    var positive = net >= 0;
+    setText('loan-label', positive ? '만기까지 순이익 (비용 차감)' : '만기까지 순손실 (비용 차감)');
+    var valueEl = el('loan-value');
+    if (valueEl) {
+      valueEl.textContent = (positive ? '+' : '−') + won(Math.abs(net));
+      valueEl.classList.toggle('is-negative', !positive);
+    }
+    var bepText;
+    if (!loan.sameTerm) {
+      bepText = loan.interestSave > 0
+        ? '기간 변경으로 총이자 ' + won(loan.interestSave) + ' 절감'
+        : '기간 변경으로 총이자 ' + won(Math.abs(loan.interestSave)) + ' 증가';
+    } else if (isFinite(loan.bep)) {
+      bepText = '손익분기 ' + fmtMonths(loan.bep);
+    } else {
+      bepText = '월 상환액이 줄지 않아 회수 불가';
+    }
+    setText('loan-sub', bepText + ' · 월 상환액 ' + (loan.monthlySave >= 0 ? '' : '−') + won(Math.abs(loan.monthlySave)) +
+      (loan.monthlySave >= 0 ? ' 절감' : ' 증가') + ' · 금리 ' + pct(Math.abs(loan.rateGap)) + 'p ' + (loan.rateGap >= 0 ? '인하' : '인상'));
+
+    var badges = [];
+    if (loan.rateGap > 0) badges.push('<span class="badge ok">금리 ' + pct(loan.rateGap) + 'p 인하</span>');
+    else if (loan.rateGap < 0) badges.push('<span class="badge danger">대환 금리가 ' + pct(Math.abs(loan.rateGap)) + 'p 더 높음</span>');
+    if (loan.sameTerm && positive && loan.bepWithinTerm) badges.push('<span class="badge ok">남은 기간 안에 본전 회수</span>');
+    if (loan.sameTerm && positive && !loan.bepWithinTerm && isFinite(loan.bep)) badges.push('<span class="badge warn">남은 기간(' + loan.newMonths + '개월) 안에 회수 못 함</span>');
+    if (!positive) badges.push('<span class="badge danger">비용이 이자 절감보다 큼</span>');
+    if (loan.newMonths !== loan.oldMonths) badges.push('<span class="badge info">기간 변경 ' + loan.oldMonths + '→' + loan.newMonths + '개월</span>');
+    if (el('loan-badges')) el('loan-badges').innerHTML = badges.join('');
+
+    /* 총이자 비교 바 */
+    var bars = '';
+    var maxInt = Math.max(loan.oldInterest, loan.newInterest, 1);
+    bars += '<div class="bar-row"><div class="bar-head"><span>기존 총이자</span><span class="bar-val">' + won(loan.oldInterest) + '</span></div><div class="bar-track"><div class="bar-fill bad" style="width:' + (loan.oldInterest / maxInt * 100) + '%"></div></div></div>';
+    bars += '<div class="bar-row"><div class="bar-head"><span>대환 총이자</span><span class="bar-val">' + won(loan.newInterest) + '</span></div><div class="bar-track"><div class="bar-fill good" style="width:' + (loan.newInterest / maxInt * 100) + '%"></div></div></div>';
+    if (el('loan-bars')) el('loan-bars').innerHTML = bars;
+
+    var body = '';
+    body += row('기존 월 상환액', won(loan.oldMonthly), { note: loan.method === 'equalPrincipal' ? '원금균등 평균' : '원리금균등' });
+    body += row('대환 월 상환액', won(loan.newMonthly));
+    body += row('월 상환액 차이', (loan.monthlySave >= 0 ? '−' : '+') + won(Math.abs(loan.monthlySave)), { cls: 'is-key' });
+    body += row('기존 총이자 (' + loan.oldMonths + '개월)', won(loan.oldInterest));
+    body += row('대환 총이자 (' + loan.newMonths + '개월)', won(loan.newInterest));
+    body += row('이자 절감액', won(loan.interestSave));
+    body += row('중도상환수수료', '−' + won(loan.fee), { note: '잔액 × ' + pct(num(readLoanInputs().feeRate), 2) });
+    body += row('부대비용', '−' + won(loan.extra), { note: '인지세·채권 할인·말소비용 등' });
+    body += row('총비용', '−' + won(loan.cost), { cls: 'is-key' });
+    body += row('순이익 (이자 절감 − 비용)', (loan.net >= 0 ? '+' : '−') + won(Math.abs(loan.net)), { cls: 'is-total' });
+    body += row('손익분기', loan.sameTerm ? (isFinite(loan.bep) ? fmtMonths(loan.bep) : '회수 불가') : '기간 변경으로 비교 제외');
+    body += row('기존 총 상환액', won(loan.oldTotal));
+    body += row('대환 총 상환액', won(loan.newTotal));
+    if (el('loan-body')) el('loan-body').innerHTML = body;
+
+    var note;
+    if (!positive) {
+      note = '<strong>지금 조건으로는 대환이 불리합니다.</strong> 이자 절감액 ' + won(loan.interestSave) + '보다 비용 ' + won(loan.cost) + '이 큽니다. 금리차가 더 큰 상품이나 수수료 면제 조건을 찾아보세요.';
+    } else if (!loan.sameTerm) {
+      note = '<strong>기간이 달라 총이자 비교는 참고용입니다.</strong> 대환 기간이 ' + loan.oldMonths + '개월에서 ' + loan.newMonths + '개월로 바뀌어 월 상환액과 총이자가 함께 달라집니다. 같은 기간 조건으로도 비교해 보세요.';
+    } else if (!loan.bepWithinTerm) {
+      note = '<strong>남은 기간 안에 본전을 회수하기 어렵습니다.</strong> 손익분기 ' + fmtMonths(loan.bep) + '가 대환 기간 ' + loan.newMonths + '개월보다 깁니다. 기간을 늘리거나 비용을 낮출 수 있는지 확인하세요.';
+    } else {
+      note = '<strong>대환이 유리합니다.</strong> 비용 ' + won(loan.cost) + '을 ' + fmtMonths(loan.bep) + '에 회수하고, 남은 기간까지 ' + won(loan.net) + '을 아낍니다. 실제 실행 전 중도상환수수료와 우대금리 조건을 다시 확인하세요.';
+    }
+    if (el('loan-note')) el('loan-note').innerHTML = note;
+  }
+
+  function renderDsr(d) {
+    setText('dsr-value', pct(d.dsr, 1));
+    var over = !d.withinLimit;
+    setText('dsr-sub', over
+      ? '규제 한도 ' + pct(d.limit, 0) + ' 초과 · 신규 대출 ' + man(d.newLoan) + '은 심사에서 한도가 줄 수 있습니다'
+      : '규제 한도 ' + pct(d.limit, 0) + ' 이내 · 최대 ' + man(d.maxLoan) + '까지 가능');
+    var fill = el('dsr-fill');
+    if (fill) {
+      fill.style.width = Math.min(100, d.dsr) + '%';
+      fill.classList.toggle('over', over);
+    }
+    var mark = el('dsr-mark');
+    if (mark) mark.style.left = Math.min(100, d.limit) + '%';
+    setText('dsr-scale-limit', pct(d.limit, 0));
+    setText('dsr-ratio', pct(d.dsr, 1) + ' / ' + pct(d.limit, 0));
+
+    var body = '';
+    body += row('연소득', man(d.income));
+    body += row('기타 대출 연간 원리금', man(d.otherAnnual));
+    body += row('신규 대출 연간 원리금', man(d.annualNew), { note: '실제 금리 ' + pct(d.stressRate - d.addon) + ' + 스트레스 ' + pct(d.addon, 2) + 'p = ' + pct(d.stressRate) + ' 기준' });
+    body += row('연간 원리금 합계', man(d.annualTotal), { cls: 'is-key' });
+    body += row('스트레스 DSR', pct(d.dsr, 1), { cls: 'is-total' });
+    body += row('DSR 한도', pct(d.limit, 0));
+    body += row('최대 대출 가능 금액', man(d.maxLoan));
+    body += row('한도 여유', (d.headroom >= 0 ? '+' : '−') + man(Math.abs(d.headroom)), { note: d.headroom >= 0 ? '신규 대출 ' + man(d.newLoan) + ' 대비' : '신규 대출이 한도를 ' + man(Math.abs(d.headroom)) + ' 초과' });
+    body += row('참고: 현재 금리 기준 DSR', pct(d.baseDsr, 1), { note: '대환 전 대출의 실제 금리 기준' });
+    if (el('dsr-body')) el('dsr-body').innerHTML = body;
+
+    var note;
+    if (over) {
+      note = '<strong>DSR 한도를 넘습니다.</strong> 신규 대출을 ' + man(Math.max(0, d.maxLoan)) + ' 이하로 줄이거나, 기타 대출을 먼저 갚거나, 소득이 더 잡히는지 확인해야 합니다. 스트레스 가산금리가 낮은 상품(고정금리·지방 담보 등)도 검토해 보세요.';
+    } else {
+      note = '<strong>DSR 한도 안에 들어옵니다.</strong> 이 소득 기준으로 스트레스 금리 ' + pct(d.stressRate) + '를 적용해도 최대 ' + man(d.maxLoan) + '까지 가능합니다. 신용대출 잔액이 1억원을 넘으면 스트레스 금리가 추가로 붙습니다.';
+    }
+    if (el('dsr-note')) el('dsr-note').innerHTML = note;
+  }
+
+  function render() {
+    var loanInp = readLoanInputs();
+    var loan = refinance(loanInp);
+    renderLoan(loan);
+    var dsrInp = readDsrInputs();
+    renderDsr(dsrCalc(dsrInp, loan));
+    var cw = el('custom-wrap');
+    if (cw) cw.style.display = dsrInp.region === 'custom' ? 'grid' : 'none';
+  }
+
+  var DEFAULTS_LOAN = { balance: 30000, oldRate: 4.98, oldMonths: 300, method: 'equalPayment', newRate: 4.30, newMonths: 300, feeRate: 1.2, extraCost: 60 };
+  var DEFAULTS_DSR = { income: 8000, otherAnnual: 0, dsrLoan: 30000, dsrLimit: 40, region: 'capital', customAddon: 3 };
+
+  function resetLoan() {
+    for (var k in DEFAULTS_LOAN) {
+      if (Object.prototype.hasOwnProperty.call(DEFAULTS_LOAN, k)) {
+        var e = el(k);
+        if (e) e.value = DEFAULTS_LOAN[k];
+      }
+    }
+    var e2 = el('extraCost');
+    if (e2) e2.value = Math.round(estimateExtraCost(num(el('balance').value)) * 10) / 10;
+    render();
+  }
+  function resetDsr() {
+    for (var k in DEFAULTS_DSR) {
+      if (Object.prototype.hasOwnProperty.call(DEFAULTS_DSR, k)) {
+        var e = el(k);
+        if (e) e.value = DEFAULTS_DSR[k];
+      }
+    }
+    render();
+  }
+
+  var loanForm = el('loan-form');
+  if (loanForm) {
+    loanForm.addEventListener('input', render);
+    loanForm.addEventListener('change', render);
+    loanForm.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+  var dsrForm = el('dsr-form');
+  if (dsrForm) {
+    dsrForm.addEventListener('input', render);
+    dsrForm.addEventListener('change', render);
+    dsrForm.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+
+  var estBtn = el('est-cost-btn');
+  if (estBtn) {
+    estBtn.addEventListener('click', function () {
+      var target = el('extraCost');
+      if (target) target.value = Math.round(estimateExtraCost(num(el('balance').value)) * 10) / 10;
+      render();
+    });
+  }
+  var resetLoanBtn = el('reset-loan-btn');
+  if (resetLoanBtn) resetLoanBtn.addEventListener('click', resetLoan);
+  var resetDsrBtn = el('reset-dsr-btn');
+  if (resetDsrBtn) resetDsrBtn.addEventListener('click', resetDsr);
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 */
+  var root = document.documentElement;
+  var themeBtn = el('theme-toggle');
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (err) { /* 무시 */ } }
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+    });
+  }
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') applyTheme(saved, false);
+  } catch (err) { /* 무시 */ }
+
+  window.LOANCALC = {
+    monthlyPayment: monthlyPayment,
+    totalInterest: totalInterest,
+    avgMonthlyPayment: avgMonthlyPayment,
+    refinance: refinance,
+    annualPaymentPerUnit: annualPaymentPerUnit,
+    dsrCalc: dsrCalc,
+    estimateExtraCost: estimateExtraCost,
+    stampDuty: stampDuty
+  };
+
+  render();
+})();
+</script>
+</body>
+</html>
