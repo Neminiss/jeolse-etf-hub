@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026 절세 계산기 | 연말정산 환급액·대환대출 손익분기·RIA·ISA</title>
-<meta name="description" content="2026년 귀속 연말정산 환급액 미리보기, 주담대·전세 대환 손익분기와 스트레스 DSR 한도, RIA 양도세 감면, ISA vs 일반계좌 세후 수익, 금융소득 2,000만원·건보료 1,000만원 기준까지 한 곳에서 확인하세요. 2026년 기준, 설치 없이 무료.">
-<meta name="keywords" content="2026 연말정산, 연말정산 환급액, 대환대출 계산기, 스트레스 DSR, 주담대 갈아타기, RIA 국내시장복귀계좌, 양도소득세 계산기, ISA 계산기, 배당소득세, 금융소득종합과세, 건강보험료 피부양자, 절세 계산기, 2026 세법">
+<title>2026 절세·금융 계산기 | 연말정산·대환대출·실손보험·연봉 실수령·전월세</title>
+<meta name="description" content="2026년 귀속 연말정산 환급액, 주담대·전세 대환 손익분기와 스트레스 DSR 한도, 실손보험 1~3세대 vs 4·5세대 전환 손익, 연봉 실수령액과 퇴직금, 전세 vs 월세 주거비와 월세 세액공제까지 한 곳에서. RIA·ISA 절세 계산도 무료로.">
+<meta name="keywords" content="2026 연말정산, 연말정산 환급액, 대환대출 계산기, 스트레스 DSR, 실손보험 전환, 5세대 실손, 연봉 실수령액, 퇴직금 계산기, 전세 vs 월세, 월세 세액공제, 전월세전환율, RIA 국내시장복귀계좌, ISA 계산기, 절세 계산기">
 <meta name="author" content="절세ETF허브">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="절세ETF허브">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="2026 절세 계산기 | 연말정산·대환대출·RIA·ISA">
-<meta property="og:description" content="연말정산 환급액, 대환대출 손익분기·DSR 한도, RIA 양도세, ISA 세후 수익률, 금융소득·건보료 기준선을 한 곳에서 즉시 확인. 2026년 기준.">
+<meta property="og:title" content="2026 절세·금융 계산기 | 연말정산·대환대출·실손·연봉·전월세">
+<meta property="og:description" content="연말정산 환급액, 대환대출 손익분기, 실손보험 전환 손익, 연봉 실수령액, 전세 vs 월세 주거비를 한 곳에서 즉시 계산. 2026년 기준.">
 <meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/">
 <!-- og:image: 배포 후 1200×630 이미지를 올리고 아래 주석을 해제하세요.
 <meta property="og:image" content="https://neminiss.github.io/jeolse-etf-hub/og-image.png">
@@ -25,8 +25,8 @@
 <meta property="og:image:height" content="630">
 -->
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="2026 절세 계산기 | 연말정산·대환대출·RIA·ISA">
-<meta name="twitter:description" content="연말정산 환급액과 대환대출 손익분기, RIA·ISA 절세액을 무료로 계산하세요.">
+<meta name="twitter:title" content="2026 절세·금융 계산기 | 연말정산·대환대출·실손·연봉·전월세">
+<meta name="twitter:description" content="연말정산 환급액, 대환대출 손익분기, 실손 전환 손익, 연봉 실수령액, 전세 vs 월세를 무료로 계산하세요.">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
@@ -46,7 +46,7 @@
     {
       "@type": "WebApplication",
       "@id": "https://neminiss.github.io/jeolse-etf-hub/#app",
-      "name": "2026·2027 절세 계산기 허브 (RIA·ISA·배당소득세·건보료)",
+      "name": "2026·2027 절세·금융 계산기 허브 (연말정산·대환대출·실손·연봉·전월세·RIA·ISA)",
       "url": "https://neminiss.github.io/jeolse-etf-hub/",
       "applicationCategory": "FinanceApplication",
       "applicationSubCategory": "TaxCalculator",
@@ -54,8 +54,13 @@
       "browserRequirements": "JavaScript 지원 브라우저",
       "inLanguage": "ko-KR",
       "isAccessibleForFree": true,
-      "description": "RIA(국내시장복귀계좌) 양도소득세 감면, ISA와 일반계좌의 세후 수익률 비교, 배당·이자 금융소득 종합과세 및 건강보험료 기준선을 계산하는 무료 웹 도구입니다.",
+      "description": "연말정산 환급액, 대환대출 손익분기와 스트레스 DSR, 실손보험 세대 전환 손익, 연봉 실수령액과 퇴직금, 전세 vs 월세 주거비, RIA 양도소득세 감면, ISA 세후 수익, 금융소득·건보료 기준선을 계산하는 무료 웹 도구 모음입니다.",
       "featureList": [
+        "2026년 귀속 연말정산 환급액·12월 막차 절세 시뮬레이션",
+        "주담대·전세 대환 손익분기와 스트레스 DSR 한도",
+        "실손보험 1~3세대 유지 vs 4·5세대 전환 5년·10년 누적 비교",
+        "연봉 실수령액·4대보험·퇴직금 계산",
+        "전세 vs 월세 주거비와 월세 세액공제·전월세전환율",
         "RIA 국내시장복귀계좌 양도세 절세 계산 (기간별 공제율·조정비율 반영)",
         "ISA vs 일반계좌 세후 수익률 비교 (200만/400만원 비과세, 9.9% 분리과세)",
         "금융소득 2,000만원 종합과세·건보료 1,000만원 기준 체크"
@@ -93,6 +98,36 @@
       "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/#app",
       "name": "대환대출 손익분기·스트레스 DSR 한도 계산기",
       "url": "https://neminiss.github.io/jeolse-etf-hub/tools/loan-refinance/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/#app",
+      "name": "실손보험 1~3세대 유지 vs 4·5세대 전환 손익 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/#app",
+      "name": "2026·2027 연봉 실수령액·4대보험·퇴직금 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/salary-net/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/#app",
+      "name": "전세 vs 월세 주거비 손익·월세 세액공제 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Web",
       "inLanguage": "ko-KR",
@@ -202,17 +237,17 @@
   <section class="hero">
     <div class="hero-inner">
       <p class="eyebrow">2026년 세법·금리 기준 · 무료 · 설치 없음</p>
-      <h1>2026 절세·금융 계산기<br><span class="grad">연말정산 · 대환대출 · RIA · ISA</span></h1>
+      <h1>2026 절세·금융 계산기<br><span class="grad">연말정산 · 대출 · 실손 · 연봉 · 전월세</span></h1>
       <p class="lead">
-        연말정산 환급액과 대출 갈아타기 손익분기부터 RIA 양도세·ISA 세후 수익까지, 숫자를 넣으면 바로 계산됩니다.
+        연말정산 환급액과 대출 갈아타기 손익분기부터 실손보험 전환 손익, 연봉 실수령액, 전세 vs 월세 주거비까지 — 숫자를 넣으면 바로 계산됩니다.
         12월에 가장 많이 찾는 계산기를 한곳에 모았습니다.
       </p>
       <div class="hero-chips" role="list">
         <span class="chip" role="listitem">연말정산 <strong>환급액</strong> 미리보기</span>
         <span class="chip" role="listitem">대환 <strong>손익분기</strong> 계산</span>
-        <span class="chip" role="listitem">RIA 최대 <strong>100%</strong> 공제</span>
-        <span class="chip" role="listitem">ISA <strong>400만원</strong> 비과세</span>
-        <span class="chip" role="listitem">금융소득 <strong>2,000만원</strong> 종합과세</span>
+        <span class="chip" role="listitem">실손 5세대 <strong>30%</strong> 인하</span>
+        <span class="chip" role="listitem">연봉 <strong>실수령액</strong>·퇴직금</span>
+        <span class="chip" role="listitem">월세 세액공제 <strong>17%</strong></span>
       </div>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#popular-tools">인기 도구부터 보기</a>
@@ -232,7 +267,7 @@
   <section class="shell" id="popular-tools">
     <div class="section-head">
       <h2>인기 계산기·도구 모음</h2>
-      <p>12월 연말정산과 대출 갈아타기, 지금 가장 많이 찾는 두 가지를 새로 만들었습니다. 카드를 누르면 바로 계산기로 이동합니다.</p>
+      <p>12월 연말정산부터 실손보험 전환, 연봉 실수령액, 전세·월세 비교까지 — 지금 가장 많이 찾는 다섯 가지를 모았습니다. 카드를 누르면 바로 계산기로 이동합니다.</p>
     </div>
     <div class="card-grid">
       <a class="tool-card" href="tools/year-end-tax/">
@@ -246,6 +281,24 @@
         <h3>대환대출 손익분기 · 스트레스 DSR 한도</h3>
         <p>기존 잔액·금리와 대환 금리·중도상환수수료·부대비용을 넣으면 월 상환액 차이, 총 이자 절감, 손익분기 개월, 순이익을 계산합니다. 2026년 하반기 스트레스 DSR 한도도 함께 확인하세요.</p>
         <span class="tool-cta">손익분기 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="tools/silson-insurance/">
+        <span class="tool-tag">NEW · 5세대 출시</span>
+        <h3>실손보험 유지 vs 4·5세대 전환 손익</h3>
+        <p>1·2·3세대 실손을 유지할 때와 4세대·5세대로 옮길 때의 5년·10년 누적 총비용(보험료+자기부담금)을 비교합니다. 비급여 할인·할증 5단계와 중증 자기부담 상한 500만원, 손익분기 시점까지 반영합니다.</p>
+        <span class="tool-cta">전환 손익 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="tools/salary-net/">
+        <span class="tool-tag">NEW · 상시 인기</span>
+        <h3>2026·2027 연봉 실수령액·퇴직금</h3>
+        <p>연봉과 비과세 식대, 부양가족·자녀 수를 넣으면 4대보험과 근로소득세·지방소득세를 뺀 월 실수령액이 나옵니다. 공제 항목별 상세와 연봉 구간별 한눈표, 예상 퇴직금까지.</p>
+        <span class="tool-cta">실수령액 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="tools/jeonse-vs-wolse/">
+        <span class="tool-tag">NEW · 이사철</span>
+        <h3>전세 vs 월세 주거비 손익</h3>
+        <p>전세대출 이자와 보증금 기회비용, 월세·관리비, 월세 세액공제(17%·15%)를 모두 넣어 연간 실질 주거비를 비교합니다. 손익분기 전월세 전환율과 법정 상한 5.25%도 확인하세요.</p>
+        <span class="tool-cta">주거비 비교하기 →</span>
       </a>
     </div>
   </section>
@@ -793,6 +846,9 @@
     <nav class="footer-nav" aria-label="바닥글 메뉴">
       <a href="tools/year-end-tax/">연말정산 계산기</a>
       <a href="tools/loan-refinance/">대환대출 계산기</a>
+      <a href="tools/silson-insurance/">실손보험 계산기</a>
+      <a href="tools/salary-net/">연봉 실수령 계산기</a>
+      <a href="tools/jeonse-vs-wolse/">전세 vs 월세 계산기</a>
       <a href="#calculators">계산기</a>
       <a href="#guide">절세 가이드</a>
       <a href="#privacy">개인정보·쿠키</a>

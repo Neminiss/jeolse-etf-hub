@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전세 vs 월세 계산기 | 주거비 손익분기·월세 세액공제 (2026)</title>
+<meta name="description" content="전세 보증금·전세대출 금리와 월세·관리비, 총급여를 넣으면 대출이자와 보증금 기회비용, 월세 세액공제(17%·15%, 연 1,000만원 한도)까지 반영해 전세와 월세의 연간·월간 실질 주거비를 비교합니다. 손익분기 전월세 전환율과 법정 상한(기준금리+2%p)도 확인하세요.">
+<meta name="keywords" content="전세 월세 비교, 전세 vs 월세 계산기, 전월세전환율, 월세 세액공제, 전세대출 이자, 보증금 기회비용, 주거비 계산, 전세 손익분기, 2026 전월세">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="전세 vs 월세 계산기 | 주거비 손익분기·월세 세액공제 (2026)">
+<meta property="og:description" content="대출이자·보증금 기회비용·월세 세액공제까지 넣어 전세와 월세 중 어느 쪽이 연 몇 만원 유리한지 계산합니다.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="전세 vs 월세 계산기 | 주거비 손익분기·월세 세액공제">
+<meta name="twitter:description" content="전세대출 이자·보증금 기회비용·월세 세액공제를 반영한 연간·월간 실질 주거비 비교와 손익분기 전환율.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+
+<!--
+  Google AdSense 연결 방법
+  1) https://adsense.google.com 에서 사이트를 추가하고 심사를 요청합니다.
+  2) 승인되면 아래 스크립트의 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꿉니다.
+  3) 본문의 <aside class="ad-slot"> 안쪽 주석 위치에 광고 단위 코드를 넣습니다.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/#app",
+      "name": "전세 vs 월세 주거비 손익·월세 세액공제 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "HousingCostCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "전세 보증금·전세대출 비율·금리·예금금리와 월세·관리비·총급여를 입력하면 대출이자, 보증금 기회비용, 월세 세액공제를 반영한 연간·월간 실질 주거비를 비교하고 손익분기 전월세 전환율을 계산합니다.",
+      "featureList": [
+        "전세 대출이자·자기자금 기회비용·관리비와 월세·관리비·월세 세액공제 비교",
+        "연간·월간 실질 주거비와 거주 기간 누적 비용 계산",
+        "손익분기 전월세 전환율과 내 계약의 전환율 비교",
+        "법정 전월세전환율 상한(한국은행 기준금리 + 2%p) 확인",
+        "월세 세액공제 17%·15%와 연 1,000만원 한도 자동 적용"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "전세 vs 월세 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/jeonse-vs-wolse/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "전세가 월세보다 유리한지 어떻게 판단하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "월세만 보지 말고 전세대출 이자, 보증금 자기자금의 기회비용(예금 이자 포기), 양쪽 관리비, 월세 세액공제를 모두 넣은 연간 총비용으로 비교해야 합니다. 전세는 목돈이 묶이는 대신 월세 지출이 없고, 월세는 목돈이 적게 들지만 매달 현금이 나갑니다. 이 계산기처럼 연간·월간 실질 주거비로 바꿔 비교하면 어느 쪽이 연 몇 만원 유리한지 바로 보입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "손익분기 전월세 전환율이란 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전세보증금을 월세로 바꿀 때 적용하는 비율(연 %)입니다. 보증금 차액에 전환율을 곱한 금액이 1년치 월세가 됩니다. 손익분기 전환율은 이 비율이 얼마일 때 전세와 월세의 연간 총비용이 같아지는지를 뜻합니다. 내 계약의 전환율이 손익분기보다 낮으면 월세가, 높으면 전세가 유리합니다. 법정 상한은 한국은행 기준금리 + 2%포인트(최대 10%)로, 2026년 11월 기준금리 3.25%이면 5.25%입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "월세 세액공제는 얼마나 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "총급여 5,500만원 이하(종합소득금액 4,500만원 이하)는 월세액의 17%, 총급여 5,500만원 초과 8,000만원 이하(종합소득금액 7,000만원 이하)는 15%를 세액공제합니다. 대상 월세액은 연 1,000만원까지이고, 12월 31일 현재 무주택 세대의 세대주(세대주가 주택 관련 공제를 받지 않으면 세대원도 가능)여야 합니다. 임대차계약서 주소와 주민등록 주소가 같아야 하고, 국민주택규모(전용 85㎡) 이하 또는 기준시가 4억원 이하 주택이어야 합니다. 2026년부터는 다른 시·군·구에 사는 배우자도 요건을 갖추면 추가로 공제받을 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전세대출 이자는 어떻게 반영하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전세대출은 이자만 주거비로 계산합니다. 원금은 집주인에게 맡긴 보증금으로 돌아오는 자산이라 비용이 아니기 때문입니다. 이 계산기는 보증금 × 대출 비율 × 대출 금리로 연 이자를 계산하고, 대출을 받지 않은 자기자금에는 예금 금리만큼의 기회비용을 붙입니다. 보증료·인지세·한도 제한은 반영하지 않았으므로, 실제로는 대출 부대비용만큼 전세가 조금 더 불리해집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "보증금 기회비용은 왜 비용으로 넣나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보증금으로 묶인 돈은 예금에 넣었을 때 받을 이자를 포기하는 돈이기 때문입니다. 예를 들어 3,000만원을 3% 예금에 넣으면 연 90만원을 받는데, 전세 보증금으로 넣으면 그 90만원을 못 받습니다. 월세는 보증금이 작아 그 차액을 예금 등에 둘 수 있으므로, 양쪽 보증금에 같은 예금 금리를 적용해야 공정한 비교가 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "월세 인상과 관리비는 어떻게 처리하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "관리비는 전세·월세 각각 월 금액을 따로 입력해 반영합니다. 월세 인상률과 전세 보증금 상승률은 계산에 넣지 않았으므로, 거주 기간 누적액은 현재 조건이 그대로 유지된다고 가정한 값입니다. 2년 계약이라면 갱신 시 월세 5% 인상(주택임대차보호법상 5% 상한)을 가정해 직접 월세를 올려 다시 계산해 보는 것이 좋습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .form-group{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .group-title{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  .field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero .lead,.prose p,.faq-body,.note,.summary-table caption,.table-note{word-break:keep-all}
+  .summary-table td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .summary-table th.amt{text-align:right}
+  .summary-table tr.is-key th,.summary-table tr.is-key td{background:var(--surface-2);font-weight:800;color:var(--text)}
+  .summary-table tr.is-best th,.summary-table tr.is-best td{background:rgba(16,185,129,.10)}
+  .summary-table tr.is-total th,.summary-table tr.is-total td{border-top:2px solid var(--line-strong);font-weight:800;color:var(--text)}
+  .table-note{margin:10px 0 0;color:var(--muted);font-size:.78rem;line-height:1.65}
+  .judge{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-top:6px}
+  .judge-card{padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+  .judge-card span{display:block;color:var(--muted);font-size:.75rem;font-weight:700}
+  .judge-card strong{display:block;margin-top:4px;font-size:1.3rem;font-variant-numeric:tabular-nums}
+  .judge-card em{display:block;margin-top:3px;font-style:normal;color:var(--muted);font-size:.72rem;line-height:1.45}
+  .two-col{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  @media (max-width:520px){.field-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgjw)"></rect>
+        <path d="M16 8.5 24.5 15v8.5h-5.4v-5h-6.2v5H7.5V15L16 8.5Z" fill="#fff"></path>
+        <defs><linearGradient id="bgjw" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../salary-net/">연봉 실수령</a>
+      <a href="../silson-insurance/">실손보험</a>
+      <a href="../../#popular-tools">인기 도구</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 12월 기준금리 3.25% 반영 · 무료 · 설치 없음</p>
+      <h1>전세가 나을까, 월세가 나을까?<br><span class="grad">연간 실질 주거비로 비교</span></h1>
+      <p class="lead">
+        전세는 목돈이 묶이고, 월세는 매달 현금이 나갑니다. 전세대출 이자와 보증금 기회비용, 관리비, 월세 세액공제까지 넣어
+        <strong>연간·월간 실질 주거비</strong>로 바꾸면 어느 쪽이 유리한지 숫자로 보입니다. 손익분기 전환율도 함께 확인하세요.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">주담대 평균 <strong>4.98%</strong></span>
+        <span class="chip" role="listitem">전세대출 <strong>4.63%</strong></span>
+        <span class="chip" role="listitem">월세 세액공제 <strong>17%</strong>·<strong>15%</strong></span>
+        <span class="chip" role="listitem">법정 전환율 <strong>5.25%</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">주거비 비교하기</a>
+        <a class="btn btn-ghost" href="#breakeven">손익분기 전환율</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 주거비는 계약 조건·금리 변동·거주 기간에 따라 달라집니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>전세 vs 월세 주거비 계산기</h2>
+      <p>비교하려는 두 계약의 조건을 넣으면 오른쪽에서 연간·월간 실질 주거비가 즉시 계산됩니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>두 계약 조건</h3>
+        <p>금액은 만원 단위입니다. 전세 3억원이면 30,000으로 넣으세요. 대출은 이자만, 보증금은 회수되는 돈으로 봅니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="jw-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 전세</h3>
+            <div class="field">
+              <label for="dj">전세 보증금</label>
+              <div class="input-wrap">
+                <input id="dj" type="number" inputmode="numeric" min="0" step="500" value="30000">
+                <span class="unit">만원</span>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="loanRatio">전세대출 비율</label>
+                <div class="input-wrap">
+                  <input id="loanRatio" type="number" inputmode="numeric" min="0" max="100" step="5" value="80">
+                  <span class="unit">%</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="loanRate">전세대출 금리 (연)</label>
+                <div class="input-wrap">
+                  <input id="loanRate" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="4.63">
+                  <span class="unit">%</span>
+                </div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="depRate">예금 금리 (기회비용)</label>
+                <div class="input-wrap">
+                  <input id="depRate" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="3.0">
+                  <span class="unit">%</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="adminJ">전세 관리비 (월)</label>
+                <div class="input-wrap">
+                  <input id="adminJ" type="number" inputmode="numeric" min="0" step="1" value="7">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+            </div>
+            <p class="hint">전세대출 금리는 2026년 10월 예금은행 전세자금대출 평균 4.63%를 기본값으로 두었습니다. 보증료는 반영하지 않습니다.</p>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 월세</h3>
+            <div class="field">
+              <label for="dw">월세 보증금</label>
+              <div class="input-wrap">
+                <input id="dw" type="number" inputmode="numeric" min="0" step="100" value="3000">
+                <span class="unit">만원</span>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="rent">월세</label>
+                <div class="input-wrap">
+                  <input id="rent" type="number" inputmode="numeric" min="0" step="5" value="90">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="adminW">월세 관리비 (월)</label>
+                <div class="input-wrap">
+                  <input id="adminW" type="number" inputmode="numeric" min="0" step="1" value="12">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">③ 세액공제와 거주 기간</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="gross">총급여 (연)</label>
+                <div class="input-wrap">
+                  <input id="gross" type="number" inputmode="numeric" min="0" step="100" value="5000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">5,500만원 이하 17%, 5,500만~8,000만원 15%, 8,000만원 초과 0%.</p>
+              </div>
+              <div class="field">
+                <label for="period">비교할 거주 기간</label>
+                <div class="input-wrap">
+                  <input id="period" type="number" inputmode="numeric" min="1" max="30" step="1" value="2">
+                  <span class="unit">년</span>
+                </div>
+              </div>
+            </div>
+            <p class="hint">무주택 세대주·국민주택규모 등 요건을 모두 갖춘 경우만 세액공제가 적용됩니다. 요건이 안 되면 총급여를 8,000만원 초과로 넣으세요.</p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="jw-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="hero-label">연간 실질 주거비 기준</span>
+            <strong class="result-value" id="hero-value">—</strong>
+            <span class="result-sub" id="hero-sub"></span>
+          </div>
+
+          <div class="badges" id="jw-badges"></div>
+
+          <div class="bars" id="jw-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>연간 주거비 비교 (단위: 만원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">전세</th><th scope="col" class="amt">월세</th></tr></thead>
+              <tbody id="jw-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="jw-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="breakeven">
+    <div class="section-head">
+      <h2>손익분기 전월세 전환율</h2>
+      <p>전세보증금을 월세로 바꿀 때 적용하는 전환율이 얼마를 넘으면 월세가 불리해지는지 계산합니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="judge" id="judge-grid">
+        <div class="judge-card"><span>내 계약의 전환율</span><strong id="implied-rate">—</strong><em>월세 × 12 ÷ (전세보증금 − 월세보증금)</em></div>
+        <div class="judge-card"><span>손익분기 전환율</span><strong id="bep-rate">—</strong><em>이 비율에서 두 쪽 비용이 같아짐</em></div>
+        <div class="judge-card"><span>법정 전환율 상한</span><strong id="legal-rate">5.25%</strong><em>기준금리 3.25% + 2%p</em></div>
+        <div class="judge-card"><span>판정</span><strong id="verdict" style="font-size:1.05rem">—</strong><em id="verdict-sub">입력값 기준</em></div>
+      </div>
+      <p class="table-note" id="bep-note"></p>
+    </div>
+  </section>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>전세·월세 비교, 무엇을 넣어야 정확한가</h2>
+      <p>숫자가 크게 어긋나는 가장 흔한 원인은 빠뜨린 비용입니다.</p>
+    </div>
+
+    <div class="prose">
+      <h3>1. 전세의 진짜 비용은 이자와 기회비용</h3>
+      <p>전세는 집주인에게 맡긴 보증금이 계약이 끝나면 돌아오므로 비용이 아닙니다. 비용은 두 가지입니다. 전세대출을 받았다면 그 <strong>이자</strong>, 자기자금으로 넣었다면 그 돈을 예금에 넣었을 때 받을 <strong>이자(기회비용)</strong>입니다. 보증금 3억원 중 80%를 4.63%로 빌리면 연 이자는 1,111만원이고, 자기자금 6,000만원의 기회비용은 3% 기준 연 180만원입니다.</p>
+
+      <h3>2. 월세의 비용은 월세 + 관리비 − 세액공제</h3>
+      <p>월세는 매달 나가는 현금이 그대로 비용이고, 월세 보증금에도 기회비용이 붙습니다. 여기서 월세 세액공제를 빼면 실질 비용이 됩니다. 총급여 5,500만원 이하 무주택 세대주가 월 90만원(연 1,080만원)을 냈다면 연 1,000만원 한도로 17%, 170만원을 소득세에서 공제받고 지방소득세 10%까지 줄어 실제 절감은 약 187만원입니다.</p>
+
+      <h3>3. 전환율로 보는 판단 기준</h3>
+      <p>전월세전환율은 보증금을 월세로 바꿀 때 쓰는 연이율입니다. 보증금 차액 2억 7,000만원에 전환율 4%를 적용하면 연 월세 1,080만원이 됩니다. 내 계약의 전환율이 손익분기 전환율보다 낮으면 월세가, 높으면 전세가 유리합니다. 주택임대차보호법상 전환율 상한은 한국은행 기준금리 + 2%포인트(최대 10%)이고, 2026년 11월 기준금리 3.25%이면 5.25%입니다. 상한을 넘는 전환율은 법적으로 다툴 수 있습니다.</p>
+
+      <h3>4. 숫자에 넣지 않은 것들</h3>
+      <p>전세대출 보증료·인지세, 이사비, 중개수수료, 월세 인상과 전세 보증금 상승은 반영하지 않았습니다. 전세대출 보증료는 연 0.05~0.2% 수준으로 전세 쪽 비용을 조금 올리고, 월세는 2년마다 5% 상한 안에서 오를 수 있습니다. 거주 기간이 길어질수록 월세 인상과 보증금 상승 가능성을 함께 봐야 합니다.</p>
+
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>2026년 12월 전월세 관련 기준</caption>
+          <thead><tr><th scope="col">항목</th><th scope="col">기준</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">한국은행 기준금리</th><td>3.25% (2026.11.26 인상)</td></tr>
+            <tr><th scope="row">법정 전월세전환율 상한</th><td>기준금리 + 2%p = 5.25% (최대 10%)</td></tr>
+            <tr><th scope="row">전세자금대출 평균금리</th><td>연 4.63% (2026년 10월 신규 취급)</td></tr>
+            <tr><th scope="row">월세 세액공제</th><td>총급여 5,500만원 이하 17%, 8,000만원 이하 15%, 연 1,000만원 한도</td></tr>
+            <tr><th scope="row">월세 인상 상한</th><td>2년 계약 갱신 시 5% (주택임대차보호법)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">근거: 한국은행 기준금리 공시(2026.11.26), 한국은행 「2026년 10월 금융기관 가중평균금리」, 주택임대차보호법 제7조의2, 조세특례제한법 제95조의2, 국세청 연말정산 안내. 금리·세법은 바뀔 수 있으므로 계약 전 최신 기준을 확인하세요.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>전세·월세 비교에서 가장 많이 묻는 6가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>전세가 월세보다 유리한지 어떻게 판단하나요?</summary>
+        <div class="faq-body"><p>월세만 보지 말고 전세대출 이자, 보증금 자기자금의 기회비용(예금 이자 포기), 양쪽 관리비, 월세 세액공제를 모두 넣은 <strong>연간 총비용</strong>으로 비교해야 합니다. 전세는 목돈이 묶이는 대신 월세 지출이 없고, 월세는 목돈이 적게 들지만 매달 현금이 나갑니다. 이 계산기처럼 연간·월간 실질 주거비로 바꾸면 어느 쪽이 연 몇 만원 유리한지 바로 보입니다.</p></div>
+      </details>
+      <details>
+        <summary>손익분기 전월세 전환율이란 무엇인가요?</summary>
+        <div class="faq-body"><p>전세보증금을 월세로 바꿀 때 적용하는 비율(연 %)입니다. 보증금 차액에 전환율을 곱한 금액이 1년치 월세가 됩니다. 손익분기 전환율은 이 비율이 얼마일 때 전세와 월세의 연간 총비용이 같아지는지를 뜻합니다. <strong>내 계약의 전환율이 손익분기보다 낮으면 월세가, 높으면 전세가 유리</strong>합니다. 법정 상한은 한국은행 기준금리 + 2%포인트(최대 10%)로, 2026년 11월 기준금리 3.25%이면 5.25%입니다.</p></div>
+      </details>
+      <details>
+        <summary>월세 세액공제는 얼마나 되나요?</summary>
+        <div class="faq-body"><p>총급여 5,500만원 이하(종합소득금액 4,500만원 이하)는 월세액의 17%, 총급여 5,500만원 초과 8,000만원 이하(종합소득금액 7,000만원 이하)는 15%를 세액공제합니다. 대상 월세액은 연 1,000만원까지이고, 12월 31일 현재 무주택 세대의 세대주(세대주가 주택 관련 공제를 받지 않으면 세대원도 가능)여야 합니다. 임대차계약서 주소와 주민등록 주소가 같아야 하고, 국민주택규모(전용 85㎡) 이하 또는 기준시가 4억원 이하 주택이어야 합니다. 2026년부터는 다른 시·군·구에 사는 배우자도 요건을 갖추면 추가로 공제받을 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>전세대출 이자는 어떻게 반영하나요?</summary>
+        <div class="faq-body"><p>전세대출은 <strong>이자만</strong> 주거비로 계산합니다. 원금은 집주인에게 맡긴 보증금으로 돌아오는 자산이라 비용이 아니기 때문입니다. 이 계산기는 보증금 × 대출 비율 × 대출 금리로 연 이자를 계산하고, 대출을 받지 않은 자기자금에는 예금 금리만큼의 기회비용을 붙입니다. 보증료·인지세·한도 제한은 반영하지 않았으므로 실제로는 대출 부대비용만큼 전세가 조금 더 불리해집니다.</p></div>
+      </details>
+      <details>
+        <summary>보증금 기회비용은 왜 비용으로 넣나요?</summary>
+        <div class="faq-body"><p>보증금으로 묶인 돈은 예금에 넣었을 때 받을 이자를 포기하는 돈이기 때문입니다. 3,000만원을 3% 예금에 넣으면 연 90만원을 받는데, 전세 보증금으로 넣으면 그 90만원을 못 받습니다. 월세는 보증금이 작아 그 차액을 예금 등에 둘 수 있으므로, 양쪽 보증금에 같은 예금 금리를 적용해야 공정한 비교가 됩니다.</p></div>
+      </details>
+      <details>
+        <summary>월세 인상과 관리비는 어떻게 처리하나요?</summary>
+        <div class="faq-body"><p>관리비는 전세·월세 각각 월 금액을 따로 입력해 반영합니다. 월세 인상률과 전세 보증금 상승률은 계산에 넣지 않았으므로, 거주 기간 누적액은 현재 조건이 그대로 유지된다고 가정한 값입니다. 2년 계약이라면 갱신 시 월세 5% 인상(주택임대차보호법상 상한)을 가정해 직접 월세를 올려 다시 계산해 보는 것이 좋습니다.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>전세대출을 알아보고 있다면 정책대출 자격과 금리를 먼저 확인하세요.</p>
+      <!-- 제휴 링크: data-affiliate 값에 맞춰 href를 실제 제휴 URL로 교체하세요. -->
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="https://nhuf.molit.go.kr" rel="noopener" target="_blank" data-affiliate="housing-fund">
+        <span class="tool-tag">전월세 대출</span>
+        <h3>주택도시기금 전세자금대출</h3>
+        <p>버팀목·중소기업취업청년 전월세보증금대출의 금리와 한도, 자격 요건을 공식 사이트에서 확인하세요.</p>
+        <span class="tool-cta">자격 확인하기 →</span>
+      </a>
+      <a class="tool-card" href="https://finlife.fss.or.kr" rel="noopener" target="_blank" data-affiliate="loan-compare">
+        <span class="tool-tag">금리 비교</span>
+        <h3>금융상품 한눈에</h3>
+        <p>금융감독원 공식 사이트에서 은행별 전세대출 금리와 한도를 한 번에 비교할 수 있습니다.</p>
+        <span class="tool-cta">금리 비교하기 →</span>
+      </a>
+      <a class="tool-card" href="../loan-refinance/" data-affiliate="internal-loan">
+        <span class="tool-tag">대출 갈아타기</span>
+        <h3>대환대출 손익분기 계산기</h3>
+        <p>전세대출을 갈아탈 때 중도상환수수료를 몇 개월 만에 회수하는지 계산합니다.</p>
+        <span class="tool-cta">손익분기 계산하기 →</span>
+      </a>
+    </div>
+    <p class="affiliate-disclosure">이 페이지의 일부 링크는 제휴 링크로, 신청 시 운영자에게 소정의 수수료가 지급될 수 있습니다. 이 사이트는 대출을 중개하지 않으며, 금리·한도는 금융회사 심사 결과에 따라 달라집니다.</p>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 보증금·월세·소득은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="../../">홈</a>
+      <a href="../jeonse-vs-wolse/">전세 vs 월세 계산기</a>
+      <a href="../salary-net/">연봉 실수령 계산기</a>
+      <a href="../silson-insurance/">실손보험 계산기</a>
+      <a href="../year-end-tax/">연말정산 계산기</a>
+      <a href="../loan-refinance/">대환대출 계산기</a>
+      <a href="#privacy">개인정보·쿠키</a>
+    </nav>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 단순 추정으로, 부동산·금융·세무 자문이 아닙니다. 실제 금리·공제·계약 조건은 금융회사와 임대차 계약, 법령에 따라 달라질 수 있습니다. 계약 전 전문가 상담과 약관 확인을 권합니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  function el(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n, d) {
+    if (!isFinite(n)) n = 0;
+    d = d || 0;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts.join('.');
+  }
+  function r1(n) { return Math.round(n * 10) / 10; }
+  function man(n) { return fmt(r1(n)) + '만원'; }
+
+  var BASE_RATE = 3.25;         /* 한국은행 기준금리 2026.11.26 */
+  var LEGAL_RATE = BASE_RATE + 2; /* 법정 전월세전환율 상한 */
+
+  function creditRate(gross) {
+    if (gross <= 5500) return 0.17;
+    if (gross <= 8000) return 0.15;
+    return 0;
+  }
+
+  function readInputs() {
+    return {
+      dj: Math.max(0, num(el('dj').value)),
+      loanRatio: clamp(num(el('loanRatio').value), 0, 100) / 100,
+      loanRate: Math.max(0, num(el('loanRate').value)),
+      depRate: clamp(num(el('depRate').value), 0, 20),
+      adminJ: Math.max(0, num(el('adminJ').value)),
+      dw: Math.max(0, num(el('dw').value)),
+      rent: Math.max(0, num(el('rent').value)),
+      adminW: Math.max(0, num(el('adminW').value)),
+      gross: Math.max(0, num(el('gross').value)),
+      period: clamp(Math.round(num(el('period').value)), 1, 30)
+    };
+  }
+
+  function jeonseCost(inp) {
+    var loan = inp.dj * inp.loanRatio;
+    var interest = loan * inp.loanRate / 100;
+    var equity = inp.dj - loan;
+    var opp = equity * inp.depRate / 100;
+    var admin = inp.adminJ * 12;
+    return { loan: loan, interest: interest, equity: equity, opp: opp, admin: admin, total: interest + opp + admin };
+  }
+
+  function wolseCost(inp) {
+    var opp = inp.dw * inp.depRate / 100;
+    var rentYear = inp.rent * 12;
+    var admin = inp.adminW * 12;
+    var rate = creditRate(inp.gross);
+    var creditBase = Math.min(rentYear, 1000);
+    var credit = creditBase * rate * 1.1;
+    return { opp: opp, rentYear: rentYear, admin: admin, rate: rate, creditBase: creditBase, credit: credit,
+      total: opp + rentYear + admin - credit };
+  }
+
+  /* 전환율 r(%)일 때 월세 쪽 연간 비용 */
+  function wolseCostAt(inp, r) {
+    var monthly = (inp.dj - inp.dw) * r / 100 / 12;
+    if (monthly < 0) monthly = 0;
+    var rentYear = monthly * 12;
+    var rate = creditRate(inp.gross);
+    var credit = Math.min(rentYear, 1000) * rate * 1.1;
+    return inp.dw * inp.depRate / 100 + rentYear + inp.adminW * 12 - credit;
+  }
+
+  function breakEvenRate(inp, target) {
+    var lo = -20, hi = 30;
+    var fLo = wolseCostAt(inp, lo) - target;
+    var fHi = wolseCostAt(inp, hi) - target;
+    if (fLo > 0) return null;   /* 아주 낮은 전환율에서도 월세가 비쌈 */
+    if (fHi < 0) return null;   /* 아주 높은 전환율에서도 월세가 쌈 */
+    for (var i = 0; i < 80; i++) {
+      var mid = (lo + hi) / 2;
+      var fm = wolseCostAt(inp, mid) - target;
+      if (fm < 0) lo = mid; else hi = mid;
+    }
+    return (lo + hi) / 2;
+  }
+
+  function render() {
+    var inp = readInputs();
+    var j = jeonseCost(inp);
+    var w = wolseCost(inp);
+    var diff = j.total - w.total;   /* 양수면 월세가 유리 */
+    var absDiff = Math.abs(diff);
+
+    /* 상단 */
+    if (absDiff < 1) {
+      el('hero-value').textContent = '두 쪽이 거의 같음';
+      el('hero-sub').textContent = '연간 차이 1만원 미만입니다. 보증금 부담과 계약 기간을 기준으로 고르세요.';
+    } else {
+      var winner = diff > 0 ? '월세' : '전세';
+      el('hero-value').textContent = winner + '가 연 ' + man(absDiff) + ' 유리';
+      el('hero-sub').textContent = '월 환산 ' + man(absDiff / 12) + ' · ' + inp.period + '년 누적 ' + man(absDiff * inp.period) +
+        ' · 전세 연 ' + man(j.total) + ' vs 월세 연 ' + man(w.total);
+    }
+    el('hero-value').classList.remove('is-negative');
+    el('hero-label').textContent = '연간 실질 주거비 기준 유리한 쪽';
+
+    /* 배지 */
+    var implied = (inp.dj > inp.dw) ? (inp.rent * 12) / (inp.dj - inp.dw) * 100 : 0;
+    var badges = [];
+    badges.push({ cls: 'info', text: '내 전환율 ' + fmt(r1(implied), 2) + '%' });
+    if (implied > LEGAL_RATE) badges.push({ cls: 'danger', text: '법정 상한 5.25% 초과' });
+    if (w.rate > 0) badges.push({ cls: 'ok', text: '월세 세액공제 ' + fmt(w.rate * 100) + '%' });
+    else badges.push({ cls: 'warn', text: '월세 세액공제 대상 아님' });
+    if (w.rentYear > 1000) badges.push({ cls: 'info', text: '월세 공제한도 1,000만원 적용' });
+    if (inp.loanRatio >= 0.8) badges.push({ cls: 'warn', text: '전세대출 80% 이상' });
+    var bh = '';
+    for (var i = 0; i < badges.length; i++) bh += '<span class="badge ' + badges[i].cls + '">' + badges[i].text + '</span>';
+    el('jw-badges').innerHTML = bh;
+
+    /* 막대 */
+    var maxV = Math.max(j.total, w.total, 1);
+    function bar(label, val, cls) {
+      var pct = clamp(val / maxV * 100, 1, 100);
+      return '<div class="bar-row"><div class="bar-head"><span>' + label + '</span><span class="bar-val">연 ' + man(val) + '</span></div>' +
+        '<div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + pct.toFixed(1) + '%"></div></div></div>';
+    }
+    el('jw-bars').innerHTML = bar('전세 (이자+기회비용+관리비)', j.total, diff > 0 ? 'bad' : 'good') +
+      bar('월세 (보증금 기회비용+월세+관리비−공제)', w.total, diff > 0 ? 'good' : 'bad');
+
+    /* 표 */
+    var rows = '';
+    function row(label, a, b, cls) {
+      rows += '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + a + '</td><td class="amt">' + b + '</td></tr>';
+    }
+    row('보증금', man(inp.dj), man(inp.dw));
+    row('전세대출', man(j.loan), '—');
+    row('대출 이자 (연)', man(j.interest), '—');
+    row('보증금 기회비용 (연)', man(j.opp), man(w.opp));
+    row('월세 (연)', '—', man(w.rentYear));
+    row('관리비 (연)', man(j.admin), man(w.admin));
+    row('월세 세액공제 (−)', '—', '−' + man(w.credit));
+    row('연간 합계', man(j.total), man(w.total), 'is-key');
+    row('월 환산', man(j.total / 12), man(w.total / 12), 'is-total');
+    row(inp.period + '년 누적', man(j.total * inp.period), man(w.total * inp.period));
+    row('상대 대비 차이', diff < 0 ? '−' + man(absDiff) : '—', diff > 0 ? '−' + man(absDiff) : '—');
+    el('jw-body').innerHTML = rows;
+
+    el('jw-note').innerHTML = '<strong>계산 가정:</strong> 전세대출은 이자만 비용으로 보고 원금 상환은 넣지 않았습니다. ' +
+      '양쪽 보증금에는 같은 예금 금리 ' + fmt(inp.depRate, 1) + '%의 기회비용을 적용했습니다. ' +
+      '월세 세액공제는 총급여 기준 공제율(' + fmt(w.rate * 100) + '%)과 연 1,000만원 한도, 지방소득세 10%를 반영했습니다. ' +
+      '전세대출 보증료·중개수수료·이사비, 월세 인상과 보증금 상승은 반영하지 않았습니다.';
+
+    /* 손익분기 전환율 */
+    el('implied-rate').textContent = inp.dj > inp.dw ? fmt(r1(implied), 2) + '%' : '—';
+    var bep = breakEvenRate(inp, j.total);
+    el('bep-rate').textContent = bep === null ? '범위 밖' : fmt(r1(bep), 2) + '%';
+    el('legal-rate').textContent = fmt(r1(LEGAL_RATE), 2) + '%';
+
+    var verdict, vsub, note;
+    if (inp.dj <= inp.dw) {
+      verdict = '전세 보증금이 더 작음';
+      vsub = '전세 보증금이 월세 보증금보다 커야 전환율을 계산할 수 있습니다.';
+      note = '보증금 조건을 다시 확인하세요.';
+    } else if (bep === null) {
+      verdict = diff > 0 ? '월세가 유리' : '전세가 유리';
+      vsub = '전환율 0~30% 범위에서 비용이 역전되지 않습니다.';
+      note = '입력한 조건에서는 전환율이 얼마든 한쪽이 계속 유리합니다. 대출 비중과 관리비 차이를 확인하세요.';
+    } else {
+      var gap = implied - bep;
+      if (gap < -0.05) {
+        verdict = '월세가 유리';
+        vsub = '내 전환율이 손익분기보다 ' + fmt(r1(-gap), 2) + '%p 낮습니다.';
+      } else if (gap > 0.05) {
+        verdict = '전세가 유리';
+        vsub = '내 전환율이 손익분기보다 ' + fmt(r1(gap), 2) + '%p 높습니다.';
+      } else {
+        verdict = '거의 같음';
+        vsub = '내 전환율과 손익분기가 ' + fmt(r1(Math.abs(gap)), 2) + '%p 차이입니다.';
+      }
+      note = '내 계약 전환율 ' + fmt(r1(implied), 2) + '%는 (월세 ' + fmt(inp.rent) + '만원 × 12) ÷ (전세보증금 ' +
+        fmt(inp.dj) + '만원 − 월세보증금 ' + fmt(inp.dw) + '만원)으로 계산했습니다. ' +
+        '법정 상한 ' + fmt(r1(LEGAL_RATE), 2) + '%(기준금리 ' + fmt(BASE_RATE, 2) + '% + 2%p)를 넘으면 임대인이 전환율을 낮춰야 할 수 있습니다.';
+    }
+    el('verdict').textContent = verdict;
+    el('verdict-sub').textContent = vsub;
+    el('bep-note').textContent = note;
+  }
+
+  function reset() {
+    el('dj').value = '30000';
+    el('loanRatio').value = '80';
+    el('loanRate').value = '4.63';
+    el('depRate').value = '3.0';
+    el('adminJ').value = '7';
+    el('dw').value = '3000';
+    el('rent').value = '90';
+    el('adminW').value = '12';
+    el('gross').value = '5000';
+    el('period').value = '2';
+    render();
+  }
+
+  var form = el('jw-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+  var resetBtn = el('reset-btn');
+  if (resetBtn) resetBtn.addEventListener('click', reset);
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 */
+  var themeBtn = el('theme-toggle');
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (err) { /* 무시 */ } }
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+    });
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') applyTheme(saved, false);
+    } catch (err) { /* 무시 */ }
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

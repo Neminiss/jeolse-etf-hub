@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>실손보험 전환 손익 계산기 | 1~3세대 vs 4·5세대 5년·10년 누적 비교 (2026)</title>
+<meta name="description" content="지금 실손보험(1·2·3세대)을 유지할 때와 4세대·5세대로 전환할 때의 5년·10년 누적 총비용(보험료+자기부담금)을 계산합니다. 비급여 할인·할증 5단계, 중증 자기부담 상한 500만원, 5세대 보장 축소 항목까지 반영. 무료·설치 없음.">
+<meta name="keywords" content="실손보험 계산기, 4세대 실손 전환, 5세대 실손보험, 실손보험료 비교, 비급여 할인 할증, 실손 자기부담금, 5세대 실손 보험료 인하, 실손 계약전환 할인, 1세대 2세대 3세대 실손">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="실손보험 전환 손익 계산기 | 1~3세대 vs 4·5세대 (2026)">
+<meta property="og:description" content="보험료만 비교하면 놓치는 자기부담금까지 넣어 5년·10년 누적 총비용으로 실손 전환 손익을 계산합니다.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="실손보험 전환 손익 계산기 | 1~3세대 vs 4·5세대 (2026)">
+<meta name="twitter:description" content="유지 vs 4세대 vs 5세대 — 5년·10년 누적 보험료+자기부담금 비교, 비급여 할인·할증 5단계 시뮬레이션.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+
+<!--
+  Google AdSense 연결 방법
+  1) https://adsense.google.com 에서 사이트를 추가하고 심사를 요청합니다.
+  2) 승인되면 아래 스크립트의 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꿉니다.
+  3) 본문의 <aside class="ad-slot"> 안쪽 주석 위치에 광고 단위 코드를 넣습니다.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/#app",
+      "name": "실손보험 1~3세대 유지 vs 4·5세대 전환 손익 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "InsuranceCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "현재 가입한 1·2·3세대 실손보험을 유지할 때와 4세대·5세대로 전환할 때의 5년·10년 누적 총비용(보험료+자기부담금)을 비교하고, 비급여 할인·할증 5단계와 손익분기 시점을 계산합니다.",
+      "featureList": [
+        "1·2·3세대 유지 vs 4세대·5세대 전환 5년·10년 누적 총비용 비교",
+        "세대별 급여·비급여 자기부담률과 5세대 중증 자기부담 상한(연 500만원) 반영",
+        "비급여 보험금 수령액에 따른 할인·할증 5단계 시뮬레이션",
+        "보험료 인상률·병원비 증가율·연령 요율을 반영한 장기 추계",
+        "전환 손익분기 시점(몇 년차에 본전인지) 계산"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "실손보험 전환 손익 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/silson-insurance/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "4세대·5세대 실손으로 바꾸면 무조건 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 보험료는 낮아지지만 자기부담률과 보장 범위가 달라져, 병원을 거의 가지 않는 사람은 유리하고 비급여 치료를 자주 받는 사람은 불리할 수 있습니다. 이 계산기처럼 5년·10년 누적 총비용(보험료+자기부담금)으로 비교해야 판단할 수 있습니다. 4세대에서 5세대로 넘어가면 비중증 비급여 자기부담률이 30%에서 50%로 오르고 보장한도는 5천만원에서 1천만원으로 줄어듭니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5세대 실손보험 보험료는 얼마나 싼가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 5월 6일 출시된 5세대 실손보험은 4세대 대비 약 30% 저렴하고, 1·2세대보다는 최소 50% 이상 저렴한 수준으로 안내됐습니다. 급여 주계약과 중증 비급여 특약1만 가입하면 4세대의 약 50% 수준입니다. 다만 실제 보험료는 나이·성별·가입 특약·보험사에 따라 크게 달라지므로, 이 계산기의 전환 보험료는 보험사 견적 또는 보험다모아 비교 결과로 바꿔 넣는 것이 정확합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "비급여 할인·할증 5단계는 어떻게 적용되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4세대 실손은 보험료 갱신 전 1년간 받은 비급여 보험금에 따라 5개 등급으로 나눠 비급여 특약 보험료를 조정합니다. 보험금이 없으면 할인(약 -5%, 회사별 상이), 100만원 미만은 유지, 100만~150만원은 +100%, 150만~300만원은 +200%, 300만원 이상은 +300%입니다. 할증은 비급여 특약 보험료에만 적용되고(전체 보험료의 약 60% 수준), 등급은 1년마다 초기화되며 암·뇌혈관·심장질환 등 산정특례 대상 질환의 비급여 의료비는 산정에서 제외됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1·2세대 초기 가입자도 5세대로 갈 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "갑니다. 2013년 3월 이전 계약으로 재가입 조건이 없는 1·2세대 초기 가입자는 원하지 않으면 기존 계약을 유지할 수 있습니다. 대신 2026년 11월부터 선택형 할인 특약(도수·체외충격파·비급여 주사 면책, 비급여 MRI 면책, 자기부담률 20% 상향 중 선택)과 계약전환 할인이 시행됩니다. 계약전환 할인은 5세대로 옮기면 일정 기간 보험료를 깎아 주는 제도로, 예시로 3년간 50% 할인이 제시됐고 6개월간 시행 후 연장 여부를 검토합니다. 전환 후 6개월 안에 청약을 철회하면 기존 계약으로 돌아갈 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3세대나 2세대 후기 가입자는 자동으로 5세대가 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "재가입 주기가 도래하면 그 시점에 판매 중인 약관으로 다시 맺어지므로 5세대가 적용됩니다. 2세대 후기(2013년 4월 이후 가입)와 3세대의 재가입 주기는 15년, 4세대는 5년입니다. 즉 3세대 가입자는 가입 시점에 따라 2032~2036년 사이에, 4세대 가입자는 2026년 7월부터 가입일 기준 5년마다 순차적으로 5세대 약관으로 넘어갑니다. 재가입을 거부하면 실손 보장이 종료되므로, 질병 이력이 있다면 사실상 선택지가 아닙니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5세대에서 보장이 줄어드는 항목은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "비중증 비급여(특약2)는 보상한도가 연 1천만원(통원 일당 20만원, 병·의원 입원 회당 300만원)으로 줄고 자기부담률이 50%로 오릅니다. 도수·체외충격파·증식치료 등 근골격계 물리치료, 비급여 주사제, 미등재 신의료기술은 특약2 보장에서 제외됩니다. 반면 중증 비급여(특약1)는 한도 5천만원·자기부담 30%로 유지되고, 상급·종합병원 입원은 연간 자기부담 상한 500만원이 새로 생겨 보장이 강화됩니다. 급여는 입원 20%, 통원은 건강보험 본인부담률과 연동됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .form-group{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .group-title{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  .group-desc{margin:-4px 0 0;color:var(--muted);font-size:.76rem;line-height:1.5}
+  .field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero .lead,.prose p,.faq-body,.check-card p,.note,.summary-table caption,.table-note{word-break:keep-all}
+  .summary-table td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .summary-table th.amt{text-align:right}
+  .summary-table tr.is-key th,.summary-table tr.is-key td{background:var(--surface-2);font-weight:800;color:var(--text)}
+  .summary-table tr.is-best th,.summary-table tr.is-best td{background:rgba(16,185,129,.10)}
+  .summary-table tr.is-total th,.summary-table tr.is-total td{border-top:2px solid var(--line-strong);font-weight:800;color:var(--text)}
+  .inline-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .gen-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-top:14px}
+  .gen-card{padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+  .gen-card h4{margin:0 0 4px;font-size:.92rem;font-weight:800}
+  .gen-card span{display:block;color:var(--muted);font-size:.74rem;font-weight:700}
+  .gen-card p{margin:6px 0 0;color:var(--text-soft);font-size:.78rem;line-height:1.55}
+  .table-note{margin:10px 0 0;color:var(--muted);font-size:.78rem;line-height:1.65}
+  @media (max-width:520px){.field-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgsil)"></rect>
+        <path d="M16 8.5c2.6 3 4.6 5.4 4.6 8.2A4.6 4.6 0 0 1 16 21.3a4.6 4.6 0 0 1-4.6-4.6c0-2.8 2-5.2 4.6-8.2Z" fill="#fff"></path>
+        <path d="M13 23.6h6" stroke="#fff" stroke-width="2" stroke-linecap="round"></path>
+        <defs><linearGradient id="bgsil" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../salary-net/">연봉 실수령</a>
+      <a href="../jeonse-vs-wolse/">전세 vs 월세</a>
+      <a href="../../#popular-tools">인기 도구</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 5월 5세대 출시 반영 · 무료 · 설치 없음</p>
+      <h1>실손보험, 바꾸는 게 이득일까?<br><span class="grad">유지 vs 4세대 vs 5세대</span></h1>
+      <p class="lead">
+        보험료만 보면 5세대가 싸 보입니다. 하지만 자기부담률이 오르고 비급여 보장이 줄면 병원을 찾는 사람에게는 오히려 손해일 수 있습니다.
+        지금 세대를 유지할 때와 4세대·5세대로 옮길 때의 <strong>5년·10년 누적 총비용</strong>을 나란히 계산합니다.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">5세대 보험료 <strong>약 30%</strong> 인하</span>
+        <span class="chip" role="listitem">비중증 비급여 자기부담 <strong>50%</strong></span>
+        <span class="chip" role="listitem">중증 입원 자기부담 상한 <strong>500만원</strong></span>
+        <span class="chip" role="listitem">비급여 할인·할증 <strong>5단계</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">전환 손익 계산하기</a>
+        <a class="btn btn-ghost" href="#generations">세대별 보장 비교</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 보험료·보장 내용은 보험사 약관과 가입 시점에 따라 달라집니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>실손보험 전환 손익 계산기</h2>
+      <p>왼쪽에 현재 가입 정보와 병원비를 넣으면 오른쪽에서 유지·4세대·5세대의 누적 총비용이 즉시 계산됩니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>내 실손보험과 의료 이용 패턴</h3>
+        <p>금액은 모두 만원 단위입니다. 병원비는 최근 1년간 실제로 낸 금액 또는 앞으로 1년간 예상 금액을 넣으세요.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="silson-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 현재 계약</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="age">나이</label>
+                <div class="input-wrap">
+                  <input id="age" type="number" inputmode="numeric" min="0" max="100" step="1" value="40">
+                  <span class="unit">세</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="gen">현재 가입 세대</label>
+                <div class="input-wrap">
+                  <select id="gen">
+                    <option value="1">1세대 (~2009.9)</option>
+                    <option value="2" selected>2세대 (2009.10~2017.3)</option>
+                    <option value="3">3세대 (2017.4~2021.6)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="premium">현재 월 보험료</label>
+              <div class="input-wrap">
+                <input id="premium" type="number" inputmode="numeric" min="0" step="1" value="12">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">가족 단위가 아니라 본인 1인 기준으로 넣으세요. 12만원이면 120,000원입니다.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 1년간 병원비</h3>
+            <div class="field">
+              <label for="medSal">급여(건강보험이 적용되는) 병원비</label>
+              <div class="input-wrap">
+                <input id="medSal" type="number" inputmode="numeric" min="0" step="10" value="150">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">입원·외래·약제비에서 건강보험이 부담하고 남은 본인부담금이 아니라, 병원이 청구한 급여 의료비 총액입니다.</p>
+            </div>
+            <div class="field">
+              <label for="medNon">비급여 병원비</label>
+              <div class="input-wrap">
+                <input id="medNon" type="number" inputmode="numeric" min="0" step="10" value="250">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">도수치료·체외충격파·비급여 주사·MRI·미용 목적이 아닌 비급여 검사·치료비 합계입니다.</p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="severeShare">비급여 중 중증 질환 치료 비중</label>
+                <div class="input-wrap">
+                  <input id="severeShare" type="number" inputmode="numeric" min="0" max="100" step="5" value="30">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">암·뇌혈관·심장질환·희귀난치질환 등 산정특례 대상. 5세대에서 특약1(중증)로 보장됩니다.</p>
+              </div>
+              <div class="field">
+                <label for="excludedShare">5세대에서 빠지는 비중증 비중</label>
+                <div class="input-wrap">
+                  <input id="excludedShare" type="number" inputmode="numeric" min="0" max="100" step="5" value="30">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">도수·체외충격파·비급여 주사·미등재 신의료기술은 특약2에서 보장하지 않습니다(2025년 비급여 보험금의 27.3%).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">③ 전환 조건</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="p4">4세대 예상 월 보험료</label>
+                <div class="input-wrap">
+                  <input id="p4" type="number" inputmode="numeric" min="0" step="1" value="7">
+                    <span class="unit">만원</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="p5">5세대 예상 월 보험료</label>
+                <div class="input-wrap">
+                  <input id="p5" type="number" inputmode="numeric" min="0" step="1" value="5">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+            </div>
+            <p class="hint">기본값은 세대별 평균 차이(4세대 = 현재의 45~70%, 5세대 = 4세대의 70%)로 자동 추정한 값입니다. 보험사 견적을 받았다면 그 금액으로 바꿔 넣으세요.</p>
+            <div class="inline-actions">
+              <button class="btn btn-ghost btn-sm" type="button" id="estimate-btn">전환 보험료 자동 추정</button>
+              <span class="hint">보험다모아·보험사 앱에서 내 조건 견적을 확인할 수 있습니다.</span>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="infl">보험료 연 인상률</label>
+                <div class="input-wrap">
+                  <input id="infl" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="5">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">실손은 매년 갱신되며 최근 인상률은 5~10% 수준입니다.</p>
+              </div>
+              <div class="field">
+                <label for="medInfl">병원비 연 증가율</label>
+                <div class="input-wrap">
+                  <input id="medInfl" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="5">
+                  <span class="unit">%</span>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="nonClaim">직전 1년 비급여 보험금 수령액</label>
+              <div class="input-wrap">
+                <input id="nonClaim" type="number" inputmode="numeric" min="0" step="10" value="0">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">4세대·5세대 특약2의 할인·할증 등급을 정합니다. 100만원 미만이면 유지, 300만원 이상이면 +300%입니다.</p>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="silson-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="hero-label">10년 누적 기준 유리한 선택</span>
+            <strong class="result-value" id="hero-value">—</strong>
+            <span class="result-sub" id="hero-sub"></span>
+          </div>
+
+          <div class="badges" id="silson-badges"></div>
+
+          <div class="bars" id="silson-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>유지·4세대·5세대 10년 누적 총비용 (단위: 만원)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">항목</th>
+                  <th scope="col" class="amt" id="th-keep">유지</th>
+                  <th scope="col" class="amt">4세대</th>
+                  <th scope="col" class="amt">5세대</th>
+                </tr>
+              </thead>
+              <tbody id="silson-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="silson-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="changes">
+    <div class="section-head">
+      <h2>비급여 할인·할증 5단계 시뮬레이션</h2>
+      <p>4세대·5세대는 지난 1년 비급여 보험금에 따라 다음 해 비급여 특약 보험료가 달라집니다. 내 등급이 바뀌면 10년 누적액이 얼마나 달라지는지 확인하세요.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>내 등급: <span id="grade-now">2단계 · 유지</span></h3>
+        <p>입력한 직전 1년 비급여 보험금 수령액 기준입니다. 등급은 1년마다 초기화되고, 암·뇌혈관·심장질환 등 산정특례 대상 비급여는 산정에서 빠집니다.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>비급여 보험료 할인·할증 5단계 (4세대 기준, 5세대 특약2도 동일 구조)</caption>
+          <thead>
+            <tr>
+              <th scope="col">등급</th>
+              <th scope="col">직전 1년 비급여 보험금</th>
+              <th scope="col">할인·할증률</th>
+              <th scope="col" class="amt">4세대 월 보험료</th>
+              <th scope="col" class="amt">10년 누적 총비용</th>
+            </tr>
+          </thead>
+          <tbody id="grade-body"></tbody>
+        </table>
+      </div>
+      <p class="table-note" id="grade-note"></p>
+    </div>
+  </section>
+
+  <section class="shell" id="generations">
+    <div class="section-head">
+      <h2>실손보험 세대별 보장 구조</h2>
+      <p>2026년 12월 기준 약관 구조입니다. 같은 4세대라도 가입 시기와 특약에 따라 세부 조건이 다를 수 있습니다.</p>
+    </div>
+
+    <div class="gen-grid">
+      <article class="gen-card">
+        <h4>1세대 <span>~2009년 9월</span></h4>
+        <p>급여 자기부담 0~10%, 비급여 0~20%. 재가입 조건이 없어 약관이 그대로 유지되지만 보험료 인상 폭이 큰 편입니다.</p>
+      </article>
+      <article class="gen-card">
+        <h4>2세대 <span>2009.10~2017.3</span></h4>
+        <p>약관 표준화. 급여 10~20%, 비급여 20%. 가입자 비중이 가장 큰 세대이고 재가입 주기는 15년(2013.4 이후 가입분)입니다.</p>
+      </article>
+      <article class="gen-card">
+        <h4>3세대 <span>2017.4~2021.6</span></h4>
+        <p>급여 10~20%, 비급여 30%. 도수·주사·MRI 등 3대 비급여를 특약으로 분리해 횟수·금액 한도를 두었습니다.</p>
+      </article>
+      <article class="gen-card">
+        <h4>4세대 <span>2021.7~2026.4</span></h4>
+        <p>급여 20%, 비급여 30%. 재가입 주기 5년, 비급여 이용량에 따른 할인·할증 도입. 2026년 7월부터 재가입 만기가 순차 도래합니다.</p>
+      </article>
+      <article class="gen-card">
+        <h4>5세대 <span>2026.5~</span></h4>
+        <p>급여 입원 20%·통원은 건보 본인부담률 연동, 중증 비급여 30%(한도 5천만)·비중증 50%(한도 1천만). 보험료는 4세대 대비 약 30% 낮습니다.</p>
+      </article>
+    </div>
+
+    <div class="table-wrap" style="margin-top:18px">
+      <table class="summary-table">
+        <caption>4세대 vs 5세대 보장 비교 (2026년 5월 금융위원회 발표)</caption>
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">4세대</th><th scope="col">5세대 중증(특약1)</th><th scope="col">5세대 비중증(특약2)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">보상한도</th><td>연 5천만원, 통원 회당 20만원</td><td>연 5천만원, 통원 회당 20만원</td><td>연 1천만원, 통원 일당 20만원, 병·의원 입원 회당 300만원</td></tr>
+          <tr><th scope="row">자기부담률</th><td>입원 30%, 통원 Max[30%, 3만원]</td><td>입원 30%, 통원 Max[30%, 3만원]</td><td>입원 50%, 통원 Max[50%, 5만원]</td></tr>
+          <tr><th scope="row">자기부담 상한</th><td>없음</td><td>상급·종합병원 입원 연 500만원 신설</td><td>없음</td></tr>
+          <tr><th scope="row">보장 제외</th><td>미용·성형 등</td><td>미용·성형 등</td><td>+ 미등재 신의료기술, 근골격계 물리치료, 비급여 주사제</td></tr>
+          <tr><th scope="row">할인·할증</th><td>이용량에 따라 적용</td><td>제외</td><td>적용(무사고 할인 포함)</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">급여는 4세대·5세대 모두 입원 20%이고, 5세대 통원은 건강보험 본인부담률과 연동해 최대 60%까지 적용됩니다. 이 계산기는 통원 급여를 20%로 두고 계산하므로, 통원이 많은 경우 5세대 비용이 실제로는 더 커질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>2026년 실손보험, 무엇이 달라졌나</h2>
+      <p>2026년 5월 6일 5세대 출시와 11월 전환 할인 시행을 기준으로 정리했습니다.</p>
+    </div>
+
+    <div class="prose">
+      <h3>1. 5세대 실손 — 보험료는 낮추고, 중증 보장은 두텁게</h3>
+      <p>2026년 5월 6일부터 16개 보험사(생명 7·손해 9)가 5세대 실손을 판매합니다. 급여는 입원 20%로 유지하고 통원은 건강보험 본인부담률과 연동했으며, 임신·출산과 발달장애 관련 급여 의료비가 새로 보장됩니다. 비급여는 중증(특약1)과 비중증(특약2)으로 나눠, 중증은 기존 보장(한도 5천만원·자기부담 30%)을 유지하면서 상급·종합병원 입원에 연간 자기부담 상한 500만원을 새로 두었습니다. 비중증은 한도 1천만원·자기부담 50%로 조정되고, 도수·체외충격파·비급여 주사·미등재 신의료기술은 보장에서 빠집니다.</p>
+      <p>보험료는 4세대 대비 약 30%, 1·2세대보다 최소 50% 이상 낮은 수준으로 안내됐습니다. 급여 주계약과 특약1만 고르면 4세대의 약 50% 수준입니다. 다만 이는 평균적인 안내이고, 실제 보험료는 나이·성별·특약·보험사별 요율에 따라 크게 달라집니다.</p>
+
+      <h3>2. 전환은 자동인가, 선택인가</h3>
+      <p>4세대 가입자는 재가입 주기 5년이 도래할 때 판매 중인 약관으로 다시 맺어지므로 5세대가 적용됩니다. 2021년 7월 가입자는 2026년 7월부터 순차적으로 만기가 옵니다. 2세대 후기(2013년 4월 이후)와 3세대는 재가입 주기 15년이라 2032~2036년 사이에 넘어갑니다. 반면 2013년 3월 이전 계약으로 재가입 조건이 없는 1·2세대 초기 가입자는 원하지 않으면 기존 계약을 유지할 수 있습니다.</p>
+
+      <h3>3. 2026년 11월부터 초기 가입자 부담 경감</h3>
+      <p>선택형 할인 특약과 계약전환 할인이 2026년 11월부터 시행됩니다. 선택형 할인 특약은 기존 1·2세대를 유지하면서 ① 근골격계 물리치료·체외충격파·비급여 주사 면책, ② 비급여 MRI·MRA 면책, ③ 자기부담률 20% 상향 중 원하는 옵션을 골라 보험료를 할인받는 제도로, 전부 선택하면 1세대 약 40%대·2세대 30%대 할인이 예상됩니다. 계약전환 할인은 5세대로 옮길 때 일정 기간 보험료를 깎아 주는 제도로, 3년간 50% 할인 예시가 제시됐고 6개월 시행 후 연장 여부를 검토합니다. 전환 후 6개월 안에 청약을 철회하면 기존 계약으로 돌아갈 수 있습니다.</p>
+
+      <h3>4. 비급여 할인·할증 — 1년 단위로 초기화</h3>
+      <p>4세대는 2024년 7월 1일 갱신분부터 비급여 보험료 차등제가 적용됩니다. 직전 1년 비급여 보험금이 없으면 할인(약 5% 내외, 회사별 상이), 100만원 미만은 유지, 100만~150만원은 +100%, 150만~300만원은 +200%, 300만원 이상은 +300%입니다. 할증은 비급여 특약 보험료에만 붙고(주계약+비급여 특약 가입 시 전체 보험료의 약 60%가 비급여), 등급은 매년 원점에서 다시 계산됩니다. 5세대도 비중증 특약2에 같은 구조가 적용되고, 직전 2년간 특약2 보험금이 없으면 전체 보험료 10%를 깎는 무사고 할인이 있습니다.</p>
+
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>2026년 실손보험 핵심 숫자</caption>
+          <thead><tr><th scope="col">항목</th><th scope="col">기준</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">5세대 출시</th><td>2026년 5월 6일 (신한EZ손보 6월 1일)</td></tr>
+            <tr><th scope="row">5세대 보험료</th><td>4세대 대비 약 30% 저렴, 1·2세대보다 50% 이상 저렴</td></tr>
+            <tr><th scope="row">비중증 비급여</th><td>연 1천만원 한도, 자기부담 50%</td></tr>
+            <tr><th scope="row">중증 비급여</th><td>연 5천만원 한도, 자기부담 30%, 상급·종합병원 입원 자기부담 상한 500만원</td></tr>
+            <tr><th scope="row">재가입 주기</th><td>4세대·5세대 5년, 2세대 후기·3세대 15년, 1세대 초기 없음</td></tr>
+            <tr><th scope="row">초기 가입자 전환 할인</th><td>2026년 11월 시행, 5세대 보험료 3년 50% 할인 예시</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">근거: 금융위원회·금융감독원 「5세대 실손의료보험 출시」(2026.5.6), 「5세대 실손보험 Q&amp;A」(2026.5), 금융위원회 「4세대 실손의료보험 비급여 보험료 할인·할증 시행」(2024.6.7). 보험료와 보장 내용은 보험사별 약관이 우선하며, 세대 구분과 재가입 시점은 가입 증권에서 확인하세요.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>실손보험 전환에서 가장 많이 묻는 6가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>4세대·5세대 실손으로 바꾸면 무조건 유리한가요?</summary>
+        <div class="faq-body"><p>아닙니다. 보험료는 낮아지지만 자기부담률과 보장 범위가 달라집니다. 병원을 거의 가지 않는 사람은 보험료 절감이 그대로 이득이지만, 비급여 치료를 자주 받는 사람은 자기부담금이 늘어 오히려 손해일 수 있습니다. 특히 4세대에서 5세대로 가면 비중증 비급여 자기부담률이 <strong>30%에서 50%</strong>로 오르고 보장한도가 5천만원에서 1천만원으로 줄어듭니다. 이 계산기처럼 5년·10년 누적 총비용으로 비교해야 판단할 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>5세대 실손보험 보험료는 얼마나 싼가요?</summary>
+        <div class="faq-body"><p>금융위원회는 5세대가 4세대 대비 약 30%, 1·2세대보다 최소 50% 이상 저렴하고, 급여 주계약과 중증 비급여 특약1만 가입하면 4세대의 약 50% 수준이라고 안내했습니다. 다만 이는 평균적인 수치이고 실제 보험료는 나이·성별·특약·보험사 요율에 따라 크게 달라집니다. 이 계산기의 전환 보험료는 자동 추정값이므로, <strong>보험다모아나 보험사 앱에서 받은 내 조건 견적</strong>으로 바꿔 넣으면 결과가 정확해집니다.</p></div>
+      </details>
+      <details>
+        <summary>비급여 할인·할증 5단계는 어떻게 적용되나요?</summary>
+        <div class="faq-body"><p>보험료 갱신 전 1년간 받은 비급여 보험금에 따라 5개 등급으로 나눠 비급여 특약 보험료를 조정합니다. 보험금이 없으면 할인(약 -5%, 회사별 상이), 100만원 미만은 유지, 100만~150만원은 +100%, 150만~300만원은 +200%, 300만원 이상은 +300%입니다. 할증은 비급여 특약에만 붙고(전체 보험료의 약 60% 수준), 등급은 1년마다 초기화됩니다. 암·뇌혈관·심장질환 등 산정특례 대상 질환과 장기요양 1·2등급 판정자의 비급여 의료비는 등급 산정에서 제외됩니다.</p></div>
+      </details>
+      <details>
+        <summary>1·2세대 초기 가입자도 5세대로 갈 수 있나요?</summary>
+        <div class="faq-body"><p>갈 수 있지만 선택입니다. 2013년 3월 이전 계약으로 재가입 조건이 없는 가입자는 기존 계약을 유지할 수 있습니다. 대신 2026년 11월부터 <strong>선택형 할인 특약</strong>(도수·체외충격파·비급여 주사 면책, 비급여 MRI 면책, 자기부담률 20% 상향 중 선택)과 <strong>계약전환 할인</strong>(5세대 전환 시 일정 기간 보험료 할인, 3년 50% 예시)이 시행됩니다. 전환 후 6개월 안에 청약을 철회하면 기존 계약으로 돌아갈 수 있으니, 전환 전후 견적을 함께 받아 비교하세요.</p></div>
+      </details>
+      <details>
+        <summary>3세대나 2세대 후기 가입자는 자동으로 5세대가 되나요?</summary>
+        <div class="faq-body"><p>재가입 주기가 도래하면 그 시점에 판매 중인 약관으로 다시 맺어지므로 5세대가 적용됩니다. 2세대 후기와 3세대의 재가입 주기는 15년, 4세대는 5년입니다. 3세대 가입자는 가입 시점에 따라 2032~2036년 사이에, 4세대 가입자는 2026년 7월부터 가입일 기준 5년마다 순차적으로 넘어갑니다. 재가입을 거부하면 실손 보장 자체가 종료되고, 새로 가입하려면 그때의 건강 상태로 심사를 받아야 하므로 질병 이력이 있다면 사실상 선택지가 아닙니다.</p></div>
+      </details>
+      <details>
+        <summary>5세대에서 보장이 줄어드는 항목은 무엇인가요?</summary>
+        <div class="faq-body"><p>비중증 비급여(특약2)는 보상한도가 연 1천만원(통원 일당 20만원, 병·의원 입원 회당 300만원)으로 줄고 자기부담률이 50%로 오릅니다. 도수·체외충격파·증식치료 등 근골격계 물리치료, 비급여 주사제, 미등재 신의료기술은 특약2 보장에서 제외됩니다. 반면 중증 비급여(특약1)는 한도 5천만원·자기부담 30%로 유지되고 상급·종합병원 입원에 연간 자기부담 상한 500만원이 새로 생겨 보장이 강화됩니다. 급여는 입원 20%, 통원은 건강보험 본인부담률과 연동됩니다.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>전환 견적을 받기 전에 공식 비교 사이트와 내 보장 내역을 먼저 확인하세요.</p>
+      <!-- 제휴 링크: data-affiliate 값에 맞춰 href를 실제 제휴 URL로 교체하세요. -->
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="https://www.e-insmarket.or.kr" rel="noopener" target="_blank" data-affiliate="insurance-compare">
+        <span class="tool-tag">보험 비교</span>
+        <h3>보험다모아 실손보험 비교</h3>
+        <p>보험개발원이 운영하는 공식 비교 사이트에서 내 나이·성별 기준 실손보험 보험료를 보험사별로 비교할 수 있습니다.</p>
+        <span class="tool-cta">보험료 비교하기 →</span>
+      </a>
+      <a class="tool-card" href="https://fine.fss.or.kr" rel="noopener" target="_blank" data-affiliate="fss-fine">
+        <span class="tool-tag">금융감독원</span>
+        <h3>파인에서 내 보험 찾기</h3>
+        <p>가입한 실손보험이 몇 세대인지, 재가입 주기가 언제인지 내 계약 기준으로 조회할 수 있습니다.</p>
+        <span class="tool-cta">내 계약 조회하기 →</span>
+      </a>
+      <a class="tool-card" href="../year-end-tax/" data-affiliate="internal-tax">
+        <span class="tool-tag">의료비 공제</span>
+        <h3>연말정산 환급액 계산기</h3>
+        <p>실손으로 돌려받지 못한 의료비는 연말정산 의료비 세액공제 대상이 될 수 있습니다. 환급액을 함께 확인하세요.</p>
+        <span class="tool-cta">계산해 보기 →</span>
+      </a>
+    </div>
+    <p class="affiliate-disclosure">이 페이지의 일부 링크는 제휴 링크로, 가입 시 운영자에게 소정의 수수료가 지급될 수 있습니다. 이 사이트는 보험을 중개하지 않으며, 상품 추천은 정보 제공 목적입니다. 실제 가입 조건은 보험사 약관을 확인하세요.</p>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 보험료·병원비·나이는 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="../../">홈</a>
+      <a href="../silson-insurance/">실손보험 계산기</a>
+      <a href="../salary-net/">연봉 실수령 계산기</a>
+      <a href="../jeonse-vs-wolse/">전세 vs 월세 계산기</a>
+      <a href="../year-end-tax/">연말정산 계산기</a>
+      <a href="../loan-refinance/">대환대출 계산기</a>
+      <a href="#privacy">개인정보·쿠키</a>
+    </nav>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 단순 추정으로, 보험·금융·법률 자문이 아닙니다. 실제 보험료와 보장 내용은 보험사 약관, 가입 시점, 개인의 건강 상태에 따라 달라질 수 있습니다. 가입·전환 전 보험사 상담과 약관 확인을 권합니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  function el(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n, d) {
+    if (!isFinite(n)) n = 0;
+    d = d || 0;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts.join('.');
+  }
+  function r1(n) { return Math.round(n * 10) / 10; }
+
+  /* ============================================================
+     기준값 (2026년 금융위원회·금감원 발표 기준)
+     ============================================================ */
+  var GENS = {
+    '1': { label: '1세대', period: '~2009.9', sal: 0.10, non: 0.20, p4Ratio: 0.45, renewal: '재가입 조건 없음' },
+    '2': { label: '2세대', period: '2009.10~2017.3', sal: 0.20, non: 0.20, p4Ratio: 0.55, renewal: '재가입 15년' },
+    '3': { label: '3세대', period: '2017.4~2021.6', sal: 0.20, non: 0.30, p4Ratio: 0.70, renewal: '재가입 15년' }
+  };
+  var P4_NON_SHARE = 0.60;   /* 4세대 보험료 중 비급여 특약 비중 */
+  var P5_NON2_SHARE = 0.286; /* 5세대 보험료 중 특약2 비중 추정 */
+  var SEVERE_CAP = 500;      /* 중증 입원 연 자기부담 상한(만원) */
+
+  var GRADES = [
+    { grade: 1, range: '보험금 없음', adj: -0.05, label: '할인 -5%' },
+    { grade: 2, range: '100만원 미만', adj: 0, label: '유지' },
+    { grade: 3, range: '100만~150만원', adj: 1.0, label: '할증 +100%' },
+    { grade: 4, range: '150만~300만원', adj: 2.0, label: '할증 +200%' },
+    { grade: 5, range: '300만원 이상', adj: 3.0, label: '할증 +300%' }
+  ];
+
+  function gradeOf(claim) {
+    if (claim <= 0) return GRADES[0];
+    if (claim < 100) return GRADES[1];
+    if (claim < 150) return GRADES[2];
+    if (claim < 300) return GRADES[3];
+    return GRADES[4];
+  }
+
+  /* 연령별 상대 위험률(30대=1.0 기준 근사). 실제 요율표는 보험사별로 다릅니다. */
+  var AGE_ANCHORS = [[20, 0.62], [30, 0.85], [40, 1.10], [50, 1.55], [60, 2.30], [70, 3.30], [80, 4.60]];
+  function ageFactor(age) {
+    if (age <= AGE_ANCHORS[0][0]) return AGE_ANCHORS[0][1];
+    for (var i = 1; i < AGE_ANCHORS.length; i++) {
+      if (age <= AGE_ANCHORS[i][0]) {
+        var a0 = AGE_ANCHORS[i - 1][0], f0 = AGE_ANCHORS[i - 1][1];
+        var a1 = AGE_ANCHORS[i][0], f1 = AGE_ANCHORS[i][1];
+        return f0 + (f1 - f0) * (age - a0) / (a1 - a0);
+      }
+    }
+    return AGE_ANCHORS[AGE_ANCHORS.length - 1][1];
+  }
+
+  function readInputs() {
+    var genKey = el('gen').value;
+    if (!GENS[genKey]) genKey = '2';
+    return {
+      age: clamp(Math.round(num(el('age').value)), 0, 100),
+      gen: genKey,
+      premium: Math.max(0, num(el('premium').value)),
+      medSal: Math.max(0, num(el('medSal').value)),
+      medNon: Math.max(0, num(el('medNon').value)),
+      severeShare: clamp(num(el('severeShare').value), 0, 100) / 100,
+      excludedShare: clamp(num(el('excludedShare').value), 0, 100) / 100,
+      p4: Math.max(0, num(el('p4').value)),
+      p5: Math.max(0, num(el('p5').value)),
+      infl: clamp(num(el('infl').value), 0, 30) / 100,
+      medInfl: clamp(num(el('medInfl').value), 0, 30) / 100,
+      nonClaim: Math.max(0, num(el('nonClaim').value))
+    };
+  }
+
+  function premiumFactor(plan, adj) {
+    if (plan === 'keep') return 1;
+    if (plan === 'g4') return (1 - P4_NON_SHARE) + P4_NON_SHARE * (1 + adj);
+    return (1 - P5_NON2_SHARE) + P5_NON2_SHARE * (1 + adj);
+  }
+
+  function oopFor(plan, inp, medSal, medNon) {
+    if (plan === 'keep') {
+      var g = GENS[inp.gen];
+      return medSal * g.sal + medNon * g.non;
+    }
+    if (plan === 'g4') {
+      return medSal * 0.20 + medNon * 0.30;
+    }
+    var severe = medNon * inp.severeShare;
+    var nonSevere = medNon - severe;
+    var severeOop = Math.min(severe * 0.30, SEVERE_CAP);
+    var nonOop = nonSevere * inp.excludedShare + nonSevere * (1 - inp.excludedShare) * 0.50;
+    return medSal * 0.20 + severeOop + nonOop;
+  }
+
+  function simulate(plan, inp, baseMonthly, adj) {
+    var rows = [], cum = 0;
+    var afNow = ageFactor(inp.age);
+    for (var t = 1; t <= 10; t++) {
+      var monthly = baseMonthly * Math.pow(1 + inp.infl, t - 1) * (ageFactor(inp.age + t - 1) / afNow) * premiumFactor(plan, adj);
+      var premAnnual = monthly * 12;
+      var scale = Math.pow(1 + inp.medInfl, t - 1);
+      var oop = oopFor(plan, inp, inp.medSal * scale, inp.medNon * scale);
+      var total = premAnnual + oop;
+      cum += total;
+      rows.push({ t: t, monthly: monthly, premAnnual: premAnnual, oop: oop, total: total, cum: cum });
+    }
+    return rows;
+  }
+
+  function breakEven(rows, keepRows) {
+    for (var i = 0; i < rows.length; i++) {
+      if (rows[i].cum < keepRows[i].cum - 0.5) return rows[i].t;
+    }
+    return null;
+  }
+
+  function planName(plan, inp) {
+    if (plan === 'keep') return GENS[inp.gen].label + ' 유지';
+    if (plan === 'g4') return '4세대 전환';
+    return '5세대 전환';
+  }
+
+  function render() {
+    var inp = readInputs();
+    var grade = gradeOf(inp.nonClaim);
+
+    var keepRows = simulate('keep', inp, inp.premium, 0);
+    var g4Rows = simulate('g4', inp, inp.p4, grade.adj);
+    var g5Rows = simulate('g5', inp, inp.p5, grade.adj);
+
+    var plans = [
+      { key: 'keep', rows: keepRows, name: planName('keep', inp) },
+      { key: 'g4', rows: g4Rows, name: planName('g4', inp) },
+      { key: 'g5', rows: g5Rows, name: planName('g5', inp) }
+    ];
+
+    var keep10 = keepRows[9].cum;
+    var best = plans[0];
+    for (var i = 1; i < plans.length; i++) {
+      if (plans[i].rows[9].cum < best.rows[9].cum) best = plans[i];
+    }
+    var altMin = Math.min(g4Rows[9].cum, g5Rows[9].cum);
+    var saving = keep10 - best.rows[9].cum;   /* 전환이 유리할 때의 절감액 */
+    var keepGain = altMin - keep10;           /* 유지가 유리할 때의 차이 */
+
+    /* 상단 결과 */
+    var heroValue;
+    if (best.key === 'keep') {
+      heroValue = keepGain < 1 ? '세 가지 모두 비슷' : '현재 보험료 유지 · 10년 ' + fmt(r1(keepGain)) + '만원 유리';
+    } else {
+      heroValue = saving < 1 ? '세 가지 모두 비슷' : best.name + ' · 10년 ' + fmt(r1(saving)) + '만원 절감';
+    }
+    el('hero-value').textContent = heroValue;
+
+    var heroSub;
+    if (best.key === 'keep') {
+      heroSub = keepGain < 1
+        ? '10년 누적 차이가 1만원 미만입니다. 보장 내용을 우선 비교하세요.'
+        : '전환하면 10년간 최소 ' + fmt(r1(keepGain)) + '만원 더 듭니다. 자기부담금과 보장 축소를 함께 보세요.';
+    } else if (saving < 1) {
+      heroSub = '10년 누적 차이가 1만원 미만입니다. 보장 내용을 우선 비교하세요.';
+    } else {
+      heroSub = '1년차 총비용 ' + fmt(r1(best.rows[0].total)) + '만원 → 10년차 ' + fmt(r1(best.rows[9].total)) + '만원 (연령·물가 반영)';
+    }
+    el('hero-sub').textContent = heroSub;
+    el('hero-label').textContent = '10년 누적 기준 유리한 선택 (입력값 기준)';
+
+    /* 배지 */
+    var badges = [];
+    badges.push({ cls: 'info', text: '비급여 ' + grade.grade + '단계 · ' + grade.label });
+    if (grade.grade >= 3) badges.push({ cls: 'danger', text: '특약2 보험료 할증 대상' });
+    var be5 = breakEven(g5Rows, keepRows);
+    var be4 = breakEven(g4Rows, keepRows);
+    if (be5) badges.push({ cls: 'ok', text: '5세대 ' + be5 + '년차 본전' });
+    if (be4) badges.push({ cls: 'ok', text: '4세대 ' + be4 + '년차 본전' });
+    if (!be4 && !be5) badges.push({ cls: 'warn', text: '10년 내 본전 없음' });
+    var severe = inp.medNon * inp.severeShare;
+    if (severe * 0.30 > SEVERE_CAP) badges.push({ cls: 'info', text: '중증 자기부담 상한 500만원 적용' });
+    if (inp.medNon >= 1000) badges.push({ cls: 'warn', text: '5세대 비중증 한도 1,000만원 초과 가능' });
+    var badgeHtml = '';
+    for (var b = 0; b < badges.length; b++) {
+      badgeHtml += '<span class="badge ' + badges[b].cls + '">' + badges[b].text + '</span>';
+    }
+    el('silson-badges').innerHTML = badgeHtml;
+
+    /* 막대 */
+    var maxCum = Math.max(keep10, g4Rows[9].cum, g5Rows[9].cum, 1);
+    var barHtml = '';
+    for (var p = 0; p < plans.length; p++) {
+      var val = plans[p].rows[9].cum;
+      var pct = clamp(val / maxCum * 100, 2, 100);
+      var cls = plans[p].key === best.key ? 'good' : 'neutral';
+      barHtml += '<div class="bar-row">' +
+        '<div class="bar-head"><span>' + plans[p].name + '</span><span class="bar-val">10년 ' + fmt(r1(val)) + '만원</span></div>' +
+        '<div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + pct.toFixed(1) + '%"></div></div>' +
+        '</div>';
+    }
+    el('silson-bars').innerHTML = barHtml;
+
+    /* 비교 표 */
+    el('th-keep').textContent = GENS[inp.gen].label + ' 유지';
+    var rowsHtml = '';
+    function row(label, v0, v1, v2, opts) {
+      opts = opts || {};
+      var cls = opts.cls ? ' class="' + opts.cls + '"' : '';
+      rowsHtml += '<tr' + cls + '><th scope="row">' + label + '</th><td class="amt">' + v0 + '</td><td class="amt">' + v1 + '</td><td class="amt">' + v2 + '</td></tr>';
+    }
+    row('월 보험료 (1년차)', fmt(r1(keepRows[0].monthly)), fmt(r1(g4Rows[0].monthly)), fmt(r1(g5Rows[0].monthly)));
+    row('연 보험료 (1년차)', fmt(r1(keepRows[0].premAnnual)), fmt(r1(g4Rows[0].premAnnual)), fmt(r1(g5Rows[0].premAnnual)));
+    row('연 자기부담금 (1년차)', fmt(r1(keepRows[0].oop)), fmt(r1(g4Rows[0].oop)), fmt(r1(g5Rows[0].oop)));
+    row('1년차 총비용', fmt(r1(keepRows[0].total)), fmt(r1(g4Rows[0].total)), fmt(r1(g5Rows[0].total)), { cls: 'is-key' });
+    row('5년 누적', fmt(r1(keepRows[4].cum)), fmt(r1(g4Rows[4].cum)), fmt(r1(g5Rows[4].cum)));
+    row('10년 누적', fmt(r1(keep10)), fmt(r1(g4Rows[9].cum)), fmt(r1(g5Rows[9].cum)), { cls: 'is-total' });
+    row('유지 대비 10년 차이', '—', fmt(r1(keep10 - g4Rows[9].cum)), fmt(r1(keep10 - g5Rows[9].cum)));
+    row('본전 시점', '—', be4 ? be4 + '년차' : '10년 내 없음', be5 ? be5 + '년차' : '10년 내 없음');
+    el('silson-body').innerHTML = rowsHtml;
+
+    el('silson-note').innerHTML = '<strong>계산 가정:</strong> ' +
+      '보험료는 연 ' + fmt(inp.infl * 100, 1) + '%씩, 병원비는 연 ' + fmt(inp.medInfl * 100, 1) + '%씩 오르는 것으로 봤습니다. ' +
+      '연령 요율은 30대를 1.0으로 둔 상대 위험률 근사치이고, 4세대 보험료의 ' + fmt(P4_NON_SHARE * 100) + '%·5세대 보험료의 ' + fmt(P5_NON2_SHARE * 100) + '%를 비급여 특약으로 가정했습니다. ' +
+      '자기부담금은 병원비에 자기부담률을 곱한 단순 계산이며, 통원 최소 자기부담금·보장한도 초과분은 별도로 반영하지 않았습니다.';
+
+    /* 5단계 시뮬레이션 */
+    el('grade-now').textContent = grade.grade + '단계 · ' + grade.label;
+    var gradeHtml = '';
+    for (var g = 0; g < GRADES.length; g++) {
+      var gr = GRADES[g];
+      var rowsG = simulate('g4', inp, inp.p4, gr.adj);
+      var isNow = gr.grade === grade.grade;
+      gradeHtml += '<tr' + (isNow ? ' class="is-best"' : '') + '>' +
+        '<th scope="row">' + gr.grade + '단계' + (isNow ? ' (내 등급)' : '') + '</th>' +
+        '<td>' + gr.range + '</td>' +
+        '<td>' + gr.label + '</td>' +
+        '<td class="amt">' + fmt(r1(rowsG[0].monthly)) + '만원</td>' +
+        '<td class="amt">' + fmt(r1(rowsG[9].cum)) + '만원</td>' +
+        '</tr>';
+    }
+    el('grade-body').innerHTML = gradeHtml;
+    el('grade-note').textContent = '4세대 월 보험료는 입력한 4세대 예상 보험료에 비급여 특약 비중 ' + fmt(P4_NON_SHARE * 100) + '%를 적용해 계산했습니다. 5세대 특약2도 같은 5단계가 적용되며, 등급이 매년 유지된다고 가정한 10년 누적액입니다.';
+  }
+
+  function estimate() {
+    var genKey = el('gen').value;
+    if (!GENS[genKey]) genKey = '2';
+    var premium = Math.max(0, num(el('premium').value));
+    var p4 = Math.round(premium * GENS[genKey].p4Ratio);
+    el('p4').value = String(p4);
+    el('p5').value = String(Math.round(p4 * 0.70));
+    render();
+  }
+
+  function reset() {
+    el('age').value = '40';
+    el('gen').value = '2';
+    el('premium').value = '12';
+    el('medSal').value = '150';
+    el('medNon').value = '250';
+    el('severeShare').value = '30';
+    el('excludedShare').value = '30';
+    el('p4').value = '7';
+    el('p5').value = '5';
+    el('infl').value = '5';
+    el('medInfl').value = '5';
+    el('nonClaim').value = '0';
+    render();
+  }
+
+  var form = el('silson-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+  var estBtn = el('estimate-btn');
+  if (estBtn) estBtn.addEventListener('click', estimate);
+  var resetBtn = el('reset-btn');
+  if (resetBtn) resetBtn.addEventListener('click', reset);
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 */
+  var themeBtn = el('theme-toggle');
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (err) { /* 무시 */ } }
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+    });
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') applyTheme(saved, false);
+    } catch (err) { /* 무시 */ }
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
