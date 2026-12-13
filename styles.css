@@ -897,6 +897,38 @@ html[data-theme="light"] .tool-tag { color: #1e40af; }
 .tool-card h3 { font-size: 1rem; font-weight: 800; margin: 2px 0 0; }
 .tool-card p { margin: 0; color: var(--muted); font-size: 0.84rem; line-height: 1.6; }
 .tool-cta { color: var(--accent); font-size: 0.83rem; font-weight: 700; margin-top: 4px; }
+
+/* ---------------- 제휴 CTA 박스 (링크프라이스) ---------------- */
+.partner { padding-top: 0; }
+.aff-box {
+  padding: 20px;
+  border: 1px solid rgba(52, 211, 153, 0.34);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(155deg, rgba(52, 211, 153, 0.1), rgba(96, 165, 250, 0.08) 72%, transparent);
+}
+html[data-theme="light"] .aff-box {
+  border-color: #99f6e4;
+  background: linear-gradient(155deg, #ecfdf5, #eff6ff 72%, #ffffff);
+}
+.aff-box h3 { margin: 0 0 4px; font-size: 1.02rem; font-weight: 800; letter-spacing: -0.01em; }
+.aff-lead { margin: 0 0 12px; color: var(--muted); font-size: 0.84rem; line-height: 1.65; }
+.aff-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.aff-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 800;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.aff-btn:hover { text-decoration: none; transform: translateY(-1px); border-color: var(--accent); }
+.aff-btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.aff-btn.primary:hover { border-color: var(--accent-strong); }
+.aff-note { margin: 12px 0 0; color: var(--muted); font-size: 0.74rem; line-height: 1.6; }
 .affiliate-disclosure {
   margin: 14px 0 0;
   color: var(--muted);
@@ -1073,7 +1105,7 @@ html[data-theme="light"] .tool-tag { color: #1e40af; }
 }
 
 @media print {
-  .topbar, .ad-slot, .tools, .hero-actions, .theme-toggle, .noscript { display: none !important; }
+  .topbar, .ad-slot, .tools, .partner, .hero-actions, .theme-toggle, .noscript { display: none !important; }
   body { background: #fff; color: #000; }
   .calc-card, .result-hero, .bars { box-shadow: none; border-color: #ccc; }
   .table-scroll { overflow: visible; }
