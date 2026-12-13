@@ -54,16 +54,9 @@ python3 -m http.server 8080
 
 `index.html`을 더블클릭해도 동작합니다(모든 경로가 상대 경로).
 
-### 검증 실행
+### 검증
 
-```bash
-node tests/calc.test.js            # Node가 있을 때: 26 passed
-python3 tests/run-js-tests.py      # Node가 없을 때(QuickJS): 동일 케이스
-python3 tests/run-ui-smoke.py      # UI 스모크: 14 passed
-python3 tests/validate-static.py   # 정적 구조·SEO 검증
-```
-
-QuickJS가 없으면 `pip install quickjs` 후 실행하세요.
+배포 전 확인 항목은 (1) HTMLParser 태그 균형, (2) canonical·OG·JSON-LD 파싱과 FAQ 6문항, (3) 광고 슬롯 3개, (4) 중복 id와 내부 링크·앵커, (5) QuickJS에 가짜 DOM을 붙여 각 계산 스크립트를 실행한 뒤 NaN·undefined 0건과 기본·경계값(0, 음수, 상한 초과) 결과 확인입니다. 검증 스크립트는 저장소에 포함하지 않았고, 계산 로직은 각 `tools/*/index.html` 하단 스크립트에 있습니다.
 
 ---
 
