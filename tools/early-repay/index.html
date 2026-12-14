@@ -682,7 +682,7 @@
       savedPeriod: savedPeriod, depPeriod: depPeriod, diffPeriod: diffPeriod,
       repayNet: repayNet(period), bep: bep, terms: terms,
       feeWaived: elapsed >= 36,
-      limitWarn: balance > T.depositLimit
+      limitWarn: repay > T.depositLimit
     };
   }
 
@@ -772,7 +772,9 @@
     if (feeBody) {
       var f = '';
       f += row('중도상환 금액', won(res.repay), { cls: 'is-key' });
-      f += row('무료상환 한도 반영', '−' + won(Math.min(res.exempt, res.repay)), { note: '수수료 부과 대상 ' + won(res.feeBase) });
+      if (res.exempt > 0) {
+        f += row('무료상환 한도 반영', '−' + won(Math.min(res.exempt, res.repay)), { note: '수수료 부과 대상 ' + won(res.feeBase) });
+      }
       f += row('적용 수수료율', pct(res.feeRate) + ' × 잔존 ' + Math.round(res.ratioPct) + '%', { note: '대출 ' + res.elapsed + '개월 경과 · ' + (res.feeWaived ? '3년 경과로 면제' : '3년 중 남은 기간 비율') });
       f += row('중도상환수수료', won(res.fee), { cls: 'is-total' });
       feeBody.innerHTML = f;
@@ -799,7 +801,7 @@
       } else if (res.spread <= 0) {
         msg = '<strong>지금은 갚지 않는 편이 유리합니다.</strong> 수수료 ' + won(res.fee) + '를 내고 갚아도, 세후 예금이자(' + pct(res.depAfterTax) + ')가 대출이자(' + pct(res.loanRate) + ')보다 커서 손익분기가 생기지 않습니다. 대출금리가 오르거나 예금금리가 내리면 다시 계산하세요.';
       } else if (positive) {
-        msg = '<strong>지금 상환하는 쪽이 유리합니다.</strong> 수수료 ' + won(res.fee) + '를 ' + fmtMonths(res.bep) + ' 만에 회수하고, ' + res.period + '개월 기준 ' + won(res.diffPeriod) + ' 이득입니다. 무료상환 한도가 남아 있다면 먼저 그 한도부터 갚으세요.';
+        msg = '<strong>지금 상환하는 쪽이 유리합니다.</strong> 수수료 ' + won(res.fee) + '을 ' + fmtMonths(res.bep) + ' 만에 회수하고, ' + res.period + '개월 기준 ' + won(res.diffPeriod) + ' 이득입니다. 무료상환 한도가 남아 있다면 먼저 그 한도부터 갚으세요.';
       } else {
         msg = '<strong>짧은 기간에는 예금이 유리합니다.</strong> 수수료 회수에 ' + fmtMonths(res.bep) + ' 걸리므로, ' + res.period + '개월만 묶어둘 자금이라면 예금을 유지하는 편이 낫습니다. 자금을 ' + fmtMonths(res.bep) + ' 이상 묶어둘 수 있다면 상환이 유리해집니다.';
       }
