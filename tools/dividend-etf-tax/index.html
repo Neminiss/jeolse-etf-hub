@@ -775,7 +775,7 @@
     var kinds = ['general', 'isa', 'isa_min', 'pension', 'highdiv'];
     var rows = kinds.map(function (k) {
       var r = accountTax(k, div, baseTaxBase, finTotal);
-      return { key: k, tax: r.tax, deferred: r.deferred, label: r.label, net: div - r.tax, rate: div > 0 ? r.tax / div * 100 : 0 };
+      return { key: k, tax: r.tax, deferred: r.deferred, label: r.label, net: div - r.tax, compare: div - r.tax - r.deferred, rate: div > 0 ? r.tax / div * 100 : 0 };
     });
     var sel = accountTax(inp.account, div, baseTaxBase, finTotal);
     var selected = rows.filter(function (r) { return r.key === inp.account; })[0] || rows[0];
@@ -889,11 +889,11 @@
     var host = el('div-bars');
     if (!host) return;
     var maxNet = 1;
-    res.rows.forEach(function (r) { if (r.net > maxNet) maxNet = r.net; });
+    res.rows.forEach(function (r) { if (r.compare > maxNet) maxNet = r.compare; });
     host.innerHTML = res.rows.map(function (r) {
-      var w = Math.max(0, r.net / maxNet * 100);
+      var w = Math.max(0, r.compare / maxNet * 100);
       var cls = r.key === res.selected.key ? 'good' : 'muted';
-      return '<div class="bar-row"><div class="bar-head"><span>' + ACCOUNT_NAME[r.key] + '</span><span class="bar-val">' + won(r.net) + '</span></div><div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + w + '%"></div></div></div>';
+      return '<div class="bar-row"><div class="bar-head"><span>' + ACCOUNT_NAME[r.key] + '</span><span class="bar-val">' + won(r.compare) + '</span></div><div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + w + '%"></div></div></div>';
     }).join('');
   }
 
@@ -988,7 +988,7 @@
       var m = '';
       m += row('반영 금융소득', won(res.reflectedFin));
       m += row('반영 합산소득', won(res.reflectedTotal));
-      m += row('적용 건강보험료율', pct(T.healthRate, 2) + ' (장기요양 ' + pct(0.9448, 4) + ')');
+      m += row('적용 건강보험료율', pct(T.healthRate * 100, 2) + ' (장기요양 0.9448%)');
       m += row('월 소득분 건강보험료', won(res.monthlyPremium), { cls: 'is-key' });
       m += row('월 장기요양보험료', won(res.monthlyLtc));
       m += row('월 합계', won(res.monthlyPremium + res.monthlyLtc), { cls: 'is-total' });
@@ -1013,10 +1013,13 @@
   function renderNote(res, inp) {
     var n = el('div-note');
     if (!n) return;
-    var best = res.rows.slice().sort(function (a, b) { return b.net - a.net; })[0];
-    var msg = '<strong>' + ACCOUNT_NAME[best.key] + ' 기준 세후 ' + won(best.net) + '</strong>(월 ' + won(best.net / 12) + ')으로 계산되었습니다. ';
+    var best = res.rows.slice().sort(function (a, b) { return b.compare - a.compare; })[0];
+    var msg = '<strong>' + ACCOUNT_NAME[best.key] + ' 기준 세후 ' + won(best.compare) + '</strong>(월 ' + won(best.compare / 12) + ')으로 계산되었습니다. ';
     if (res.selected.key !== best.key) {
-      msg += '지금 선택한 ' + ACCOUNT_NAME[res.selected.key] + '보다 ' + won(best.net - res.selected.net) + ' 많습니다. ';
+      msg += '지금 선택한 ' + ACCOUNT_NAME[res.selected.key] + '(' + won(res.selected.compare) + ')보다 ' + won(best.compare - res.selected.compare) + ' 많습니다. ';
+    }
+    if (best.key === 'pension') {
+      msg += '연금저축·IRP는 인출 시 연금소득세 5.5%를 반영해 비교한 값입니다. ';
     }
     if (inp && inp.source === 'us') {
       msg += '해외 배당은 현지에서 15%가 먼저 원천징수되고 국내에서 외국납부세액공제로 정산됩니다(총 15.4% 가정). ';
