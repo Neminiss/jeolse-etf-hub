@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+  <meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E" />
+  <meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)</title>
+<meta name="description" content="투자금과 배당수익률을 넣으면 배당소득세 15.4%, ISA 비과세(200·400만원)·9.9% 분리과세, 고배당기업 분리과세(15.4~33%), 연금계좌 과세이연까지 계좌별 세후 실수령액을 비교합니다. 금융소득종합과세 2,000만원과 건강보험 피부양자 탈락 기준(소득 2,000만원·재산 5.4억)도 함께 판정합니다. 무료·설치 없음.">
+<meta name="keywords" content="월배당 ETF 세금, 배당소득세 15.4%, ISA 9.9% 분리과세, 금융소득종합과세 2000만원, 고배당주 분리과세 2026, 건보료 피부양자 탈락, 금융소득 1000만원 건보료, 배당소득 건강보험료, ETF 배당 실수령액">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)">
+<meta property="og:description" content="6% 배당 ETF 1억원이면 세후 월 얼마? 계좌 유형별 세금과 건보료 탈락 여부를 한 번에 확인하세요.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="월배당 ETF 세후 실수령액 & 건보료 피부양자 판정기 (2026)">
+<meta name="twitter:description" content="배당소득세 15.4%·ISA 9.9%·고배당 분리과세·금융소득종합과세·피부양자 탈락까지 한 페이지에서 계산합니다.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/#app",
+      "name": "월배당·고배당 ETF 세후 실수령액 & 건보료 피부양자 판정기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "투자금과 배당수익률을 입력하면 일반계좌 15.4% 원천징수, ISA 비과세·9.9% 분리과세, 고배당기업 배당 분리과세, 연금계좌 과세이연을 비교해 세후 배당 실수령액을 계산하고, 금융소득종합과세와 건강보험 피부양자 자격 변동까지 판정합니다.",
+      "featureList": [
+        "월·분기·연 배당 기준 세후 실수령액과 실효세율 계산",
+        "일반계좌 15.4% / ISA 9.9% / 고배당 분리과세 15.4~33% 계좌별 비교",
+        "금융소득 2,000만원 초과 시 종합과세 추가납부액 추정",
+        "건강보험 피부양자 탈락 여부와 예상 보험료 증가액",
+        "ISA 비과세 한도 200만·400만원과 납입한도 비교"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "월배당 ETF 세금·건보료 판정기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/dividend-etf-tax/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "배당소득세는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이자·배당을 합친 금융소득이 연 2,000만원 이하이면 15.4%(소득세 14%+지방소득세 1.4%)가 원천징수되고 종합소득세 신고 대상이 아닙니다. 2,000만원을 넘으면 금융소득이 다른 소득과 합산되는 종합과세로 바뀌지만, 2,000만원까지는 14%가 적용되고 초과분만 다른 소득과 합쳐 누진세율(6~45%)이 매겨집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ISA는 배당소득세가 얼마나 줄어드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ISA는 계좌 안에서 발생한 이익과 손실을 통산한 순이익 중 일반형 200만원, 서민형·농어민형 400만원까지 비과세이고, 초과분은 9.9%(지방소득세 포함)로 분리과세됩니다. 금융소득종합과세에 합산되지 않는 것이 가장 큰 장점입니다. 다만 의무가입기간 3년, 연간 납입한도 2,000만원·총 1억원이며, 해외 배당은 ISA에서도 현지 원천징수세가 먼저 빠집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "고배당기업 배당 분리과세는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 1월 1일 이후 지급받는 고배당기업(배당성향 40% 이상 등 요건 충족 상장법인)의 현금배당에 대해, 금융소득이 2,000만원을 넘어도 다른 소득과 합산하지 않고 14~30%(지방소득세 포함 15.4~33%)로 분리과세하는 제도입니다. 배당소득은 2,000만원 초과 판단에서 제외됩니다. 자동 적용이 아니라 종합소득세 신고 때 분리과세 신청서를 내야 하며, 2026년 배당은 2027년 5월 신고부터 2029년 배당(2030년 신고)까지 한시 적용됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "배당소득이 1,000만원을 넘으면 건강보험료가 오르나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "건강보험 소득 산정에서는 이자·배당 합계가 연 1,000만원 이하이면 해당 금융소득을 합산하지 않고, 1,000만원을 넘으면 초과분만이 아니라 금융소득 전액이 반영됩니다. 직장가입자는 보수 외 소득이 연 2,000만원을 넘을 때 초과분에 대해 소득월액보험료(7.19%)를 본인이 전액 부담하고, 지역가입자는 반영 소득에 보험료율을 곱한 소득분 보험료가 붙습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "건강보험 피부양자 탈락 기준은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "연간 합산소득이 2,000만원 이하이고 재산세 과세표준 합계가 5억 4,000만원 이하면 유지됩니다. 재산과표가 5억 4,000만원을 넘고 9억원 이하이면 소득이 연 1,000만원 이하여야 하고, 9억원을 넘으면 소득과 관계없이 피부양자 자격을 잃습니다. 금융소득은 1,000만원 초과 시 전액이 소득에 반영되므로 배당이 이 선을 넘는지 먼저 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "연금계좌에서 배당을 받으면 세금이 없나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "연금저축·IRP 안에서는 배당·이자에 세금이 매겨지지 않고 과세가 인출 시점까지 미뤄집니다(과세이연). 인출할 때 연금소득세 5.5%(지방소득세 포함)가 붙고, 연금소득이 연 1,500만원을 넘으면 다른 소득과 합산해 종합과세됩니다. 55세 이후 연금 수령 요건을 채워야 하며, 중도해지하면 감면받은 세액이 추징됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "해외 상장 배당 ETF는 세금이 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "미국 상장 ETF 배당은 미국에서 15%가 먼저 원천징수되고, 국내에서 배당소득세 15.4%를 신고할 때 외국납부세액공제로 15%를 공제받아 총 부담은 약 15.4%가 됩니다. 국내 상장 해외형 ETF의 분배금도 배당소득으로 과세됩니다. ISA에서는 비과세 한도 초과분에 대해서만 외국납부세액공제가 적용되는 등 계좌별 차이가 있어, 계좌를 고를 때 함께 따져야 합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .form-group{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .group-title{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  .field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero .lead,.prose p,.faq-body,.check-card p,.note,.summary-table caption{word-break:keep-all}
+  .summary-table td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .summary-table th.amt{text-align:right}
+  .summary-table tr.is-key th,.summary-table tr.is-key td{background:var(--surface-2);font-weight:800;color:var(--text)}
+  .summary-table tr.is-total th,.summary-table tr.is-total td{border-top:2px solid var(--line-strong);font-weight:800;color:var(--text)}
+  .summary-table td.ok{color:var(--accent);font-weight:800}
+  .summary-table td.no{color:var(--danger);font-weight:800}
+  .summary-table td.mid{color:var(--warn);font-weight:800}
+  .inline-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .check-list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:16px}
+  .check-card{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow-sm)}
+  .check-card h3{margin:0 0 6px;font-size:.95rem;font-weight:800}
+  .check-card p{margin:0;color:var(--muted);font-size:.83rem;line-height:1.65}
+  .rate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+  .rate-card{padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .rate-card span{display:block;color:var(--muted);font-size:.75rem;font-weight:700}
+  .rate-card strong{display:block;margin-top:4px;font-size:1.25rem;font-variant-numeric:tabular-nums}
+  .rate-card em{display:block;margin-top:2px;font-style:normal;color:var(--muted);font-size:.72rem}
+  .meter-wrap{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+  .meter-head{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--text-soft);font-weight:700}
+  .meter-track{position:relative;height:10px;margin-top:8px;border-radius:999px;background:var(--surface-3)}
+  .meter-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#10b981,#34d399);transition:width .35s ease}
+  .meter-fill.over{background:linear-gradient(90deg,#f59e0b,#f87171)}
+  .meter-mark{position:absolute;top:-4px;width:2px;height:18px;background:var(--text-soft);border-radius:2px}
+  .meter-scale{display:flex;justify-content:space-between;margin-top:6px;color:var(--muted);font-size:.72rem}
+  .tbl-scroll{overflow-x:auto}
+  .tbl-scroll .summary-table{min-width:560px}
+  @media (max-width:520px){.field-row{grid-template-columns:1fr}}
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgdiv)"></rect>
+        <path d="M11 8h3v3.4h4V8h3v3.4h3v3h-3V18a4 4 0 0 1-4 4h-1.5l-4.5 4v-4A4 4 0 0 1 8 18v-3.6H6v-3h3V8Z" fill="#fff" opacity=".95"></path>
+        <defs><linearGradient id="bgdiv" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../year-end-tax/">연말정산</a>
+      <a href="../loan-refinance/">대환대출</a>
+      <a href="../youth-policy-loan/">정책대출</a>
+      <a href="./" aria-current="page">배당 ETF 세금</a>
+      <a href="../early-repay/">중도상환 손익</a>
+      <a href="../../#calculators">절세 계산기</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 세법 기준 · 무료 · 설치 없음</p>
+      <h1>월배당 ETF, 세후로 얼마 들어올까?<br><span class="grad">배당세금 · 건보료 피부양자 판정</span></h1>
+      <p class="lead">
+        배당수익률 6% ETF에 1억원을 넣으면 월 50만원이 아니라 세후 42만원 안팎입니다.
+        계좌 유형(일반·ISA·연금·고배당 분리과세)별 세금과 금융소득종합과세, 건강보험료까지 한 번에 계산합니다.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">배당소득세 <strong>15.4%</strong></span>
+        <span class="chip" role="listitem">ISA 분리과세 <strong>9.9%</strong></span>
+        <span class="chip" role="listitem">종합과세 <strong>2,000만원</strong></span>
+        <span class="chip" role="listitem">금융소득 반영 <strong>1,000만원</strong></span>
+        <span class="chip" role="listitem">피부양자 <strong>2,000만원</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">세후 실수령액 계산하기</a>
+        <a class="btn btn-ghost" href="#health">건보료 판정 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 세액은 보유 종목·계좌·다른 소득에 따라 달라지며 세무 자문이 아닙니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>배당 세후 실수령액 계산기</h2>
+      <p>투자금과 배당수익률을 넣으면 선택한 계좌의 세금과 월·연 실수령액이 즉시 계산됩니다. 금액은 만원 단위입니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>투자·계좌 조건 입력</h3>
+        <p>배당수익률은 최근 12개월 분배금 기준 연율로 넣으세요. 세금은 배당이 지급되는 해 기준으로 계산합니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="div-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 투자와 배당</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="amount">투자금</label>
+                <div class="input-wrap">
+                  <input id="amount" type="number" inputmode="numeric" min="0" step="100" value="10000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">1억원이면 10,000</p>
+              </div>
+              <div class="field">
+                <label for="yieldRate">배당수익률 (연)</label>
+                <div class="input-wrap">
+                  <input id="yieldRate" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="6.0">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">월배당 ETF는 월 분배금 × 12 ÷ 투자금</p>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="freq">배당 지급 주기</label>
+                <div class="input-wrap">
+                  <select id="freq">
+                    <option value="12" selected>월배당 (12회)</option>
+                    <option value="4">분기배당 (4회)</option>
+                    <option value="2">반기배당 (2회)</option>
+                    <option value="1">연 1회</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="source">배당 성격</label>
+                <div class="input-wrap">
+                  <select id="source">
+                    <option value="kr" selected>국내 배당 (국내 상장)</option>
+                    <option value="us">해외 배당 (미국 상장 등)</option>
+                  </select>
+                </div>
+                <p class="hint">해외는 현지 15% 원천징수 후 외납공제</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 계좌 유형</h3>
+            <div class="field">
+              <label for="account">계좌</label>
+              <div class="input-wrap">
+                <select id="account">
+                  <option value="general" selected>일반 위탁계좌 (15.4% 원천징수)</option>
+                  <option value="isa">ISA 일반형 (200만원 비과세 후 9.9%)</option>
+                  <option value="isa_min">ISA 서민형·농어민형 (400만원 비과세 후 9.9%)</option>
+                  <option value="pension">연금저축·IRP (과세이연, 인출 시 5.5%)</option>
+                  <option value="highdiv">고배당기업 배당 분리과세 (2026~)</option>
+                </select>
+              </div>
+              <p class="hint">ISA는 만기(3년) 정산 기준, 연금계좌는 인출 시점 과세 기준으로 계산합니다.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">③ 다른 소득</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="otherFin">배당 외 이자·배당소득</label>
+                <div class="input-wrap">
+                  <input id="otherFin" type="number" inputmode="numeric" min="0" step="10" value="200">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">예금 이자, 다른 배당 등</p>
+              </div>
+              <div class="field">
+                <label for="taxBase">종합소득 과세표준</label>
+                <div class="input-wrap">
+                  <input id="taxBase" type="number" inputmode="numeric" min="0" step="100" value="4500">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">근로·사업소득의 과세표준. 종합과세 추가세 계산용</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">④ 건강보험</h3>
+            <div class="field">
+              <label for="insured">가입자 유형</label>
+              <div class="input-wrap">
+                <select id="insured">
+                  <option value="dependent" selected>직장가입자의 피부양자</option>
+                  <option value="worker">직장가입자 본인 (보수 외 소득)</option>
+                  <option value="region">지역가입자</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="assetBase">재산세 과세표준</label>
+                <div class="input-wrap">
+                  <input id="assetBase" type="number" inputmode="numeric" min="0" step="100" value="20000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">재산세 고지서의 과세표준 합계 (시세 아님)</p>
+              </div>
+              <div class="field">
+                <label for="otherIncome">사업·연금·기타 소득</label>
+                <div class="input-wrap">
+                  <input id="otherIncome" type="number" inputmode="numeric" min="0" step="10" value="0">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">피부양자 소득 합산용</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-div-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-div-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="div-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="div-label">세후 연 배당 (선택 계좌)</span>
+            <strong class="result-value" id="div-value">—</strong>
+            <span class="result-sub" id="div-sub"></span>
+          </div>
+
+          <div class="badges" id="div-badges"></div>
+
+          <div class="bars" id="div-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>계좌 유형별 세금 비교 (단위: 원)</caption>
+              <thead><tr><th scope="col">계좌</th><th scope="col" class="amt">세금</th><th scope="col" class="amt">세후 수령</th><th scope="col" class="amt">실효세율</th></tr></thead>
+              <tbody id="div-accounts"></tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>선택 계좌 상세 (단위: 원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액</th></tr></thead>
+              <tbody id="div-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="div-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="health">
+    <div class="section-head">
+      <h2>금융소득종합과세·건강보험 판정</h2>
+      <p>배당이 늘면 세금보다 먼저 걸리는 것이 건강보험입니다. 반영 소득과 피부양자 자격을 확인하세요.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>판정 결과</h3>
+        <p>2026년 건강보험료율 7.19%, 장기요양보험료율 0.9448%(건강보험료의 13.14%)를 적용합니다. 재산·자동차 부과점수는 반영하지 않은 소득분 기준입니다.</p>
+      </div>
+      <div class="calc-grid">
+        <div class="inputs">
+          <div class="meter-wrap">
+            <div class="meter-head"><span>반영 합산소득 / 피부양자 한도</span><span id="hb-ratio">—</span></div>
+            <div class="meter-track"><div class="meter-fill" id="hb-fill"></div><div class="meter-mark" id="hb-mark" style="left:100%"></div></div>
+            <div class="meter-scale"><span>0</span><span>2,000만원</span><span id="hb-scale-max">4,000만원</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>건강보험·피부양자 요건 판정</caption>
+              <thead><tr><th scope="col">요건</th><th scope="col" class="amt">기준</th><th scope="col" class="amt">내 값</th><th scope="col">판정</th></tr></thead>
+              <tbody id="hb-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="outputs">
+          <div class="result-hero">
+            <span class="result-label" id="hb-label">피부양자 자격</span>
+            <strong class="result-value" id="hb-value">—</strong>
+            <span class="result-sub" id="hb-sub"></span>
+          </div>
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>예상 건강보험료 증가분 (단위: 원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액</th></tr></thead>
+              <tbody id="hb-money"></tbody>
+            </table>
+          </div>
+          <p class="note" id="hb-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell" id="check">
+    <div class="section-head">
+      <h2>배당 투자 전에 확인할 4가지</h2>
+      <p>수익률만 보고 고르면 세금과 보험료에서 되돌아옵니다. 아래 순서로 확인하세요.</p>
+    </div>
+    <div class="check-list">
+      <article class="check-card">
+        <h3>① 계좌부터 정하기</h3>
+        <p>같은 6% 배당이라도 일반계좌는 15.4%, ISA는 비과세 한도 안에서 0%, 초과분 9.9%입니다. ISA는 연 2,000만원·총 1억원까지만 넣을 수 있으니, 배당이 큰 계좌는 ISA·연금계좌로, 나머지를 일반계좌로 두는 순서가 유리합니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>② 금융소득 2,000만원 선</h3>
+        <p>이자와 배당을 합쳐 2,000만원을 넘으면 다음 해 5월에 종합소득세 신고를 해야 합니다. 초과분에는 다른 소득과 합산한 누진세율이 붙어, 고소득자는 실효세율이 20%를 넘기도 합니다. 배당을 IRA·ISA로 분산하면 이 선을 관리할 수 있습니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>③ 건보료는 1,000만원부터</h3>
+        <p>금융소득이 1,000만원을 넘으면 전액이 건강보험 소득으로 반영됩니다. 피부양자라면 합산소득 2,000만원·재산과표 5.4억원 기준을 함께 봐야 하고, 직장가입자라면 보수 외 소득 2,000만원 초과분에 보험료가 붙습니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>④ 고배당 분리과세는 신청해야</h3>
+        <p>2026년부터 고배당기업 배당은 2,000만원을 넘어도 14~30%로 분리과세를 선택할 수 있습니다. 자동 적용이 아니라 종합소득세 신고 때 신청서를 내야 하고, 2026년 배당은 2027년 5월 신고부터 적용됩니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="shell guide" id="basis">
+    <div class="section-head">
+      <h2>2026년 배당·건강보험 기준</h2>
+      <p>국세청·국민건강보험공단·금융위원회 자료를 2026년 12월 기준으로 정리했습니다.</p>
+    </div>
+
+    <div class="prose">
+      <div class="rate-grid">
+        <div class="rate-card"><span>배당소득세</span><strong>15.4%</strong><em>2,000만원 이하 분리과세</em></div>
+        <div class="rate-card"><span>ISA 분리과세</span><strong>9.9%</strong><em>비과세 200·400만원</em></div>
+        <div class="rate-card"><span>금융소득종합과세</span><strong>2,000만원</strong><em>초과분 합산</em></div>
+        <div class="rate-card"><span>건강보험료율</span><strong>7.19%</strong><em>장기요양 0.9448%</em></div>
+      </div>
+      <p class="source-note">출처: 국세청 「고배당기업 배당 분리과세」 보도자료(2026.3.9), 소득세법 제14조·제55조, 조세특례제한법 제104조의27·제91조의18, 국민건강보험공단 2026년 보험료율 안내.</p>
+
+      <h3>1. 배당소득 과세 구조</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">구분</th><th scope="col">적용</th><th scope="col">세율</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">금융소득 2,000만원 이하</th><td>원천징수로 종결</td><td>15.4% (소득세 14% + 지방세 1.4%)</td></tr>
+            <tr><th scope="row">2,000만원 초과</th><td>초과분을 다른 소득과 합산</td><td>기본세율 6~45% + 지방세 10%</td></tr>
+            <tr><th scope="row">ISA</th><td>순이익 기준 비과세 후 분리과세</td><td>200·400만원 비과세, 초과분 9.9%</td></tr>
+            <tr><th scope="row">연금저축·IRP</th><td>과세이연</td><td>인출 시 연금소득세 5.5%</td></tr>
+            <tr><th scope="row">고배당기업 배당</th><td>분리과세 선택(2026~2029 배당)</td><td>15.4~33% (지방세 포함)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2. 고배당기업 배당 분리과세 세율 (2026년 신설)</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">연간 특례배당소득</th><th scope="col" class="amt">국세</th><th scope="col" class="amt">지방세 포함</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2,000만원 이하</th><td class="amt">14%</td><td class="amt">15.4%</td></tr>
+            <tr><th scope="row">2,000만원 초과~3억원</th><td class="amt">280만원 + 초과분 20%</td><td class="amt">308만원 + 초과분 22%</td></tr>
+            <tr><th scope="row">3억원 초과~50억원</th><td class="amt">5,880만원 + 초과분 25%</td><td class="amt">6,468만원 + 초과분 27.5%</td></tr>
+            <tr><th scope="row">50억원 초과</th><td class="amt">12억 3,380만원 + 초과분 30%</td><td class="amt">13억 5,718만원 + 초과분 33%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">고배당기업은 전년 대비 현금배당이 감소하지 않은 상장법인으로 배당성향 40% 이상(또는 25% 이상이면서 직전 3년 대비 5% 이상 증가) 요건을 충족해야 합니다. ETF·펀드·리츠는 제외되며, 분리과세를 선택하면 해당 배당은 금융소득 2,000만원 초과 판단에서 제외됩니다. 신고 때 분리과세 신청서를 제출해야 적용됩니다.</p>
+
+      <h3>3. ISA 비과세·납입한도</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">구분</th><th scope="col">일반형</th><th scope="col">서민형·농어민형</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">비과세 한도</th><td>순이익 200만원</td><td>순이익 400만원</td></tr>
+            <tr><th scope="row">가입 요건</th><td>19세 이상 거주자</td><td>총급여 5,000만원 또는 종합소득 3,800만원 이하</td></tr>
+            <tr><th scope="row">초과분 세율</th><td colspan="2">9.9% 분리과세 (지방소득세 포함, 종합과세 합산 제외)</td></tr>
+            <tr><th scope="row">납입한도</th><td colspan="2">연 2,000만원, 총 1억원 (미사용분 이월)</td></tr>
+            <tr><th scope="row">의무가입</th><td colspan="2">3년 (중도해지 시 감면세액 추징)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">ISA 손익통산은 순이익 기준으로 적용됩니다. 이 계산기는 배당만 있는 경우를 가정하며, 매매차익·손실은 반영하지 않습니다. 만기자금을 60일 안에 연금계좌로 옮기면 전환액의 10%(최대 300만원)까지 세액공제 납입한도가 늘어납니다.</p>
+
+      <h3>4. 건강보험 소득 반영과 피부양자 기준</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">구분</th><th scope="col">기준</th><th scope="col">결과</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">금융소득 반영</th><td>이자·배당 합계 연 1,000만원 이하</td><td>보험료 산정 소득에서 제외</td></tr>
+            <tr><th scope="row">1,000만원 초과</th><td>—</td><td>이자·배당 전액 반영</td></tr>
+            <tr><th scope="row">피부양자 소득</th><td>연간 합산소득 2,000만원 이하</td><td>초과 시 자격 상실</td></tr>
+            <tr><th scope="row">피부양자 재산</th><td>재산세 과세표준 5.4억원 이하</td><td>초과~9억원은 소득 1,000만원 이하 필요</td></tr>
+            <tr><th scope="row">재산 9억원 초과</th><td>—</td><td>소득과 관계없이 자격 상실</td></tr>
+            <tr><th scope="row">직장가입자</th><td>보수 외 소득 연 2,000만원 초과</td><td>초과분 × 7.19% 소득월액보험료(본인 부담)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">2026년 보험료율 7.19%(직장가입자 본인·사업주 각 50%), 장기요양보험료율 0.9448%(건강보험료의 13.14%). 지역가입자는 소득분 외에 재산 부과점수(점당 211.5원)가 별도로 붙고, 보험료 하한이 있습니다. 이 계산기의 보험료는 금융소득으로 늘어나는 소득분만 계산합니다.</p>
+
+      <h3>5. 계산에서 단순화한 부분</h3>
+      <p>배당가산율(2026년 10%, 2027년 1월 이후 지급분 11%)과 배당세액공제는 계산에 넣지 않아, 종합과세 추가납부액은 실제보다 조금 작게 나올 수 있습니다. 해외 배당의 현지 원천징수(미국 15%)는 총부담이 15.4%가 되도록 외납공제를 가정했습니다. ISA·연금계좌에서 발생한 매매차익, 손익통산, 중도해지 추징은 반영하지 않았습니다.</p>
+      <p class="source-note">배당·이자 소득은 금융회사가 지급할 때 원천징수하므로, 배당을 받은 해의 다음 연도 5월에 종합소득세 신고로 정산합니다. 건보료는 소득 자료 반영 시점(이듬해 11월)에 따라 부과됩니다.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>월배당 ETF와 배당소득세에서 가장 많이 묻는 7가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>배당소득세는 얼마인가요?</summary>
+        <div class="faq-body"><p>이자·배당을 합친 금융소득이 연 2,000만원 이하이면 15.4%(소득세 14%+지방소득세 1.4%)가 원천징수되고 종합소득세 신고 대상이 아닙니다. 2,000만원을 넘으면 금융소득이 다른 소득과 합산되는 종합과세로 바뀌지만, 2,000만원까지는 14%가 적용되고 초과분만 다른 소득과 합쳐 누진세율(6~45%)이 매겨집니다.</p></div>
+      </details>
+      <details>
+        <summary>ISA는 배당소득세가 얼마나 줄어드나요?</summary>
+        <div class="faq-body"><p>ISA는 계좌 안에서 발생한 이익과 손실을 통산한 순이익 중 일반형 200만원, 서민형·농어민형 400만원까지 비과세이고, 초과분은 9.9%(지방소득세 포함)로 분리과세됩니다. <strong>금융소득종합과세에 합산되지 않는 것</strong>이 가장 큰 장점입니다. 다만 의무가입기간 3년, 연간 납입한도 2,000만원·총 1억원이며, 해외 배당은 ISA에서도 현지 원천징수세가 먼저 빠집니다.</p></div>
+      </details>
+      <details>
+        <summary>고배당기업 배당 분리과세는 무엇인가요?</summary>
+        <div class="faq-body"><p>2026년 1월 1일 이후 지급받는 고배당기업(배당성향 40% 이상 등 요건 충족 상장법인)의 현금배당에 대해, 금융소득이 2,000만원을 넘어도 다른 소득과 합산하지 않고 14~30%(지방소득세 포함 15.4~33%)로 분리과세하는 제도입니다. 배당소득은 2,000만원 초과 판단에서 제외됩니다. 자동 적용이 아니라 종합소득세 신고 때 분리과세 신청서를 내야 하며, 2026년 배당은 2027년 5월 신고부터 2029년 배당(2030년 신고)까지 한시 적용됩니다.</p></div>
+      </details>
+      <details>
+        <summary>배당소득이 1,000만원을 넘으면 건강보험료가 오르나요?</summary>
+        <div class="faq-body"><p>건강보험 소득 산정에서는 이자·배당 합계가 연 1,000만원 이하이면 해당 금융소득을 합산하지 않고, 1,000만원을 넘으면 초과분만이 아니라 <strong>금융소득 전액</strong>이 반영됩니다. 직장가입자는 보수 외 소득이 연 2,000만원을 넘을 때 초과분에 대해 소득월액보험료(7.19%)를 본인이 전액 부담하고, 지역가입자는 반영 소득에 보험료율을 곱한 소득분 보험료가 붙습니다.</p></div>
+      </details>
+      <details>
+        <summary>건강보험 피부양자 탈락 기준은 무엇인가요?</summary>
+        <div class="faq-body"><p>연간 합산소득이 2,000만원 이하이고 재산세 과세표준 합계가 5억 4,000만원 이하면 유지됩니다. 재산과표가 5억 4,000만원을 넘고 9억원 이하이면 소득이 연 1,000만원 이하여야 하고, 9억원을 넘으면 소득과 관계없이 피부양자 자격을 잃습니다. 금융소득은 1,000만원 초과 시 전액이 소득에 반영되므로 배당이 이 선을 넘는지 먼저 확인해야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>연금계좌에서 배당을 받으면 세금이 없나요?</summary>
+        <div class="faq-body"><p>연금저축·IRP 안에서는 배당·이자에 세금이 매겨지지 않고 과세가 인출 시점까지 미뤄집니다(과세이연). 인출할 때 연금소득세 5.5%(지방소득세 포함)가 붙고, 연금소득이 연 1,500만원을 넘으면 다른 소득과 합산해 종합과세됩니다. 55세 이후 연금 수령 요건을 채워야 하며, 중도해지하면 감면받은 세액이 추징됩니다.</p></div>
+      </details>
+      <details>
+        <summary>해외 상장 배당 ETF는 세금이 다른가요?</summary>
+        <div class="faq-body"><p>미국 상장 ETF 배당은 미국에서 15%가 먼저 원천징수되고, 국내에서 배당소득세 15.4%를 신고할 때 외국납부세액공제로 15%를 공제받아 총 부담은 약 15.4%가 됩니다. 국내 상장 해외형 ETF의 분배금도 배당소득으로 과세됩니다. ISA에서는 비과세 한도 초과분에 대해서만 외국납부세액공제가 적용되는 등 계좌별 차이가 있어, 계좌를 고를 때 함께 따져야 합니다.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell partner" id="credit-check">
+    <div class="aff-box">
+      <h3>배당 늘리기 전에 금융소득·신용 상태 점검</h3>
+      <p class="aff-lead">금융소득이 2,000만원을 넘으면 종합과세와 건보료가 함께 움직입니다. 내 신용점수와 금융이력을 무료로 확인해 두면 대출·계좌 개설 때 조건을 비교하기 쉽습니다.</p>
+      <div class="aff-buttons">
+        <a class="aff-btn primary" href="https://click.linkprice.com/click.php?m=allcredit&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">올크레딧 신용등급 무료조회 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=mycredit1&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">NICE지키미 신용점수 확인 →</a>
+      </div>
+      <p class="aff-note">이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>배당 계좌를 정했다면, ISA·금융소득 계산기와 연말정산도 함께 확인하세요.</p>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="../../#calculators">
+        <span class="tool-tag">ISA·금융소득</span>
+        <h3>ISA vs 일반계좌 세후 수익 비교</h3>
+        <p>같은 수익률로 ISA와 일반계좌에 투자했을 때 세후 평가액 차이를 계산합니다.</p>
+        <span class="tool-cta">비교하기 →</span>
+      </a>
+      <a class="tool-card" href="../year-end-tax/">
+        <span class="tool-tag">연말정산</span>
+        <h3>2026년 귀속 환급액 계산기</h3>
+        <p>연금저축·IRP 납입과 월세·기부금을 반영한 예상 환급액을 계산합니다.</p>
+        <span class="tool-cta">계산해 보기 →</span>
+      </a>
+      <a class="tool-card" href="../youth-policy-loan/">
+        <span class="tool-tag">정책대출</span>
+        <h3>정책대출 자격·한도 판독기</h3>
+        <p>신생아특례·디딤돌·버팀목 자격과 한도, 금리를 한 번에 판정합니다.</p>
+        <span class="tool-cta">판정하기 →</span>
+      </a>
+    </div>
+    <p class="affiliate-disclosure">이 페이지의 일부 링크는 제휴 링크로, 가입 시 운영자에게 소정의 수수료가 지급될 수 있습니다. 세율·보험료는 법령과 고시에 따라 달라질 수 있으며, 이 사이트는 투자·세무 자문을 제공하지 않습니다.</p>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 투자금·배당수익률·소득·재산 정보는 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p class="disclaimer-line">자세한 내용은 <a href="../../privacy.html">개인정보처리방침</a>과 <a href="../../terms.html">이용약관 및 면책조항</a>, 사이트 운영 방식은 <a href="../../about.html">사이트 소개 및 문의</a>에서 확인할 수 있습니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <div class="footer-links">
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="../../">홈</a>
+        <a href="./">배당 ETF 세금</a>
+        <a href="../youth-policy-loan/">정책대출 판독기</a>
+        <a href="../early-repay/">중도상환 손익</a>
+        <a href="../loan-refinance/">대환대출 계산기</a>
+        <a href="../salary-net/">연봉 실수령 계산기</a>
+        <a href="../../#calculators">절세 계산기</a>
+        <a href="#privacy">개인정보·쿠키</a>
+      </nav>
+      <nav class="footer-nav" aria-label="사이트 정보 및 약관">
+        <a href="../../about.html">사이트 소개</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 단순 추정으로, 세무·법률·투자 자문이 아닙니다. 실제 세액·보험료는 보유 종목, 계좌, 다른 소득과 신고 내용에 따라 달라질 수 있습니다. 신고·가입 전 국세청, 국민건강보험공단 또는 세무 전문가에게 확인하세요.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ============================================================
+     기준값 (2026년)
+     ============================================================ */
+  var T = {
+    dividendRate: 0.154,      // 배당소득세 (지방세 포함)
+    isaGeneralExempt: 200,    // ISA 일반형 비과세 (만원)
+    isaMinExempt: 400,        // ISA 서민형 비과세
+    isaRate: 0.099,           // ISA 초과분 분리과세
+    pensionRate: 0.055,       // 연금소득세 (지방세 포함)
+    financeThreshold: 2000,   // 금융소득종합과세 기준 (만원)
+    reflectThreshold: 1000,   // 건보 금융소득 반영 기준
+    dependentIncome: 2000,    // 피부양자 소득 한도
+    dependentAsset: 54000,    // 재산과표 5.4억
+    dependentAssetHigh: 90000,// 9억
+    dependentHighIncome: 1000,// 고재산 구간 소득 한도
+    healthRate: 0.0719,
+    ltcRatio: 0.1314          // 장기요양 / 건강보험
+  };
+
+  /* 종합소득세 기본세율 (2026, 과세표준 만원) */
+  var BRACKETS = [
+    { upTo: 1400, rate: 0.06, sub: 0 },
+    { upTo: 5000, rate: 0.15, sub: 84 },
+    { upTo: 8800, rate: 0.24, sub: 624 },
+    { upTo: 15000, rate: 0.35, sub: 1536 },
+    { upTo: 30000, rate: 0.38, sub: 3706 },
+    { upTo: 50000, rate: 0.40, sub: 9406 },
+    { upTo: 100000, rate: 0.42, sub: 17406 },
+    { upTo: Infinity, rate: 0.45, sub: 38406 }
+  ];
+
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+
+  function bracketTax(base) {
+    var b = Math.max(0, num(base));
+    if (b === 0) return 0;
+    for (var i = 0; i < BRACKETS.length; i++) {
+      if (b <= BRACKETS[i].upTo) return Math.max(0, b * BRACKETS[i].rate - BRACKETS[i].sub);
+    }
+    return 0;
+  }
+
+  /* 고배당 분리과세 세액 (만원, 지방세 포함) */
+  function highDivTax(div) {
+    var x = Math.max(0, num(div));
+    if (x <= 2000) return x * 0.154;
+    if (x <= 30000) return (280 + (x - 2000) * 0.20) * 1.1;
+    if (x <= 500000) return (5880 + (x - 30000) * 0.25) * 1.1;
+    return (123380 + (x - 500000) * 0.30) * 1.1;
+  }
+
+  function accountTax(kind, div, baseTaxBase, finTotal) {
+    var tax = 0, deferred = 0, label = '';
+    if (kind === 'isa' || kind === 'isa_min') {
+      var exempt = kind === 'isa' ? T.isaGeneralExempt : T.isaMinExempt;
+      tax = Math.max(0, div - exempt) * T.isaRate;
+      label = 'ISA 분리과세 ' + (T.isaRate * 100) + '%';
+    } else if (kind === 'pension') {
+      deferred = div * T.pensionRate;
+      tax = 0;
+      label = '과세이연 · 인출 시 5.5%';
+    } else if (kind === 'highdiv') {
+      tax = highDivTax(div);
+      label = '고배당 분리과세';
+    } else {
+      tax = div * T.dividendRate;
+      var excess = Math.max(0, finTotal - T.financeThreshold);
+      if (excess > 0) {
+        var delta = (bracketTax(baseTaxBase + excess) - bracketTax(baseTaxBase)) * 1.1;
+        var credit = excess * T.dividendRate;
+        tax += Math.max(0, delta - credit);
+        label = '15.4% + 종합과세 추가';
+      } else {
+        label = '15.4% 원천징수';
+      }
+    }
+    return { tax: tax, deferred: deferred, label: label };
+  }
+
+  function compute(inp) {
+    var amount = Math.max(0, num(inp.amount));
+    var yieldRate = clamp(num(inp.yieldRate), 0, 100);
+    var div = amount * yieldRate / 100;
+    var otherFin = Math.max(0, num(inp.otherFin));
+    var finTotal = div + otherFin;
+    var baseTaxBase = Math.max(0, num(inp.taxBase));
+    var freq = clamp(Math.round(num(inp.freq)), 1, 12);
+
+    var kinds = ['general', 'isa', 'isa_min', 'pension', 'highdiv'];
+    var rows = kinds.map(function (k) {
+      var r = accountTax(k, div, baseTaxBase, finTotal);
+      return { key: k, tax: r.tax, deferred: r.deferred, label: r.label, net: div - r.tax, rate: div > 0 ? r.tax / div * 100 : 0 };
+    });
+    var sel = accountTax(inp.account, div, baseTaxBase, finTotal);
+    var selected = rows.filter(function (r) { return r.key === inp.account; })[0] || rows[0];
+
+    var excess = Math.max(0, finTotal - T.financeThreshold);
+    var comprehensiveTax = 0;
+    if (excess > 0) {
+      var delta = (bracketTax(baseTaxBase + excess) - bracketTax(baseTaxBase)) * 1.1;
+      comprehensiveTax = Math.max(0, delta - excess * T.dividendRate);
+    }
+
+    /* 건강보험 */
+    var insured = inp.insured || 'dependent';
+    var otherIncome = Math.max(0, num(inp.otherIncome));
+    var reflectedFin = finTotal > T.reflectThreshold ? finTotal : 0;
+    var reflectedTotal = reflectedFin + otherIncome;
+    var assetBase = Math.max(0, num(inp.assetBase));
+
+    var incomePass = reflectedTotal <= T.dependentIncome;
+    var assetBasicPass = assetBase <= T.dependentAsset;
+    var assetHighPass = assetBase > T.dependentAsset && assetBase <= T.dependentAssetHigh && reflectedTotal <= T.dependentHighIncome;
+    var dependentPass = incomePass && (assetBasicPass || assetHighPass);
+
+    var monthlyPremium = 0, monthlyLtc = 0, premiumKind = '';
+    if (insured === 'dependent') {
+      if (!dependentPass) {
+        premiumKind = '지역가입자 전환 · 소득분';
+        monthlyPremium = (reflectedTotal / 12) * T.healthRate;
+        monthlyLtc = monthlyPremium * T.ltcRatio;
+      } else {
+        premiumKind = '피부양자 유지 · 추가 부담 없음';
+      }
+    } else if (insured === 'worker') {
+      premiumKind = '보수 외 소득월액보험료';
+      var over = Math.max(0, reflectedTotal - T.financeThreshold);
+      monthlyPremium = (over / 12) * T.healthRate;
+      monthlyLtc = monthlyPremium * T.ltcRatio;
+    } else {
+      premiumKind = '지역가입자 소득분';
+      monthlyPremium = (reflectedTotal / 12) * T.healthRate;
+      monthlyLtc = monthlyPremium * T.ltcRatio;
+    }
+
+    return {
+      amount: amount, yieldRate: yieldRate, div: div, otherFin: otherFin, finTotal: finTotal,
+      freq: freq, perPayment: div / freq, monthlyAvg: div / 12,
+      rows: rows, selected: selected, sel: sel,
+      excess: excess, comprehensiveTax: comprehensiveTax,
+      insured: insured, reflectedFin: reflectedFin, reflectedTotal: reflectedTotal,
+      assetBase: assetBase, incomePass: incomePass, assetBasicPass: assetBasicPass,
+      assetHighPass: assetHighPass, dependentPass: dependentPass,
+      monthlyPremium: monthlyPremium, monthlyLtc: monthlyLtc, premiumKind: premiumKind,
+      otherIncome: otherIncome
+    };
+  }
+
+  /* ============================================================
+     표시
+     ============================================================ */
+  function comma(n) { return String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function won(man) { var w = Math.round(num(man) * 10000); return (w < 0 ? '−' : '') + comma(w) + '원'; }
+  function man(v) {
+    v = num(v);
+    var sign = v < 0 ? '−' : '';
+    var abs = Math.abs(v);
+    if (abs >= 10000) {
+      var w = Math.round(abs);
+      var eok = Math.floor(w / 10000), rest = w % 10000;
+      return sign + eok + '억' + (rest ? ' ' + comma(rest) + '만' : '') + '원';
+    }
+    return sign + comma(Math.round(abs * 10) / 10) + '만원';
+  }
+  function pct(v, d) { d = (d === undefined) ? 2 : d; return (Math.round(num(v) * Math.pow(10, d)) / Math.pow(10, d)).toFixed(d) + '%'; }
+  function el(id) { return document.getElementById(id); }
+  function setText(id, t) { var e = el(id); if (e) e.textContent = t; }
+  function row(label, value, opts) {
+    opts = opts || {};
+    var cls = opts.cls ? ' class="' + opts.cls + '"' : '';
+    return '<tr' + cls + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
+  }
+  function judgeRow(label, basis, mine, ok) {
+    var cls = ok ? 'ok' : 'no';
+    return '<tr><th scope="row">' + label + '</th><td class="amt">' + basis + '</td><td class="amt">' + mine + '</td><td class="' + cls + '">' + (ok ? '충족' : '미달') + '</td></tr>';
+  }
+  function stateRow(label, basis, mine, state) {
+    var cls = state === 'ok' ? 'ok' : (state === 'no' ? 'no' : 'mid');
+    var txt = state === 'ok' ? '충족' : (state === 'no' ? '미달' : '해당 없음');
+    return '<tr><th scope="row">' + label + '</th><td class="amt">' + basis + '</td><td class="amt">' + mine + '</td><td class="' + cls + '">' + txt + '</td></tr>';
+  }
+
+  var ACCOUNT_NAME = {
+    general: '일반 위탁계좌',
+    isa: 'ISA 일반형',
+    isa_min: 'ISA 서민형',
+    pension: '연금저축·IRP',
+    highdiv: '고배당 분리과세'
+  };
+
+  function readInputs() {
+    function g(id) { var e = el(id); return e ? e.value : ''; }
+    function n(id) { var e = el(id); return e ? num(e.value) : 0; }
+    return {
+      amount: n('amount'), yieldRate: n('yieldRate'), freq: n('freq'), source: g('source') || 'kr',
+      account: g('account') || 'general',
+      otherFin: n('otherFin'), taxBase: n('taxBase'),
+      insured: g('insured') || 'dependent', assetBase: n('assetBase'), otherIncome: n('otherIncome')
+    };
+  }
+
+  function renderBars(res) {
+    var host = el('div-bars');
+    if (!host) return;
+    var maxNet = 1;
+    res.rows.forEach(function (r) { if (r.net > maxNet) maxNet = r.net; });
+    host.innerHTML = res.rows.map(function (r) {
+      var w = Math.max(0, r.net / maxNet * 100);
+      var cls = r.key === res.selected.key ? 'good' : 'muted';
+      return '<div class="bar-row"><div class="bar-head"><span>' + ACCOUNT_NAME[r.key] + '</span><span class="bar-val">' + won(r.net) + '</span></div><div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + w + '%"></div></div></div>';
+    }).join('');
+  }
+
+  function renderAccounts(res) {
+    var body = el('div-accounts');
+    if (!body) return;
+    body.innerHTML = res.rows.map(function (r) {
+      var cls = r.key === res.selected.key ? ' class="is-key"' : '';
+      var taxTxt = r.deferred > 0 ? '0원 <span style="color:var(--muted);font-size:.75rem">(인출 시 ' + won(r.deferred) + ')</span>' : won(r.tax);
+      return '<tr' + cls + '><th scope="row">' + ACCOUNT_NAME[r.key] + '</th><td class="amt">' + taxTxt + '</td><td class="amt">' + won(r.net) + '</td><td class="amt">' + pct(r.rate, 1) + '</td></tr>';
+    }).join('');
+  }
+
+  function renderDetail(res) {
+    var body = el('div-body');
+    if (!body) return;
+    var html = '';
+    html += row('연 배당 (세전)', won(res.div), { note: '' });
+    html += row('배당 지급 1회 금액', won(res.perPayment), { note: res.freq + '회 지급 기준' });
+    html += row('월 평균 배당 (세전)', won(res.monthlyAvg));
+    html += row('적용 세금', res.selected.label);
+    html += row('세금', won(res.selected.tax), { cls: 'is-key' });
+    if (res.selected.deferred > 0) html += row('인출 시 예상 세금', won(res.selected.deferred), { note: '연금소득세 5.5% 가정' });
+    html += row('세후 연 수령액', won(res.selected.net), { cls: 'is-total' });
+    html += row('세후 월 평균', won(res.selected.net / 12));
+    html += row('실효세율', pct(res.selected.rate, 2));
+    html += row('배당 외 금융소득 합계', won(res.finTotal), { note: '배당 + 이자·기타 배당' });
+    if (res.excess > 0) {
+      html += row('종합과세 대상 초과액', won(res.excess), { note: '2,000만원 초과분' });
+      html += row('예상 종합과세 추가납부', won(res.comprehensiveTax), { note: '일반계좌 기준, 배당가산·세액공제 미반영' });
+    }
+    body.innerHTML = html;
+  }
+
+  function renderBadges(res, inp) {
+    var host = el('div-badges');
+    if (!host) return;
+    var b = [];
+    b.push('<span class="badge ' + (res.finTotal > T.financeThreshold ? 'warn' : 'ok') + '">금융소득 ' + man(res.finTotal) + (res.finTotal > T.financeThreshold ? ' · 종합과세 대상' : ' · 분리과세') + '</span>');
+    b.push('<span class="badge info">실효세율 ' + pct(res.selected.rate, 1) + '</span>');
+    if (res.selected.key === 'pension') b.push('<span class="badge ok">과세이연 · 인출 시 5.5%</span>');
+    if (res.finTotal > T.reflectThreshold) b.push('<span class="badge warn">금융소득 1,000만원 초과 · 건보 반영</span>');
+    if (res.insured === 'dependent') b.push('<span class="badge ' + (res.dependentPass ? 'ok' : 'danger') + '">피부양자 ' + (res.dependentPass ? '유지' : '탈락 위험') + '</span>');
+    if (inp && inp.source === 'us') b.push('<span class="badge info">해외 배당 · 현지 15% 원천징수</span>');
+    if ((res.selected.key === 'isa' || res.selected.key === 'isa_min') && res.amount > 10000) {
+      b.push('<span class="badge danger">ISA 총 납입한도 1억원 초과</span>');
+    }
+    if (res.selected.key === 'pension' && res.amount > 1800) {
+      b.push('<span class="badge warn">연금계좌 연 납입한도 초과</span>');
+    }
+    host.innerHTML = b.join('');
+  }
+
+  function renderHealth(res) {
+    setText('hb-label', res.insured === 'dependent' ? '피부양자 자격' : (res.insured === 'worker' ? '보수 외 소득 보험료' : '지역가입자 소득분 보험료'));
+    var label, sub;
+    if (res.insured === 'dependent') {
+      label = res.dependentPass ? '유지' : '탈락';
+      sub = res.dependentPass ? '합산소득 ' + man(res.reflectedTotal) + ' · 재산 ' + man(res.assetBase) + ' 기준 충족' : '합산소득 ' + man(res.reflectedTotal) + ' 또는 재산 ' + man(res.assetBase) + ' 기준 초과';
+      var v = el('hb-value');
+      if (v) { v.textContent = label; v.classList.toggle('is-negative', !res.dependentPass); }
+    } else {
+      label = '월 ' + won(res.monthlyPremium + res.monthlyLtc);
+      sub = res.premiumKind + (res.monthlyPremium > 0 ? ' · 연 ' + won((res.monthlyPremium + res.monthlyLtc) * 12) : ' · 추가 부담 없음');
+      var v2 = el('hb-value');
+      if (v2) { v2.textContent = label; v2.classList.remove('is-negative'); }
+    }
+    setText('hb-sub', sub);
+
+    var ratio = Math.min(100 * 2, res.reflectedTotal / T.dependentIncome * 100);
+    var fill = el('hb-fill');
+    if (fill) {
+      fill.style.width = Math.min(100, ratio / 2) + '%';
+      fill.classList.toggle('over', res.reflectedTotal > T.dependentIncome);
+    }
+    setText('hb-ratio', man(res.reflectedTotal) + ' / ' + man(T.dependentIncome));
+    setText('hb-scale-max', man(T.dependentIncome * 2));
+
+    var body = el('hb-body');
+    if (body) {
+      var html = '';
+      html += stateRow('금융소득 반영', '1,000만원 초과 시 전액', man(res.reflectedFin), res.reflectedFin > 0 ? 'ok' : 'mid');
+      html += judgeRow('합산소득 (2,000만원)', man(T.dependentIncome) + ' 이하', man(res.reflectedTotal), res.incomePass);
+      html += judgeRow('재산과표 5.4억', man(T.dependentAsset) + ' 이하', man(res.assetBase), res.assetBasicPass);
+      html += stateRow('고재산 구간 (5.4~9억)', '소득 1,000만원 이하', man(res.reflectedTotal), res.assetBase > T.dependentAsset && res.assetBase <= T.dependentAssetHigh ? (res.assetHighPass ? 'ok' : 'no') : 'na');
+      html += judgeRow('재산 9억 초과', '자격 상실', man(res.assetBase), res.assetBase <= T.dependentAssetHigh);
+      body.innerHTML = html;
+    }
+
+    var money = el('hb-money');
+    if (money) {
+      var m = '';
+      m += row('반영 금융소득', won(res.reflectedFin));
+      m += row('반영 합산소득', won(res.reflectedTotal));
+      m += row('적용 건강보험료율', pct(T.healthRate, 2) + ' (장기요양 ' + pct(0.9448, 4) + ')');
+      m += row('월 소득분 건강보험료', won(res.monthlyPremium), { cls: 'is-key' });
+      m += row('월 장기요양보험료', won(res.monthlyLtc));
+      m += row('월 합계', won(res.monthlyPremium + res.monthlyLtc), { cls: 'is-total' });
+      m += row('연간 합계', won((res.monthlyPremium + res.monthlyLtc) * 12));
+      money.innerHTML = m;
+    }
+
+    var note = el('hb-note');
+    if (note) {
+      if (res.insured === 'dependent') {
+        note.innerHTML = res.dependentPass
+          ? '<strong>피부양자 자격이 유지되는 범위입니다.</strong> 다만 금융소득이 1,000만원을 넘으면 전액이 소득에 반영되고, 재산과표가 5.4억원을 넘으면 소득 한도가 1,000만원으로 낮아집니다. 배당이 늘어 2,000만원에 가까워지면 ISA·연금계좌로 옮기는 것을 검토하세요.'
+          : '<strong>피부양자 자격을 잃을 수 있습니다.</strong> 탈락하면 지역가입자로 전환되어 소득분 보험료에 재산 부과점수까지 붙습니다. 위 금액은 금융소득으로 인한 소득분만 계산한 최소치입니다. 배당 일부를 ISA·연금계좌로 옮기면 합산소득에서 빠질 수 있습니다.';
+      } else if (res.insured === 'worker') {
+        note.innerHTML = '<strong>직장가입자는 보수 외 소득 2,000만원 초과분에 보험료가 붙습니다.</strong> 초과분 ÷ 12 × 7.19%를 본인이 전액 부담하고, 같은 비율로 장기요양보험료가 더해집니다. 금융소득이 1,000만원 이하면 보수 외 소득에서 제외됩니다. 연금·근로소득은 50%만 반영됩니다.';
+      } else {
+        note.innerHTML = '<strong>지역가입자는 소득분 외에 재산 부과점수가 따로 붙습니다.</strong> 위 금액은 금융소득으로 늘어나는 소득분 보험료만 계산한 값이고, 실제 고지서에는 재산(주택·토지·건물) 점수와 보험료 하한이 함께 반영됩니다.';
+      }
+    }
+  }
+
+  function renderNote(res, inp) {
+    var n = el('div-note');
+    if (!n) return;
+    var best = res.rows.slice().sort(function (a, b) { return b.net - a.net; })[0];
+    var msg = '<strong>' + ACCOUNT_NAME[best.key] + ' 기준 세후 ' + won(best.net) + '</strong>(월 ' + won(best.net / 12) + ')으로 계산되었습니다. ';
+    if (res.selected.key !== best.key) {
+      msg += '지금 선택한 ' + ACCOUNT_NAME[res.selected.key] + '보다 ' + won(best.net - res.selected.net) + ' 많습니다. ';
+    }
+    if (inp && inp.source === 'us') {
+      msg += '해외 배당은 현지에서 15%가 먼저 원천징수되고 국내에서 외국납부세액공제로 정산됩니다(총 15.4% 가정). ';
+    }
+    if (res.finTotal > T.financeThreshold && res.selected.key === 'general') {
+      msg += '금융소득이 2,000만원을 넘어 종합과세 추가납부가 발생합니다. ';
+    }
+    if (res.selected.key === 'highdiv' && res.excess > 0 && res.rows[0] && res.selected.net < res.rows[0].net) {
+      msg += '이 조건에서는 고배당 분리과세가 종합과세(일반계좌)보다 세금이 많습니다. 다른 소득이 적을수록 일반 종합과세가 유리할 수 있어 두 방식을 함께 비교하세요. ';
+    }
+    if ((res.selected.key === 'isa' || res.selected.key === 'isa_min') && res.amount > 10000) {
+      msg += 'ISA는 총 납입한도가 1억원이라 입력한 투자금 전체를 담을 수 없습니다. 1억원까지를 ISA로, 나머지를 일반계좌·연금계좌로 나눠 계산하세요. ';
+    }
+    if (res.selected.key === 'pension' && res.amount > 1800) {
+      msg += '연금계좌는 연 납입한도(연금저축 1,800만원)를 넘겨 넣을 수 없습니다. 초과분은 일반계좌·ISA로 나눠 계산하세요. ';
+    }
+    msg += 'ISA는 만기 정산, 연금계좌는 인출 시점 과세 기준이며, 매매차익·손익통산은 반영하지 않았습니다.';
+    n.innerHTML = msg;
+  }
+
+  function render() {
+    var inp = readInputs();
+    var res = compute(inp);
+    setText('div-label', '세후 연 배당 · ' + ACCOUNT_NAME[res.selected.key]);
+    var v = el('div-value');
+    if (v) { v.textContent = won(res.selected.net); v.classList.remove('is-negative'); }
+    setText('div-sub', '세전 ' + won(res.div) + ' · 월 ' + won(res.selected.net / 12) + ' · 세금 ' + won(res.selected.tax));
+    renderBadges(res, inp);
+    renderBars(res);
+    renderAccounts(res);
+    renderDetail(res);
+    renderNote(res, inp);
+    renderHealth(res);
+  }
+
+  var DEFAULTS = {
+    amount: 10000, yieldRate: 6.0, freq: 12, source: 'kr', account: 'general',
+    otherFin: 200, taxBase: 4500, insured: 'dependent', assetBase: 20000, otherIncome: 0
+  };
+  function reset() {
+    for (var k in DEFAULTS) {
+      if (Object.prototype.hasOwnProperty.call(DEFAULTS, k)) {
+        var e = el(k);
+        if (e) e.value = DEFAULTS[k];
+      }
+    }
+    render();
+  }
+
+  var form = el('div-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+  var resetBtn = el('reset-div-btn');
+  if (resetBtn) resetBtn.addEventListener('click', reset);
+  var printBtn = el('print-div-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 */
+  var root = document.documentElement;
+  var themeBtn = el('theme-toggle');
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (err) { /* 무시 */ } }
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+    });
+  }
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') applyTheme(saved, false);
+  } catch (err) { /* 무시 */ }
+
+  window.DIVCALC = {
+    compute: compute,
+    bracketTax: bracketTax,
+    highDivTax: highDivTax,
+    accountTax: accountTax,
+    T: T
+  };
+
+  render();
+})();
+</script>
+</body>
+</html>

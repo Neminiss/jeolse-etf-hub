@@ -18,6 +18,9 @@ Cloudflare Pages, Vercel, GitHub Pages 어디든 **서버비 0원**으로 배포
 | `/tools/silson-insurance/` | 실손보험 1~3세대 유지 vs 4·5세대 전환 손익 (5년·10년 누적) |
 | `/tools/salary-net/` | 2026·2027 연봉 실수령액·4대보험·퇴직금 |
 | `/tools/jeonse-vs-wolse/` | 전세 vs 월세 주거비·월세 세액공제·손익분기 전환율 |
+| `/tools/youth-policy-loan/` | 정책대출(신생아특례·디딤돌·버팀목) 자격·한도·금리 판독 (2026.12 기준) |
+| `/tools/dividend-etf-tax/` | 월배당·고배당 ETF 세후 수령액·금융소득종합과세·건보료 피부양자 판정 |
+| `/tools/early-repay/` | 중도상환수수료 vs 예금·CMA 세후 이자 손익·손익분기 |
 
 ---
 
@@ -34,6 +37,8 @@ Cloudflare Pages, Vercel, GitHub Pages 어디든 **서버비 0원**으로 배포
 | `sitemap.xml` | 단일 페이지 사이트맵 (도메인 치환 필요) |
 | `ads.txt` | AdSense 승인 후 게시자 ID 입력 (주석 해제) |
 | `tests/calc.test.js` | 계산 로직 26개 케이스 (Node 또는 QuickJS) |
+| `tests/js_harness.py` | QuickJS + 가짜 DOM으로 새 도구 3종 계산·렌더 스모크 테스트 |
+| `tests/validate-new-tools.py` | 새 도구 3종 구조·메타·링크·JSON-LD·필수 요소 검증 |
 | `tests/run-js-tests.py` | Node가 없을 때 QuickJS로 계산 테스트 실행 |
 | `tests/run-ui-smoke.py` | 가짜 DOM으로 초기 렌더·입력·탭·초기화 14개 케이스 검증 |
 | `tests/validate-static.py` | HTML 구조·id 참조·메타·JSON-LD·robots/sitemap·CSS 검증 |

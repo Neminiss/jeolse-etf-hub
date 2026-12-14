@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+  <meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E" />
+  <meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)</title>
+<meta name="description" content="중도상환수수료율·남은 기간·대출금리와 예금·CMA 금리를 넣으면 지금 대출을 갚는 것이 유리한지, 예금에 두는 것이 유리한지 계산합니다. 2026년 중도상환수수료율(주담대 0.55~0.75%, 3년 면제·연 10% 무료상환)과 이자소득세 15.4% 반영. 무료·설치 없음.">
+<meta name="keywords" content="중도상환수수료 계산, 중도상환수수료율 2026, 대출 중도상환 vs 예금, 예금 이자 비교, CMA 금리 2026, 이자소득세 15.4%, 손익분기, 주담대 4.98%, 예금 3.64%">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)">
+<meta property="og:description" content="수수료 내고 갚는 게 나을까, 예금에 두는 게 나을까. 손익분기 개월 수로 바로 확인하세요.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기 (2026)">
+<meta name="twitter:description" content="2026년 수수료율과 예금·CMA 금리로 중도상환 손익분기와 순이익을 계산합니다.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/#app",
+      "name": "대출 중도상환수수료 vs 예금·CMA 이자 손익 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "LoanCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "대출 잔액·중도상환 금액·금리·경과 기간·수수료율과 예금 또는 CMA 금리를 입력하면 중도상환수수료, 대출이자 절감액, 세후 예금이자, 순이익과 손익분기 개월 수를 비교합니다.",
+      "featureList": [
+        "중도상환수수료 = 상환원금 × 수수료율 × 잔존일수 ÷ 3년 산식 적용",
+        "3년 경과 면제와 연 10% 무료상환 한도 반영",
+        "2026년 수수료율(주담대 변동 0.55%·고정 0.75%, 신용 0.11~0.18%) 비교",
+        "예금·CMA 세후 이자(15.4% 과세)와 대출이자 절감액 비교",
+        "손익분기 개월 수와 6·12·24·36개월 누적 손익 표"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "중도상환 손익 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/early-repay/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "중도상환수수료는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "중도상환원금 × 수수료율 × (잔존일수 ÷ 대출기간)입니다. 대출기간이 3년을 넘으면 대출일로부터 3년째 되는 날을 만기로 보고 계산합니다. 예를 들어 1억원을 연 0.55% 요율로 대출 2년 뒤 갚으면 1억원 × 0.55% × (365 ÷ 1,095)로 약 18만 3,000원입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년 중도상환수수료율은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2025년 1월 13일부터 실제 발생한 비용 범위 안에서만 부과하도록 제도가 바뀌어 요율이 크게 낮아졌습니다. 5대 시중은행 주택담보대출은 1.2~1.4%에서 0.65% 수준이 되었고, 2026년 1월 1일 이후 KB국민은행 신규 대출은 부동산담보 변동금리 0.55%·그 외 0.75%, 신용대출 변동 0.11%·그 외 0.18%, 보증서담보 0.54~0.96%입니다. 2025년 1월 12일 이전에 받은 대출은 기존 요율(주택자금 1.2~1.4%)이 그대로 적용됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "언제 갚으면 수수료가 없나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "대출계약 성립일부터 3년이 지나면 중도상환수수료가 면제됩니다. 또 부동산담보대출은 매년 최초 대출금액의 10% 이내에서 원금을 갚으면 해당 금액의 수수료가 면제되며, 쓰지 않은 한도는 다음 해로 넘어가지 않습니다. 버팀목 등 일부 정책대출은 자체 규정으로 수수료를 면제합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대출금리보다 예금금리가 높으면 갚지 않는 게 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "세금을 빼고 비교해야 합니다. 예금 이자에는 15.4%가 과세되므로 연 3.96% 예금의 세후 수익률은 약 3.35%입니다. 대출금리가 4.98%라면 갚는 쪽이 연 1.6%포인트 이상 유리합니다. 반대로 대출금리가 2%대 정책대출이라면 세후 예금금리가 더 높아, 수수료를 내고 갚는 것이 손해일 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CMA에 넣으면 예금보다 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 12월 기준 개인 CMA 금리는 RP형 2.50~3.05%, 발행어음형 2.85~3.05%, MMW형 3.03~3.07% 수준으로 1년 정기예금(1금융권 평균 3.64%)보다 낮은 경우가 많습니다. 대신 하루만 맡겨도 이자가 붙고 중도해지 손실이 없습니다. 다만 CMA는 예금자보호 대상이 아니므로 원금 보장이 필요하면 예금을 선택해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "예금자보호 한도는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "예금보험공사가 보호하는 예금은 금융회사별로 1인당 원금과 이자를 합해 1억원까지입니다. 1억원을 넘는 금액은 같은 은행에 두기보다 다른 은행으로 나누는 편이 안전합니다. 증권사 CMA·RP·MMF는 예금자보호 대상이 아닙니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대출을 일부만 갚아도 계산되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "됩니다. 중도상환수수료는 갚는 금액에만 붙고, 이자 절감액도 갚은 금액만큼 줄어듭니다. 이 계산기는 상환 금액을 따로 입력받아 부분 상환을 기준으로 손익을 계산합니다. 잔액보다 큰 금액을 넣으면 잔액까지로 계산합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .form-group{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .group-title{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  .field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero .lead,.prose p,.faq-body,.check-card p,.note,.summary-table caption{word-break:keep-all}
+  .summary-table td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .summary-table th.amt{text-align:right}
+  .summary-table tr.is-key th,.summary-table tr.is-key td{background:var(--surface-2);font-weight:800;color:var(--text)}
+  .summary-table tr.is-total th,.summary-table tr.is-total td{border-top:2px solid var(--line-strong);font-weight:800;color:var(--text)}
+  .summary-table td.ok{color:var(--accent);font-weight:800}
+  .summary-table td.no{color:var(--danger);font-weight:800}
+  .summary-table td.mid{color:var(--warn);font-weight:800}
+  .inline-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .check-list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:16px}
+  .check-card{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow-sm)}
+  .check-card h3{margin:0 0 6px;font-size:.95rem;font-weight:800}
+  .check-card p{margin:0;color:var(--muted);font-size:.83rem;line-height:1.65}
+  .rate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+  .rate-card{padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .rate-card span{display:block;color:var(--muted);font-size:.75rem;font-weight:700}
+  .rate-card strong{display:block;margin-top:4px;font-size:1.25rem;font-variant-numeric:tabular-nums}
+  .rate-card em{display:block;margin-top:2px;font-style:normal;color:var(--muted);font-size:.72rem}
+  .meter-wrap{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+  .meter-head{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--text-soft);font-weight:700}
+  .meter-track{position:relative;height:10px;margin-top:8px;border-radius:999px;background:var(--surface-3)}
+  .meter-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#10b981,#34d399);transition:width .35s ease}
+  .meter-fill.over{background:linear-gradient(90deg,#f59e0b,#f87171)}
+  .meter-mark{position:absolute;top:-4px;width:2px;height:18px;background:var(--text-soft);border-radius:2px}
+  .meter-scale{display:flex;justify-content:space-between;margin-top:6px;color:var(--muted);font-size:.72rem}
+  .tbl-scroll{overflow-x:auto}
+  .tbl-scroll .summary-table{min-width:560px}
+  @media (max-width:520px){.field-row{grid-template-columns:1fr}}
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgrepay)"></rect>
+        <path d="M8 12h11.5L16 8.6l1.7-1.7 5.8 5.6-5.8 5.6-1.7-1.7 3.5-3.4H8Zm16 8H12.5l3.5 3.4-1.7 1.7L8.5 19.5l5.8-5.6 1.7 1.7-3.5 3.4H24Z" fill="#fff"></path>
+        <defs><linearGradient id="bgrepay" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../loan-refinance/">대환대출</a>
+      <a href="../youth-policy-loan/">정책대출</a>
+      <a href="../dividend-etf-tax/">배당 ETF 세금</a>
+      <a href="./" aria-current="page">중도상환 손익</a>
+      <a href="../salary-net/">연봉 실수령</a>
+      <a href="../../#calculators">절세 계산기</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 12월 금리 기준 · 무료 · 설치 없음</p>
+      <h1>대출 갚을까, 예금에 둘까?<br><span class="grad">중도상환수수료 vs 세후 이자 손익</span></h1>
+      <p class="lead">
+        중도상환수수료를 내고 대출을 갚는 것과, 그 돈을 예금·CMA에 넣어 두는 것 중 어느 쪽이 이득인지
+        손익분기 개월 수로 계산합니다. 2026년 수수료율과 이자소득세 15.4%를 반영했습니다.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">주담대 평균 <strong>4.98%</strong></span>
+        <span class="chip" role="listitem">정기예금 <strong>3.64~3.96%</strong></span>
+        <span class="chip" role="listitem">CMA <strong>2.50~3.07%</strong></span>
+        <span class="chip" role="listitem">중도상환수수료 <strong>0.55~0.96%</strong></span>
+        <span class="chip" role="listitem">이자소득세 <strong>15.4%</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">손익 계산하기</a>
+        <a class="btn btn-ghost" href="#basis">2026 금리·수수료 기준</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 수수료·금리는 약정서와 금융회사 공시로 확인해야 합니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>중도상환 vs 예금·CMA 손익 계산기</h2>
+      <p>왼쪽에 대출 조건과 대안 금리를 넣으면 오른쪽에서 수수료, 절감 이자, 세후 예금이자, 손익분기 개월이 계산됩니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>대출·운용 조건 입력</h3>
+        <p>금액은 만원 단위입니다. 수수료율은 대출 약정서의 ‘중도상환수수료율’을 그대로 넣으세요.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="repay-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 대출</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="balance">대출 잔액</label>
+                <div class="input-wrap">
+                  <input id="balance" type="number" inputmode="numeric" min="0" step="100" value="20000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">2억원이면 20,000</p>
+              </div>
+              <div class="field">
+                <label for="repayAmt">중도상환 금액</label>
+                <div class="input-wrap">
+                  <input id="repayAmt" type="number" inputmode="numeric" min="0" step="100" value="10000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">일부만 갚아도 계산됩니다</p>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="loanRate">대출금리 (연)</label>
+                <div class="input-wrap">
+                  <input id="loanRate" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="4.98">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">2026년 10월 주담대 평균 4.98%</p>
+              </div>
+              <div class="field">
+                <label for="leftMonths">남은 기간</label>
+                <div class="input-wrap">
+                  <input id="leftMonths" type="number" inputmode="numeric" min="1" max="600" step="1" value="240">
+                  <span class="unit">개월</span>
+                </div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="elapsed">대출 실행 후 경과</label>
+                <div class="input-wrap">
+                  <input id="elapsed" type="number" inputmode="numeric" min="0" max="120" step="1" value="12">
+                  <span class="unit">개월</span>
+                </div>
+                <p class="hint">36개월이 지나면 수수료 0원</p>
+              </div>
+              <div class="field">
+                <label for="feeRate">중도상환수수료율</label>
+                <div class="input-wrap">
+                  <input id="feeRate" type="number" inputmode="decimal" min="0" max="3" step="0.01" value="0.65">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">주담대 0.55~0.75%, 신용 0.11~0.18%</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="exempt">올해 무료상환 한도 잔여액</label>
+              <div class="input-wrap">
+                <input id="exempt" type="number" inputmode="numeric" min="0" step="100" value="0">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">부동산담보대출은 매년 최초 대출금액의 10%까지 수수료 면제</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 대안 운용</h3>
+            <div class="field">
+              <label for="product">비교 상품</label>
+              <div class="input-wrap">
+                <select id="product">
+                  <option value="3.64" selected>1금융권 정기예금 3.64%</option>
+                  <option value="3.96">저축은행 정기예금 3.96%</option>
+                  <option value="3.56">예금은행 평균 3.56%</option>
+                  <option value="3.05">CMA (RP·발행어음) 3.05%</option>
+                  <option value="2.20">파킹통장 2.20%</option>
+                  <option value="custom">직접 입력</option>
+                </select>
+              </div>
+              <p class="hint">상품을 고르면 금리가 자동으로 채워집니다. 직접 수정해도 됩니다.</p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="depRate">대안 금리 (연)</label>
+                <div class="input-wrap">
+                  <input id="depRate" type="number" inputmode="decimal" min="0" max="20" step="0.01" value="3.64">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">세전 금리. 이자소득세 15.4% 차감</p>
+              </div>
+              <div class="field">
+                <label for="period">비교 기간</label>
+                <div class="input-wrap">
+                  <input id="period" type="number" inputmode="numeric" min="1" max="120" step="1" value="12">
+                  <span class="unit">개월</span>
+                </div>
+                <p class="hint">예금 만기 또는 자금을 묶어둘 기간</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-repay-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-repay-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="repay-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="repay-label">비교 기간 순이익 (상환 − 예금)</span>
+            <strong class="result-value" id="repay-value">—</strong>
+            <span class="result-sub" id="repay-sub"></span>
+          </div>
+
+          <div class="badges" id="repay-badges"></div>
+
+          <div class="bars" id="repay-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>중도상환수수료 계산 (단위: 원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액</th></tr></thead>
+              <tbody id="repay-fee"></tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption>기간별 손익 비교 (단위: 원)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">기간</th>
+                  <th scope="col" class="amt">대출이자 절감</th>
+                  <th scope="col" class="amt">세후 예금이자</th>
+                  <th scope="col" class="amt">차액(상환−예금)</th>
+                </tr>
+              </thead>
+              <tbody id="repay-terms"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="repay-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="check">
+    <div class="section-head">
+      <h2>상환 전에 확인할 4가지</h2>
+      <p>수수료만 보면 답이 반쯤 나옵니다. 나머지는 약정서와 통장에서 확인하세요.</p>
+    </div>
+    <div class="check-list">
+      <article class="check-card">
+        <h3>① 대출 실행일 확인</h3>
+        <p>2025년 1월 13일 이후 받은 대출은 낮아진 요율(주담대 0.55~0.65%)이, 그 이전 대출은 기존 요율(1.2~1.4%)이 적용됩니다. 실행일로부터 3년이 지나면 수수료가 0원이니, 몇 달 남지 않았다면 기다리는 편이 낫습니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>② 연 10% 무료상환 활용</h3>
+        <p>부동산담보대출은 매년 최초 대출금액의 10%까지 수수료 없이 갚을 수 있습니다. 3억원 대출이면 연 3,000만원까지 무료입니다. 남은 한도는 이월되지 않으므로 연말 전에 확인해 쓰는 편이 좋습니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>③ 세후로 비교</h3>
+        <p>대출이자는 비용, 예금이자는 15.4% 과세 후 수익입니다. 예금 3.96%는 세후 3.35%로, 4.98% 대출을 갚는 것보다 1.6%포인트 이상 불리합니다. 반대로 2%대 정책대출은 세후 예금금리가 더 높아 갚지 않는 쪽이 유리할 수 있습니다.</p>
+      </article>
+      <article class="check-card">
+        <h3>④ 갚은 뒤 다시 빌릴 수 있는지</h3>
+        <p>DSR 규제와 가계부채 관리로 한도가 줄어든 상태라면, 갚은 뒤 같은 금액을 다시 빌리지 못할 수 있습니다. 비상자금(생활비 3~6개월분)은 남겨 두고 상환하는 것이 안전합니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="shell guide" id="basis">
+    <div class="section-head">
+      <h2>2026년 12월 수수료·금리 기준</h2>
+      <p>금융위원회 제도 개편, 은행 공시, 한국은행·금융감독원 금리 자료를 기준으로 정리했습니다.</p>
+    </div>
+
+    <div class="prose">
+      <div class="rate-grid">
+        <div class="rate-card"><span>한국은행 기준금리</span><strong>3.25%</strong><em>2026.11.26 인상</em></div>
+        <div class="rate-card"><span>주담대 평균 (신규)</span><strong>4.98%</strong><em>2026.10</em></div>
+        <div class="rate-card"><span>1년 정기예금 평균</span><strong>3.64%</strong><em>1금융권 18개 은행</em></div>
+        <div class="rate-card"><span>저축은행 정기예금</span><strong>3.96%</strong><em>79개사 평균</em></div>
+      </div>
+      <p class="source-note">출처: 한국은행 기준금리 공시(2026.11.26), 한국은행 「2026년 10월 금융기관 가중평균금리」, 금융감독원 금융상품통합비교공시(2026.12.14 조회), 저축은행중앙회 공시. 금리는 매일 바뀌므로 가입 시점에 다시 확인하세요.</p>
+
+      <h3>1. 중도상환수수료 계산식</h3>
+      <p><strong>중도상환수수료 = 중도상환원금 × 수수료율 × (잔존일수 ÷ 대출기간)</strong></p>
+      <p>대출기간이 3년을 넘으면 대출일로부터 3년째 되는 날을 만기로 간주합니다. 즉 대출 직후 갚으면 요율 전액, 1년 뒤에는 3분의 2, 2년 뒤에는 3분의 1이 적용되고 3년이 지나면 0원입니다. 이 계산기는 개월 단위로 단순화해 잔존 비율을 계산합니다.</p>
+
+      <h3>2. 2026년 수수료율 (KB국민은행 공시 기준)</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">대출 시기·종류</th><th scope="col" class="amt">변동금리</th><th scope="col" class="amt">그 외(고정 등)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2026.1.1 이후 · 부동산담보</th><td class="amt">0.55%</td><td class="amt">0.75%</td></tr>
+            <tr><th scope="row">2026.1.1 이후 · 신용</th><td class="amt">0.11%</td><td class="amt">0.18%</td></tr>
+            <tr><th scope="row">2026.1.1 이후 · 보증서·기타담보</th><td class="amt">0.54%</td><td class="amt">0.96%</td></tr>
+            <tr><th scope="row">2025.1.13~12.31 신규</th><td class="amt">0.58%</td><td class="amt">0.58%</td></tr>
+            <tr><th scope="row">2025.1.12 이전 · 주택자금</th><td class="amt">1.20%</td><td class="amt">1.40%</td></tr>
+            <tr><th scope="row">2025.1.12 이전 · 그 외</th><td class="amt">0.60%</td><td class="amt">0.70%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">출처: KB국민은행 중도상환수수료 공시(2026.1.1 변경 적용). 2025년 1월 13일부터 금융소비자보호법상 실제 발생 비용 범위에서만 부과하도록 바뀌어, 5대 시중은행 주담대 요율이 1.2~1.4%에서 0.65% 수준으로 낮아졌습니다. 요율은 매년 1월 각 협회에 공시되며, 기존 대출에는 약정 당시 요율이 유지됩니다. 기금·주택금융공사 상품은 별도 기준을 따릅니다.</p>
+
+      <h3>3. 수수료가 면제되는 경우</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">구분</th><th scope="col">내용</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">3년 경과</th><td>대출계약 성립일부터 3년이 지나면 수수료 없음(금융소비자보호법 제20조)</td></tr>
+            <tr><th scope="row">연 10% 무료상환</th><td>부동산담보대출은 매년 최초 대출금액의 10% 이내 상환분 면제(미사용분 이월 없음)</td></tr>
+            <tr><th scope="row">정책대출</th><td>버팀목 전세자금 등 일부 상품은 자체 규정으로 면제</td></tr>
+            <tr><th scope="row">대출계약 철회</th><td>청약철회 기간 내 철회 시 수수료 면제(부대비용은 별도)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4. 2026년 12월 예금·CMA 금리</h3>
+      <div class="tbl-scroll">
+        <table class="summary-table">
+          <thead><tr><th scope="col">상품</th><th scope="col" class="amt">세전 금리</th><th scope="col" class="amt">세후(15.4%)</th><th scope="col">비고</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1금융권 정기예금(12개월 평균)</th><td class="amt">3.64%</td><td class="amt">3.08%</td><td>최고 4.20%</td></tr>
+            <tr><th scope="row">저축은행 정기예금(평균)</th><td class="amt">3.96%</td><td class="amt">3.35%</td><td>최고 4.30~4.35%</td></tr>
+            <tr><th scope="row">예금은행 평균(신규)</th><td class="amt">3.56%</td><td class="amt">3.01%</td><td>2026.10 기준</td></tr>
+            <tr><th scope="row">CMA RP·발행어음</th><td class="amt">2.50~3.05%</td><td class="amt">2.12~2.58%</td><td>예금자보호 대상 아님</td></tr>
+            <tr><th scope="row">CMA MMW</th><td class="amt">3.03~3.07%</td><td class="amt">2.56~2.60%</td><td>수시 입출금</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">예금자보호는 금융회사별 1인당 원금+이자 1억원까지입니다. CMA·RP·MMF는 예금자보호 대상이 아니며, RP형은 금리 갱신 주기(28~90일)가 있어 기준금리가 올라도 재매수 전까지 옛 금리가 적용될 수 있습니다.</p>
+
+      <h3>5. 계산의 가정</h3>
+      <p>대출은 만기일시상환(이자만 납부)이고 잔액이 변하지 않는다고 가정해 이자 절감액을 계산합니다. 원리금균등·원금균등 상환 중이라면 원금이 줄어들어 실제 절감액은 이보다 적을 수 있습니다. 예금 이자는 단리, 만기 일시지급, 이자소득세 15.4% 기준입니다. 수수료는 개월 단위 잔존 비율로 계산해 일 단위 금액과 수만원 차이가 날 수 있습니다.</p>
+      <p class="source-note">금리·수수료는 금융회사와 상품, 가입 시점에 따라 다릅니다. 상환 전에 대출 약정서의 수수료율·부과기간과 은행 앱의 ‘중도상환 예상 금액’을 확인하세요.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>중도상환수수료와 예금 비교에서 가장 많이 묻는 7가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>중도상환수수료는 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>중도상환원금 × 수수료율 × (잔존일수 ÷ 대출기간)입니다. 대출기간이 3년을 넘으면 대출일로부터 3년째 되는 날을 만기로 보고 계산합니다. 예를 들어 1억원을 연 0.55% 요율로 대출 2년 뒤 갚으면 1억원 × 0.55% × (365 ÷ 1,095)로 약 18만 3,000원입니다.</p></div>
+      </details>
+      <details>
+        <summary>2026년 중도상환수수료율은 얼마인가요?</summary>
+        <div class="faq-body"><p>2025년 1월 13일부터 실제 발생한 비용 범위 안에서만 부과하도록 제도가 바뀌어 요율이 크게 낮아졌습니다. 5대 시중은행 주택담보대출은 1.2~1.4%에서 0.65% 수준이 되었고, 2026년 1월 1일 이후 KB국민은행 신규 대출은 부동산담보 변동금리 0.55%·그 외 0.75%, 신용대출 변동 0.11%·그 외 0.18%, 보증서담보 0.54~0.96%입니다. 2025년 1월 12일 이전에 받은 대출은 기존 요율(주택자금 1.2~1.4%)이 그대로 적용됩니다.</p></div>
+      </details>
+      <details>
+        <summary>언제 갚으면 수수료가 없나요?</summary>
+        <div class="faq-body"><p>대출계약 성립일부터 3년이 지나면 중도상환수수료가 면제됩니다. 또 부동산담보대출은 매년 최초 대출금액의 10% 이내에서 원금을 갚으면 해당 금액의 수수료가 면제되며, 쓰지 않은 한도는 다음 해로 넘어가지 않습니다. 버팀목 등 일부 정책대출은 자체 규정으로 수수료를 면제합니다.</p></div>
+      </details>
+      <details>
+        <summary>대출금리보다 예금금리가 높으면 갚지 않는 게 유리한가요?</summary>
+        <div class="faq-body"><p>세금을 빼고 비교해야 합니다. 예금 이자에는 15.4%가 과세되므로 연 3.96% 예금의 세후 수익률은 약 3.35%입니다. 대출금리가 4.98%라면 갚는 쪽이 연 1.6%포인트 이상 유리합니다. 반대로 대출금리가 2%대 정책대출이라면 세후 예금금리가 더 높아, 수수료를 내고 갚는 것이 손해일 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>CMA에 넣으면 예금보다 유리한가요?</summary>
+        <div class="faq-body"><p>2026년 12월 기준 개인 CMA 금리는 RP형 2.50~3.05%, 발행어음형 2.85~3.05%, MMW형 3.03~3.07% 수준으로 1년 정기예금(1금융권 평균 3.64%)보다 낮은 경우가 많습니다. 대신 하루만 맡겨도 이자가 붙고 중도해지 손실이 없습니다. 다만 CMA는 예금자보호 대상이 아니므로 원금 보장이 필요하면 예금을 선택해야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>예금자보호 한도는 얼마인가요?</summary>
+        <div class="faq-body"><p>예금보험공사가 보호하는 예금은 금융회사별로 1인당 원금과 이자를 합해 1억원까지입니다. 1억원을 넘는 금액은 같은 은행에 두기보다 다른 은행으로 나누는 편이 안전합니다. 증권사 CMA·RP·MMF는 예금자보호 대상이 아닙니다.</p></div>
+      </details>
+      <details>
+        <summary>대출을 일부만 갚아도 계산되나요?</summary>
+        <div class="faq-body"><p>됩니다. 중도상환수수료는 갚는 금액에만 붙고, 이자 절감액도 갚은 금액만큼 줄어듭니다. 이 계산기는 상환 금액을 따로 입력받아 부분 상환을 기준으로 손익을 계산합니다. 잔액보다 큰 금액을 넣으면 잔액까지로 계산합니다.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell partner" id="credit-check">
+    <div class="aff-box">
+      <h3>상환 전에 내 신용점수와 대출 조건 확인</h3>
+      <p class="aff-lead">중도상환 뒤 다시 빌릴 계획이 있다면 신용점수와 금융이력을 먼저 확인해 두세요. 무료 조회는 점수에 영향을 주지 않습니다.</p>
+      <div class="aff-buttons">
+        <a class="aff-btn primary" href="https://click.linkprice.com/click.php?m=allcredit&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">올크레딧 신용등급 무료조회 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=mycredit1&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">NICE지키미 신용점수 확인 →</a>
+      </div>
+      <p class="aff-note">이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>상환 손익을 계산했다면, 대환대출과 정책대출 조건도 함께 비교하세요.</p>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="../loan-refinance/">
+        <span class="tool-tag">대환·DSR</span>
+        <h3>대환대출 손익분기 계산기</h3>
+        <p>금리를 낮춰 갈아탈 때 수수료·부대비용을 회수하는 시점과 DSR 한도를 계산합니다.</p>
+        <span class="tool-cta">계산해 보기 →</span>
+      </a>
+      <a class="tool-card" href="../youth-policy-loan/">
+        <span class="tool-tag">정책대출</span>
+        <h3>정책대출 자격·한도 판독기</h3>
+        <p>디딤돌·버팀목·신생아 특례 금리가 시중 금리보다 얼마나 낮은지 확인하세요.</p>
+        <span class="tool-cta">판정하기 →</span>
+      </a>
+      <a class="tool-card" href="https://finlife.fss.or.kr" rel="noopener" target="_blank" data-affiliate="deposit-compare">
+        <span class="tool-tag">금리 비교</span>
+        <h3>금융상품 한눈에</h3>
+        <p>금융감독원 공식 사이트에서 예금·대출 금리를 상품별로 비교할 수 있습니다.</p>
+        <span class="tool-cta">금리 비교하기 →</span>
+      </a>
+    </div>
+    <p class="affiliate-disclosure">이 페이지의 일부 링크는 제휴 링크로, 가입 시 운영자에게 소정의 수수료가 지급될 수 있습니다. 금리·수수료는 금융회사 공시에 따라 달라지며, 이 사이트는 금융상품을 중개하지 않습니다.</p>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 대출 잔액·금리·예금 금리는 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p class="disclaimer-line">자세한 내용은 <a href="../../privacy.html">개인정보처리방침</a>과 <a href="../../terms.html">이용약관 및 면책조항</a>, 사이트 운영 방식은 <a href="../../about.html">사이트 소개 및 문의</a>에서 확인할 수 있습니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <div class="footer-links">
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="../../">홈</a>
+        <a href="./">중도상환 손익</a>
+        <a href="../loan-refinance/">대환대출 계산기</a>
+        <a href="../youth-policy-loan/">정책대출 판독기</a>
+        <a href="../dividend-etf-tax/">배당 ETF 세금</a>
+        <a href="../jeonse-vs-wolse/">전세 vs 월세</a>
+        <a href="../../#calculators">절세 계산기</a>
+        <a href="#privacy">개인정보·쿠키</a>
+      </nav>
+      <nav class="footer-nav" aria-label="사이트 정보 및 약관">
+        <a href="../../about.html">사이트 소개</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 단순 추정으로, 금융 자문이 아닙니다. 실제 중도상환수수료·금리는 약정서와 금융회사 공시에 따라 달라질 수 있습니다. 상환 전 금융회사 상담과 약정서 확인을 권합니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var T = {
+    taxRate: 0.154,        // 이자소득세 (지방세 포함)
+    feeYears: 3,           // 수수료 부과 기간 3년
+    depositLimit: 10000    // 예금자보호 1억 (만원)
+  };
+
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+
+  /* 중도상환수수료 */
+  function earlyRepayFee(repay, feeRatePct, elapsedMonths) {
+    var months = clamp(num(elapsedMonths), 0, T.feeYears * 12);
+    if (months >= T.feeYears * 12) return 0;
+    var ratio = (T.feeYears * 12 - months) / (T.feeYears * 12);
+    return Math.max(0, num(repay)) * Math.max(0, num(feeRatePct)) / 100 * ratio;
+  }
+
+  function compute(inp) {
+    var balance = Math.max(0, num(inp.balance));
+    var repay = Math.max(0, Math.min(num(inp.repayAmt), balance));
+    var loanRate = Math.max(0, num(inp.loanRate));
+    var depRate = Math.max(0, num(inp.depRate));
+    var elapsed = clamp(num(inp.elapsed), 0, 120);
+    var leftMonths = Math.max(1, Math.round(num(inp.leftMonths)));
+    var feeRate = Math.max(0, num(inp.feeRate));
+    var exempt = Math.max(0, num(inp.exempt));
+    var period = clamp(Math.round(num(inp.period)), 1, 120);
+
+    var feeBase = Math.max(0, repay - exempt);
+    var fee = earlyRepayFee(feeBase, feeRate, elapsed);
+    var ratioPct = (elapsed >= 36) ? 0 : (36 - elapsed) / 36 * 100;
+
+    var depAfterTax = depRate * (1 - T.taxRate);
+    var spread = loanRate - depAfterTax;
+
+    function monthsEff(m) { return Math.min(m, leftMonths); }
+    function savedInterest(m) { return repay * loanRate / 100 * monthsEff(m) / 12; }
+    function depositInterest(m) { return repay * depRate / 100 * monthsEff(m) / 12 * (1 - T.taxRate); }
+    function repayNet(m) { return savedInterest(m) - fee; }
+
+    var savedPeriod = savedInterest(period);
+    var depPeriod = depositInterest(period);
+    var diffPeriod = repayNet(period) - depPeriod;
+    var bep = (spread > 0) ? fee / (repay * spread / 1200) : Infinity;
+
+    var terms = [6, 12, 24, 36].map(function (m) {
+      return {
+        months: m,
+        saved: savedInterest(m),
+        deposit: depositInterest(m),
+        diff: repayNet(m) - depositInterest(m),
+        capped: m > leftMonths
+      };
+    });
+
+    return {
+      balance: balance, repay: repay, loanRate: loanRate, depRate: depRate,
+      depAfterTax: depAfterTax, spread: spread, elapsed: elapsed, leftMonths: leftMonths,
+      feeRate: feeRate, exempt: exempt, feeBase: feeBase, fee: fee,
+      ratioPct: ratioPct, period: period,
+      savedPeriod: savedPeriod, depPeriod: depPeriod, diffPeriod: diffPeriod,
+      repayNet: repayNet(period), bep: bep, terms: terms,
+      feeWaived: elapsed >= 36,
+      limitWarn: balance > T.depositLimit
+    };
+  }
+
+  /* ============================================================
+     표시
+     ============================================================ */
+  function comma(n) { return String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function won(man) { var w = Math.round(num(man) * 10000); return (w < 0 ? '−' : '') + comma(w) + '원'; }
+  function man(v) {
+    v = num(v);
+    var sign = v < 0 ? '−' : '';
+    var abs = Math.abs(v);
+    if (abs >= 10000) {
+      var w = Math.round(abs);
+      var eok = Math.floor(w / 10000), rest = w % 10000;
+      return sign + eok + '억' + (rest ? ' ' + comma(rest) + '만' : '') + '원';
+    }
+    return sign + comma(Math.round(abs * 10) / 10) + '만원';
+  }
+  function pct(v, d) { d = (d === undefined) ? 2 : d; return (Math.round(num(v) * Math.pow(10, d)) / Math.pow(10, d)).toFixed(d) + '%'; }
+  function el(id) { return document.getElementById(id); }
+  function setText(id, t) { var e = el(id); if (e) e.textContent = t; }
+  function row(label, value, opts) {
+    opts = opts || {};
+    var cls = opts.cls ? ' class="' + opts.cls + '"' : '';
+    var note = opts.note ? '<br><span style="font-size:.74rem;color:var(--muted);font-weight:500">' + opts.note + '</span>' : '';
+    return '<tr' + cls + '><th scope="row">' + label + note + '</th><td class="amt">' + value + '</td></tr>';
+  }
+  function fmtMonths(m) {
+    if (!isFinite(m)) return '회수 불가';
+    var mm = Math.ceil(m);
+    if (mm < 12) return mm + '개월';
+    var y = Math.floor(mm / 12), rest = mm % 12;
+    return mm + '개월 (' + y + '년' + (rest ? ' ' + rest + '개월' : '') + ')';
+  }
+
+  function readInputs() {
+    function n(id) { var e = el(id); return e ? num(e.value) : 0; }
+    return {
+      balance: n('balance'), repayAmt: n('repayAmt'), loanRate: n('loanRate'),
+      leftMonths: n('leftMonths'), elapsed: n('elapsed'), feeRate: n('feeRate'), exempt: n('exempt'),
+      depRate: n('depRate'), period: n('period')
+    };
+  }
+
+  function paint(res) {
+    var positive = res.diffPeriod >= 0;
+    setText('repay-label', res.spread <= 0 ? '비교 기간 차액 (예금 유리)' : (positive ? '비교 기간 순이익 (상환 유리)' : '비교 기간 순이익 (기간 부족)'));
+    var v = el('repay-value');
+    if (v) {
+      v.textContent = (positive ? '+' : '−') + won(Math.abs(res.diffPeriod));
+      v.classList.toggle('is-negative', !positive);
+    }
+    var sub;
+    if (res.feeWaived) {
+      sub = '수수료 0원(3년 경과) · 대출이자 절감 ' + won(res.savedPeriod) + ' vs 세후 예금이자 ' + won(res.depPeriod);
+    } else if (res.spread > 0) {
+      sub = '손익분기 ' + fmtMonths(res.bep) + ' · 수수료 ' + won(res.fee) + ' · 기간 ' + res.period + '개월';
+    } else {
+      sub = '세후 예금금리(' + pct(res.depAfterTax) + ')가 대출금리보다 높아 상환 이득 없음';
+    }
+    setText('repay-sub', sub);
+
+    /* 배지 */
+    var b = [];
+    b.push('<span class="badge ' + (res.feeWaived ? 'ok' : 'warn') + '">' + (res.feeWaived ? '수수료 면제(3년 경과)' : '잔존 ' + Math.round(res.ratioPct) + '% · 수수료 ' + won(res.fee)) + '</span>');
+    if (res.spread > 0) b.push('<span class="badge ok">대출금리가 세후 예금금리보다 ' + pct(res.spread) + 'p 높음</span>');
+    else b.push('<span class="badge danger">세후 예금금리가 ' + pct(Math.abs(res.spread)) + 'p 더 높음</span>');
+    if (res.exempt > 0) b.push('<span class="badge info">무료상환 ' + man(res.exempt) + ' 반영</span>');
+    if (res.repay < res.balance) b.push('<span class="badge info">부분 상환 · 잔액 ' + man(res.balance - res.repay) + '</span>');
+    if (res.limitWarn) b.push('<span class="badge warn">예금자보호 1억 초과 · 분산 필요</span>');
+    var bh = el('repay-badges');
+    if (bh) bh.innerHTML = b.join('');
+
+    /* 바: 금리 비교 */
+    var bars = el('repay-bars');
+    if (bars) {
+      var maxR = Math.max(res.loanRate, res.depRate, 1);
+      bars.innerHTML =
+        '<div class="bar-row"><div class="bar-head"><span>대출금리 (연)</span><span class="bar-val">' + pct(res.loanRate) + '</span></div><div class="bar-track"><div class="bar-fill bad" style="width:' + (res.loanRate / maxR * 100) + '%"></div></div></div>' +
+        '<div class="bar-row"><div class="bar-head"><span>예금 세전</span><span class="bar-val">' + pct(res.depRate) + '</span></div><div class="bar-track"><div class="bar-fill neutral" style="width:' + (res.depRate / maxR * 100) + '%"></div></div></div>' +
+        '<div class="bar-row"><div class="bar-head"><span>예금 세후 (15.4% 과세)</span><span class="bar-val">' + pct(res.depAfterTax) + '</span></div><div class="bar-track"><div class="bar-fill good" style="width:' + (res.depAfterTax / maxR * 100) + '%"></div></div></div>';
+    }
+
+    /* 수수료 표 */
+    var feeBody = el('repay-fee');
+    if (feeBody) {
+      var f = '';
+      f += row('중도상환 금액', won(res.repay), { cls: 'is-key' });
+      f += row('무료상환 한도 반영', '−' + won(Math.min(res.exempt, res.repay)), { note: '수수료 부과 대상 ' + won(res.feeBase) });
+      f += row('적용 수수료율', pct(res.feeRate) + ' × 잔존 ' + Math.round(res.ratioPct) + '%', { note: '대출 ' + res.elapsed + '개월 경과 · ' + (res.feeWaived ? '3년 경과로 면제' : '3년 중 남은 기간 비율') });
+      f += row('중도상환수수료', won(res.fee), { cls: 'is-total' });
+      feeBody.innerHTML = f;
+    }
+
+    /* 기간 표 */
+    var termBody = el('repay-terms');
+    if (termBody) {
+      termBody.innerHTML = res.terms.map(function (t) {
+        var cls = t.months === res.period ? ' class="is-key"' : '';
+        var diffCls = t.diff >= 0 ? 'ok' : 'no';
+        return '<tr' + cls + '><th scope="row">' + t.months + '개월' + (t.capped ? '<br><span style="font-size:.72rem;color:var(--muted)">남은 기간까지만</span>' : '') + '</th>' +
+          '<td class="amt">' + won(t.saved) + '</td><td class="amt">' + won(t.deposit) + '</td>' +
+          '<td class="amt ' + diffCls + '">' + (t.diff >= 0 ? '+' : '−') + won(Math.abs(t.diff)) + '</td></tr>';
+      }).join('');
+    }
+
+    /* 안내 */
+    var note = el('repay-note');
+    if (note) {
+      var msg;
+      if (res.feeWaived) {
+        msg = '<strong>대출 실행 후 3년이 지나 수수료가 없습니다.</strong> 이 경우 예금금리가 대출금리보다 높을 때만 예금이 유리합니다. 세후 예금금리 ' + pct(res.depAfterTax) + '와 대출금리 ' + pct(res.loanRate) + '를 비교하면 ' + (res.spread > 0 ? '지금 갚는 쪽이 ' + won(res.savedPeriod - res.depPeriod) + ' 유리합니다.' : '예금을 유지하는 쪽이 ' + won(res.depPeriod - res.savedPeriod) + ' 유리합니다.');
+      } else if (res.spread <= 0) {
+        msg = '<strong>지금은 갚지 않는 편이 유리합니다.</strong> 수수료 ' + won(res.fee) + '를 내고 갚아도, 세후 예금이자(' + pct(res.depAfterTax) + ')가 대출이자(' + pct(res.loanRate) + ')보다 커서 손익분기가 생기지 않습니다. 대출금리가 오르거나 예금금리가 내리면 다시 계산하세요.';
+      } else if (positive) {
+        msg = '<strong>지금 상환하는 쪽이 유리합니다.</strong> 수수료 ' + won(res.fee) + '를 ' + fmtMonths(res.bep) + ' 만에 회수하고, ' + res.period + '개월 기준 ' + won(res.diffPeriod) + ' 이득입니다. 무료상환 한도가 남아 있다면 먼저 그 한도부터 갚으세요.';
+      } else {
+        msg = '<strong>짧은 기간에는 예금이 유리합니다.</strong> 수수료 회수에 ' + fmtMonths(res.bep) + ' 걸리므로, ' + res.period + '개월만 묶어둘 자금이라면 예금을 유지하는 편이 낫습니다. 자금을 ' + fmtMonths(res.bep) + ' 이상 묶어둘 수 있다면 상환이 유리해집니다.';
+      }
+      note.innerHTML = msg;
+    }
+  }
+
+  function render() { paint(compute(readInputs())); }
+
+  var DEFAULTS = {
+    balance: 20000, repayAmt: 10000, loanRate: 4.98, leftMonths: 240, elapsed: 12,
+    feeRate: 0.65, exempt: 0, depRate: 3.64, period: 12
+  };
+  function reset() {
+    for (var k in DEFAULTS) {
+      if (Object.prototype.hasOwnProperty.call(DEFAULTS, k)) {
+        var e = el(k);
+        if (e) e.value = DEFAULTS[k];
+      }
+    }
+    render();
+  }
+
+  var form = el('repay-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+  var product = el('product');
+  if (product) {
+    product.addEventListener('change', function () {
+      var v = product.value;
+      if (v !== 'custom') {
+        var dep = el('depRate');
+        if (dep) dep.value = v;
+      }
+      render();
+    });
+  }
+  var resetBtn = el('reset-repay-btn');
+  if (resetBtn) resetBtn.addEventListener('click', reset);
+  var printBtn = el('print-repay-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 */
+  var root = document.documentElement;
+  var themeBtn = el('theme-toggle');
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (err) { /* 무시 */ } }
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+    });
+  }
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') applyTheme(saved, false);
+  } catch (err) { /* 무시 */ }
+
+  window.REPAYCALC = {
+    compute: compute,
+    earlyRepayFee: earlyRepayFee,
+    T: T
+  };
+
+  render();
+})();
+</script>
+</body>
+</html>
