@@ -1099,8 +1099,8 @@
     if (best.feeRate) {
       html += row('보증료율 (연)', pct(best.feeRate) + ' (HF 기준보증료율)');
       html += row('연간 보증료', won(best.yearFee));
+      html += row('총 이자 + 보증료', won(best.totalInterest + (best.yearFee * best.months / 12)));
     }
-    html += row('총 이자 + 보증료', won(best.totalInterest + (best.yearFee * best.months / 12)));
     body.innerHTML = html;
   }
 
@@ -1126,7 +1126,7 @@
       n.innerHTML = '<strong>현재 조건으로는 ' + (res.purpose === 'rent' ? '전세' : '구입') + ' 정책대출 자격을 충족하지 못합니다.</strong> 소득·순자산 기준을 넘었다면 은행 재원 전세대출(HF·HUG 보증)이나 일반 주담대를 비교하세요. 순자산이 기준을 조금 넘는 경우 부채 정리 후 재신청이 가능한지 수탁은행에 문의할 수 있습니다.';
       return;
     }
-    n.innerHTML = '<strong>' + best.tagline + '가 가장 낮은 금리로 계산되었습니다.</strong> 예상 한도 ' + man(best.limit) + ', 연 ' + pct(best.rate) + ' 기준 월 ' + won(best.monthly) + '입니다. 실제 한도는 LTV·DTI, 기존 대출, 보증기관 심사에 따라 줄 수 있고, 순자산 기준은 2027년에 다시 정해집니다. 신청 전 주택도시기금 누리집의 해당 연도 기준과 수탁은행 상담을 확인하세요.';
+    n.innerHTML = '<strong>' + best.tagline + ' 상품이 가장 낮은 금리로 계산되었습니다.</strong> 예상 한도 ' + man(best.limit) + ', 연 ' + pct(best.rate) + ' 기준 월 ' + won(best.monthly) + '입니다. 실제 한도는 LTV·DTI, 기존 대출, 보증기관 심사에 따라 줄 수 있고, 순자산 기준은 2027년에 다시 정해집니다. 신청 전 주택도시기금 누리집의 해당 연도 기준과 수탁은행 상담을 확인하세요.';
   }
 
   function render() {
