@@ -834,7 +834,7 @@
       row('취득세율 (' + acq.count + '주택' + (inp.regulated ? ' · 조정대상지역' : ' · 조정 밖') + ')', pct(acq.rate, 4));
       row('취득세 본세', won(acq.acqTax));
       row('지방교육세 (' + pct(acq.eduRate, 4) + ')', won(acq.eduTax));
-      row('농어촌특별세 (' + pct(acq.farmRate, 2) + ')', won(acq.farmTax));
+      row(inp.smallArea ? '농어촌특별세 (85㎡ 이하 비과세)' : '농어촌특별세 (' + pct(acq.farmRate, 2) + ')', won(acq.farmTax));
       row('취득 관련 세금 합계', won(acq.total), 'is-key');
       row('매수인 총비용', won(buyerTotal), 'is-total');
       row('매도인 부담 (중개보수)', won(broker.total));

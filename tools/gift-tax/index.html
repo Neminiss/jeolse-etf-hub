@@ -634,6 +634,7 @@
   }
   function won(n) { return fmt(Math.round(n)) + '원'; }
   function man(n) { return fmt(Math.round(n / 10000)) + '만원'; }
+  function money(n) { return n >= 100000000 ? fmt(n / 100000000, 2) + '억원' : man(n); }
   function pct(v, d) { return fmt(v * 100, d === undefined ? 2 : d) + '%'; }
 
   /* ============================================================
@@ -753,8 +754,8 @@
     var r = compute(inp);
 
     el('hero-value').textContent = won(r.payable);
-    el('hero-sub').textContent = '증여액 ' + man(inp.gift) + ' · 과세표준 ' + man(r.base) +
-      ' · 실효세율 ' + pct(r.effective, 1) + ' · 산출세액 ' + man(r.calculated);
+    el('hero-sub').textContent = '증여액 ' + money(inp.gift) + ' · 과세표준 ' + money(r.base) +
+      ' · 실효세율 ' + pct(r.effective, 1) + ' · 산출세액 ' + money(r.calculated);
 
     var badges = [];
     if (r.payable === 0 && r.taxMin) badges.push({ cls: 'ok', text: '과세최저한 미달 · 0원' });
@@ -765,7 +766,7 @@
     if (r.skipRate > 0) badges.push({ cls: 'danger', text: '세대생략 할증 ' + pct(r.skipRate, 0) });
     if (r.marriage > 0) badges.push({ cls: 'ok', text: '혼인·출산 공제 ' + man(r.marriage) });
     if (r.filingCredit > 0) badges.push({ cls: 'ok', text: '신고세액공제 3%' });
-    if (r.available > 0 && r.payable > 0) badges.push({ cls: 'info', text: '공제 여유 ' + man(r.available - r.deduction) });
+    if (r.available > r.deduction && r.payable > 0) badges.push({ cls: 'info', text: '공제 여유 ' + man(r.available - r.deduction) });
 
     var bh = '';
     for (var i = 0; i < badges.length; i++) bh += '<span class="badge ' + badges[i].cls + '">' + badges[i].text + '</span>';
