@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+  <meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E" />
+  <meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 부동산 중개수수료(복비)·취득세 계산기 | 매매·전세 총비용</title>
+<meta name="description" content="매매가나 전세보증금을 넣으면 2026년 상한요율 기준 중개보수(복비, VAT 포함)와 취득세·지방교육세·농어촌특별세를 한 번에 계산합니다. 조정대상지역 2주택 8%·3주택 12% 중과, 9억·12억·15억 요율 구간, 일시적 2주택, 85㎡ 이하 농특세 비과세까지 반영.">
+<meta name="keywords" content="중개수수료 계산기, 부동산 복비 계산, 2026 중개수수료율, 취득세 계산기, 2026 취득세율, 2주택 취득세 8%, 3주택 취득세 12%, 조정대상지역 취득세, 지방교육세, 농어촌특별세, 전세 복비, 월세 복비 환산, 일시적 2주택">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2026 부동산 중개수수료(복비)·취득세 계산기">
+<meta property="og:description" content="매매·전세 거래에서 내가 낼 복비와 취득세·지방교육세·농특세를 한 번에. 2주택 8%·3주택 12% 중과와 요율 구간 점프까지 반영.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026 부동산 중개수수료·취득세 계산기">
+<meta name="twitter:description" content="매매 7억이면 복비 308만원 + 취득세 1,423만원. 조정대상지역 중과와 9억 경계 요율 점프까지 계산합니다.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865"
+     crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/#app",
+      "name": "2026 부동산 중개수수료·취득세 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "RealEstateCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "주택 매매가 또는 전세·월세 보증금을 입력하면 2026년 공인중개사법 시행규칙 상한요율 기준 중개보수와 취득세·지방교육세·농어촌특별세를 계산합니다. 조정대상지역 다주택 중과와 일시적 2주택, 85제곱미터 이하 농특세 비과세를 반영합니다.",
+      "featureList": [
+        "매매·교환과 임대차 상한요율 6구간 자동 적용(0.3~0.7%)",
+        "월세를 보증금 + 월세×100(5천만원 미만은 ×70)으로 환산한 거래금액 계산",
+        "취득세 표준세율 1~3% 계산식(6억·9억 구간) 자동 적용",
+        "조정대상지역 2주택 8%·3주택 12% 중과와 일시적 2주택 판정",
+        "지방교육세와 농어촌특별세(85제곱미터 초과) 함께 계산",
+        "협의 요율을 상한 이내에서 직접 입력해 실제 부담 확인",
+        "매수인과 매도인 부담을 나눈 상세 명세와 거래금액별 한눈표"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "dateModified": "2026-12-15",
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "중개수수료·취득세 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/real-estate-fee/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026년에도 중개수수료 요율표가 그대로인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 주택 중개보수 상한요율은 2021년 10월 공인중개사법 시행규칙 개정 이후 매매 0.4~0.7%, 임대차 0.3~0.6% 구조가 유지되고 있고, 2026년 12월 현재까지 요율을 바꾸는 개정은 없었습니다. 구체적인 숫자는 시·도 조례가 정하므로 서울과 경기는 같은 표를 쓰지만, 계약할 집이 있는 지역 조례를 한 번 확인하는 편이 안전합니다. 표의 숫자는 상한이고 실제 보수는 그 이내에서 협의해 정합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "매매가 9억원 경계에서 복비가 왜 갑자기 오르나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매매 상한요율이 2억~9억원 구간 0.4%, 9억~12억원 구간 0.5%로 구간마다 달라지기 때문입니다. 8억 9,999만원은 0.4%가 적용돼 상한이 3,599,960원이지만, 9억원이 되면 0.5%가 적용돼 4,500,000원이 됩니다. 거래금액 차이는 1만원인데 상한 보수는 90만원 넘게 벌어집니다. 요율이 오르는 경계는 매매 9억·12억·15억원, 임대차 6억·12억·15억원입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2주택을 사면 취득세가 무조건 8%인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 8% 중과는 취득하는 주택이 조정대상지역에 있을 때 적용되고, 조정대상지역 밖의 2주택은 1~3% 표준세율입니다. 조정대상지역 안에서도 일시적 2주택 요건(취득 후 3년 이내 종전 주택 처분 등)을 갖추면 1~3%를 적용받습니다. 2026년 7월 1일부터 조정대상지역은 서울 25개 자치구와 경기 15곳, 모두 40곳이므로 계약 전에 해당 주소가 목록에 있는지 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "농어촌특별세는 언제 붙나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "주택 취득세를 내는 경우 전용면적이 국민주택규모인 85제곱미터를 넘으면 농어촌특별세가 함께 부과됩니다. 세율은 취득세율에 따라 1~3% 구간 0.2%, 8% 구간 0.6%, 12% 구간 1.0%입니다. 85제곱미터 이하(공동주택은 전용면적 기준)는 비과세이므로 이 계산기에서 '85제곱미터 이하'를 체크하면 0원으로 계산됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "월세 계약의 중개보수는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보증금과 월세를 하나의 거래금액으로 환산한 뒤 임대차 요율을 적용합니다. 공인중개사법 시행규칙 제20조 제5항에 따라 거래금액은 보증금 + (월세 × 100)이고, 이 합계가 5천만원 미만이면 보증금 + (월세 × 70)으로 계산합니다. 예를 들어 보증금 1억원에 월세 50만원이면 거래금액은 1억 5,000만원, 상한요율 0.3%로 상한 보수는 45만원입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "중개보수에 부가가치세가 붙나요? 그리고 누가 내나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "요율표의 금액은 부가가치세 별도입니다. 중개사무소가 일반과세자면 보수에 10%가 더 붙고, 간이과세자면 붙지 않습니다. 매매는 매도인과 매수인, 임대차는 임대인과 임차인이 각자 자기 몫을 부담하며, 한 중개사가 양쪽을 중개해도 양쪽에서 각각 받습니다. 지급 시기는 따로 약정이 없으면 거래대금 지급이 완료된 날입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "취득세 신고·납부 기한은 언제까지인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "취득세는 취득한 날부터 60일 안에 신고하고 납부해야 합니다. 잔금일과 등기 접수일 중 빠른 날이 취득일이 되고, 실무에서는 등기 접수 전에 납부해야 등기가 넘어가기 때문에 대개 잔금일에 가까워 납부합니다. 상속으로 취득하면 6개월, 증여는 3개월 안에 신고합니다. 기한을 넘기면 신고불성실 가산세 20%와 납부지연 가산세가 붙습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  .form-group{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .group-title{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  .field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero .lead,.prose p,.faq-body,.note,.summary-table caption,.table-note{word-break:keep-all}
+  .summary-table td.amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .summary-table th.amt{text-align:right}
+  .summary-table tr.is-key th,.summary-table tr.is-key td{background:var(--surface-2);font-weight:800;color:var(--text)}
+  .summary-table tr.is-total th,.summary-table tr.is-total td{border-top:2px solid var(--line-strong);font-weight:800;color:var(--text)}
+  .summary-table tr.is-mine th,.summary-table tr.is-mine td{background:rgba(29,78,216,.12);font-weight:800;color:var(--text)}
+  .preset-row{display:flex;flex-wrap:wrap;gap:6px}
+  .preset{font:inherit;font-size:.78rem;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface-2);color:var(--text-soft);cursor:pointer}
+  .preset:hover{border-color:var(--accent);color:var(--text)}
+  .preset[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#04211a}
+  .table-note{margin:10px 0 0;color:var(--muted);font-size:.78rem;line-height:1.65}
+  .two-col{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .hidden{display:none !important}
+  @media (max-width:560px){.field-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgref)"></rect>
+        <path d="M8 23V14l8-5 8 5v9" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M13 23v-6h6v6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linejoin="round"></path>
+        <defs><linearGradient id="bgref" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../gift-tax/">증여세</a>
+      <a href="../jeonse-vs-wolse/">전세 vs 월세</a>
+      <a href="../../#popular-tools">인기 도구</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 요율 기준 · 조정대상지역 40곳 반영 · 무료</p>
+      <h1>매매 복비와 취득세,<br><span class="grad">내가 낼 돈은 얼마?</span></h1>
+      <p class="lead">
+        집을 사고팔 때 드는 돈은 가격표에 다 나와 있지 않습니다. 매매가나 보증금을 넣으면
+        <strong>중개보수 상한(VAT 포함)</strong>과 <strong>취득세·지방교육세·농어촌특별세</strong>를 한 번에 계산하고,
+        9억·12억·15억원에서 요율이 뛰는 지점까지 짚어 드립니다.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">매매 <strong>0.4~0.7%</strong></span>
+        <span class="chip" role="listitem">임대차 <strong>0.3~0.6%</strong></span>
+        <span class="chip" role="listitem">조정 2주택 <strong>8%</strong></span>
+        <span class="chip" role="listitem">3주택 <strong>12%</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">복비·취득세 계산하기</a>
+        <a class="btn btn-ghost" href="#rates">요율표 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 실제 세액은 취득가액·시가표준액, 조례, 감면 요건에 따라 달라집니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>중개수수료·취득세 계산기</h2>
+      <p>거래 유형을 고르고 금액을 만원 단위로 넣으세요. 매매가 7억원이면 70000입니다. 입력 즉시 결과가 바뀝니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>거래 조건</h3>
+        <p>월세 계약은 보증금과 월세를 따로 넣으면 거래금액을 자동으로 환산합니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="ref-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 거래 정보</h3>
+            <div class="field">
+              <label for="deal-type">거래 유형</label>
+              <div class="input-wrap">
+                <select id="deal-type">
+                  <option value="sale" selected>매매·교환 (집을 사고팔 때)</option>
+                  <option value="lease">임대차 (전세·월세)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field" id="price-field">
+              <label for="price" id="price-label">매매가 (거래금액)</label>
+              <div class="input-wrap">
+                <input id="price" type="number" inputmode="numeric" min="0" step="100" value="70000">
+                <span class="unit">만원</span>
+              </div>
+            </div>
+
+            <div class="field-row hidden" id="lease-fields">
+              <div class="field">
+                <label for="deposit">보증금</label>
+                <div class="input-wrap">
+                  <input id="deposit" type="number" inputmode="numeric" min="0" step="100" value="30000">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="rent">월세</label>
+                <div class="input-wrap">
+                  <input id="rent" type="number" inputmode="numeric" min="0" step="5" value="0">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="preset-row" id="presets" aria-label="거래금액 빠른 선택">
+              <button class="preset" type="button" data-value="30000">3억</button>
+              <button class="preset" type="button" data-value="50000">5억</button>
+              <button class="preset" type="button" data-value="70000" aria-pressed="true">7억</button>
+              <button class="preset" type="button" data-value="90000">9억</button>
+              <button class="preset" type="button" data-value="120000">12억</button>
+              <button class="preset" type="button" data-value="150000">15억</button>
+            </div>
+            <p class="hint" id="deal-hint">매매는 매매가가 그대로 거래금액이 됩니다. 월세는 보증금 + (월세 × 100), 합계가 5천만원 미만이면 × 70으로 환산합니다.</p>
+          </div>
+
+          <div class="form-group" id="acq-group">
+            <h3 class="group-title">② 취득 정보 (매수인)</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="houses">취득 후 주택 수</label>
+                <div class="input-wrap">
+                  <select id="houses">
+                    <option value="1" selected>1주택 (무주택 → 1주택 포함)</option>
+                    <option value="2">2주택</option>
+                    <option value="3">3주택</option>
+                    <option value="4">4주택 이상</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="region">취득 주택 소재지</label>
+                <div class="input-wrap">
+                  <select id="region">
+                    <option value="yes" selected>조정대상지역</option>
+                    <option value="no">조정대상지역 밖</option>
+                  </select>
+                </div>
+                <p class="hint">2026.7.1 기준 서울 25개 자치구 + 경기 15곳</p>
+              </div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="temp2">
+              <span>일시적 2주택 (3년 안에 종전 주택 처분)</span>
+            </label>
+            <label class="switch">
+              <input type="checkbox" id="small" checked>
+              <span>전용면적 85㎡ 이하 (국민주택규모 · 농어촌특별세 비과세)</span>
+            </label>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">③ 협의 조건</h3>
+            <div class="field">
+              <label for="nego-rate">협의한 중개보수 요율 (비우면 상한요율)</label>
+              <div class="input-wrap">
+                <input id="nego-rate" type="number" inputmode="decimal" min="0" max="1" step="0.01" placeholder="예: 0.35">
+                <span class="unit">%</span>
+              </div>
+              <p class="hint">상한보다 높게 넣어도 상한까지만 적용됩니다. 상한 이내 협의는 자유입니다.</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="vat" checked>
+              <span>중개사무소가 일반과세자 (부가가치세 10% 별도)</span>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="ref-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="hero-label">매수인 총비용</span>
+            <strong class="result-value" id="hero-value">—</strong>
+            <span class="result-sub" id="hero-sub"></span>
+          </div>
+
+          <div class="badges" id="ref-badges"></div>
+
+          <div class="bars" id="ref-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption id="detail-caption">거래 비용 명세 (단위: 원)</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액</th></tr></thead>
+              <tbody id="detail-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="ref-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="rates">
+    <div class="section-head">
+      <h2>계산 근거가 되는 요율표</h2>
+      <p>표의 숫자는 법정 상한입니다. 실제 보수는 이 안에서 협의해 정하고, 부가가치세는 별도입니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="two-col">
+        <div class="table-wrap">
+          <table class="summary-table">
+            <caption>주택 매매·교환 상한요율 (공인중개사법 시행규칙 별표1)</caption>
+            <thead><tr><th scope="col">거래금액</th><th scope="col">상한요율</th><th scope="col" class="amt">한도액</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5천만원 미만</th><td>0.6%</td><td class="amt">25만원</td></tr>
+              <tr><th scope="row">5천만원 이상 ~ 2억원 미만</th><td>0.5%</td><td class="amt">80만원</td></tr>
+              <tr><th scope="row">2억원 이상 ~ 9억원 미만</th><td>0.4%</td><td class="amt">없음</td></tr>
+              <tr><th scope="row">9억원 이상 ~ 12억원 미만</th><td>0.5%</td><td class="amt">없음</td></tr>
+              <tr><th scope="row">12억원 이상 ~ 15억원 미만</th><td>0.6%</td><td class="amt">없음</td></tr>
+              <tr><th scope="row">15억원 이상</th><td>0.7%</td><td class="amt">없음</td></tr>
+            </tbody>
+          </table>
+          <p class="table-note">한도액 구간은 요율로 계산한 금액이 한도를 넘으면 한도까지만 받을 수 있습니다. 주택 부속토지와 주택분양권도 같은 표를 씁니다.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="summary-table">
+            <caption>주택 임대차(전세·월세) 상한요율</caption>
+            <thead><tr><th scope="col">거래금액</th><th scope="col">상한요율</th><th scope="col" class="amt">한도액</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5천만원 미만</th><td>0.5%</td><td class="amt">20만원</td></tr>
+              <tr><th scope="row">5천만원 이상 ~ 1억원 미만</th><td>0.4%</td><td class="amt">30만원</td></tr>
+              <tr><th scope="row">1억원 이상 ~ 6억원 미만</th><td>0.3%</td><td class="amt">없음</td></tr>
+              <tr><th scope="row">6억원 이상 ~ 12억원 미만</th><td>0.4%</td><td class="amt">없음</td></tr>
+              <tr><th scope="row">12억원 이상 ~ 15억원 미만</th><td>0.5%</td><td class="amt">없음</td></tr>
+              <tr><th scope="row">15억원 이상</th><td>0.6%</td><td class="amt">없음</td></tr>
+            </tbody>
+          </table>
+          <p class="table-note">월세는 보증금 + (월세 × 100)으로 환산한 금액이 거래금액입니다. 환산액이 5천만원 미만이면 월세 × 70을 씁니다.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>2026년 개인 주택 유상취득 취득세율 (지방세법 제11조·제13조의2)</caption>
+          <thead><tr><th scope="col">취득 후 주택 수</th><th scope="col">조정대상지역</th><th scope="col">조정대상지역 밖</th><th scope="col">지방교육세</th><th scope="col">농어촌특별세</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1주택</th><td>1~3%</td><td>1~3%</td><td>취득세율의 10%</td><td>0.2%</td></tr>
+            <tr><th scope="row">2주택</th><td>8%</td><td>1~3%</td><td>0.4%</td><td>0.6% (8% 구간)</td></tr>
+            <tr><th scope="row">3주택</th><td>12%</td><td>8%</td><td>0.4%</td><td>0.6% / 1.0%</td></tr>
+            <tr><th scope="row">4주택 이상</th><td>12%</td><td>12%</td><td>0.4%</td><td>1.0%</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">표준세율 1~3%는 취득가액 6억원 이하 1%, 6억원 초과 9억원 이하 (취득가액 × 2/3억 − 3)%, 9억원 초과 3%입니다. 농어촌특별세는 전용면적 85㎡ 초과 주택에만 붙습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell" id="table">
+    <div class="section-head">
+      <h2>거래금액별 한눈표</h2>
+      <p>위에서 고른 주택 수·지역·면적 조건을 그대로 적용했습니다. 내 금액이 표에 없으면 직접 넣어 계산하세요.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption id="quick-caption">거래금액별 중개보수와 취득세 (단위: 원)</caption>
+          <thead>
+            <tr>
+              <th scope="col">거래금액</th>
+              <th scope="col" class="amt">중개보수(VAT 포함)</th>
+              <th scope="col" class="amt">취득세 합계</th>
+              <th scope="col" class="amt">매수인 총비용</th>
+              <th scope="col" class="amt">거래금액 대비</th>
+            </tr>
+          </thead>
+          <tbody id="quick-body"></tbody>
+        </table>
+      </div>
+      <p class="table-note">취득세 합계는 취득세 본세 + 지방교육세 + 농어촌특별세입니다. 매매 기준이며, 임대차에서는 취득세가 발생하지 않습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>2026년에 달라진 것과 그대로인 것</h2>
+      <p>복비는 그대로, 취득세 중과는 다시 켜졌습니다. 계약 전에 확인할 순서대로 정리했습니다.</p>
+    </div>
+
+    <div class="prose">
+      <h3>1. 복비는 2021년 10월 표가 그대로 — 상한이지 정해진 요율이 아닙니다</h3>
+      <p>주택 중개보수 상한요율은 2021년 10월 19일 공인중개사법 시행규칙 개정으로 매매 0.4~0.7%, 임대차 0.3~0.6% 여섯 구간 구조가 만들어졌고, 2026년 12월 현재까지 이 구조를 바꾸는 개정은 없습니다. 구체적인 숫자는 시·도 조례가 정하지만 서울과 경기를 포함한 대부분의 지역이 같은 표를 씁니다.</p>
+      <p>중요한 것은 이 숫자가 <strong>상한</strong>이라는 점입니다. 거래금액 × 상한요율 이내에서 중개의뢰인과 개업공인중개사가 협의해 정하고, 한도액이 있는 구간에서는 한도액을 넘을 수 없습니다. 상한을 넘겨 받은 부분은 무효이므로 돌려받을 수 있고, 중개사는 행정처분을 받습니다. 협의는 매물을 소개받는 단계에 하는 편이 좋습니다. 잔금일에 꺼내면 조정할 여지가 거의 없습니다.</p>
+
+      <h3>2. 9억·12억·15억에서 요율이 뜁니다</h3>
+      <p>구간이 바뀌는 지점에서는 금액이 조금만 달라져도 상한이 크게 벌어집니다. 매매 8억 9,999만원은 0.4%가 적용돼 3,599,960원이지만, 9억원이 되면 0.5%가 적용돼 4,500,000원입니다. 거래금액은 1만원 늘었는데 상한 보수는 90만원 넘게 늘어납니다. 반대로 한도액 구간에서 빠져나가는 경계(매매 2억원)는 요율이 내려가도 금액이 이어집니다. 1억 9,999만원과 2억원의 상한이 모두 80만원인 이유입니다.</p>
+
+      <h3>3. 취득세 — 6억·9억 사이는 계산식으로 정해집니다</h3>
+      <p>1주택(또는 조정대상지역 밖 2주택)은 표준세율 1~3%입니다. 6억원 이하 1%, 9억원 초과 3%이고, 그 사이는 (취득가액 × 2 ÷ 3억 − 3)%로 계산합니다. 7억원이면 1.6667%가 되어 취득세 본세는 약 1,166만원입니다. 여기에 지방교육세(취득세율의 10%)와 전용면적 85㎡ 초과 시 농어촌특별세 0.2%가 더해집니다.</p>
+      <p>다주택은 지역에 따라 갈립니다. 조정대상지역에서는 2주택 8%, 3주택 이상 12%로 뛰고, 조정대상지역 밖에서는 2주택까지 표준세율, 3주택 8%, 4주택 이상 12%입니다. 중과 구간에서는 지방교육세가 0.4%, 농어촌특별세가 0.6~1.0%로 함께 올라가므로 실제 부담은 본세보다 5~9% 더 큽니다.</p>
+
+      <h3>4. 조정대상지역은 2026년 7월 1일부터 40곳</h3>
+      <p>2025년 10월 16일 조정대상지역이 다시 지정되면서 취득세 중과가 재개됐고, 2026년 7월 1일부터 화성시 동탄구, 용인시 기흥구, 구리시가 추가돼 서울 25개 자치구와 경기 15곳, 모두 40곳이 조정대상지역입니다. 같은 시에서도 구 단위로 갈리므로(용인시는 수지구·기흥구만 해당) 계약 전에 주소로 확인해야 합니다.</p>
+      <p>일시적 2주택은 예외입니다. 종전 주택을 가진 1세대가 이사·학업·취업 등의 사유로 새 집을 사고 기한 안에 종전 주택을 처분하면 중과하지 않습니다. 2026년 10월 1일 시행 규정으로 두 집 모두 조정대상지역이면 신규 취득일부터 2년, 그 밖의 경우는 3년 안에 처분해야 합니다. 기한을 넘기면 중과세율로 다시 계산한 차액을 내야 합니다. 조정대상지역 지정고시일 전에 매매계약을 맺고 계약금을 낸 사실이 증빙되면 지정 전 취득으로 봐 주는 규정도 있습니다.</p>
+
+      <h3>5. 취득세 밖에 드는 돈</h3>
+      <p>이 계산기는 중개보수와 취득 관련 세금만 계산합니다. 실제로는 법무사 보수와 등기 비용, 국민주택채권 매입 할인, 이사비, 대출 근저당 설정 비용, 인지세가 더 듭니다. 아파트 매매 7억원 기준으로 법무사·등기 비용은 70만~120만원, 국민주택채권 할인은 지역과 금리에 따라 수십만원 수준입니다. 이 항목들은 계산기 결과에 넣지 않았으니 계약 전에 견적을 따로 받아 두세요.</p>
+
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>매매 7억원 · 1주택 · 85㎡ 초과 예시</caption>
+          <thead><tr><th scope="col">항목</th><th scope="col">계산</th><th scope="col" class="amt">금액</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">중개보수</th><td>7억 × 0.4%</td><td class="amt">2,800,000원</td></tr>
+            <tr><th scope="row">부가가치세</th><td>보수 × 10%</td><td class="amt">280,000원</td></tr>
+            <tr><th scope="row">취득세</th><td>7억 × 1.6667%</td><td class="amt">11,666,667원</td></tr>
+            <tr><th scope="row">지방교육세</th><td>7억 × 0.1667%</td><td class="amt">1,166,667원</td></tr>
+            <tr><th scope="row">농어촌특별세</th><td>7억 × 0.2%</td><td class="amt">1,400,000원</td></tr>
+            <tr><th scope="row">매수인 합계</th><td>—</td><td class="amt">17,313,334원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">근거: 공인중개사법 시행규칙 제20조 및 별표1(2021.10.19. 신설), 서울특별시 주택 중개보수 등에 관한 조례 제2조 별표1, 지방세법 제11조·제13조의2·제13조의3(2026.7.1. 시행, 법률 제21308호), 지방세법 시행령 제28조의4~제28조의6, 국토교통부 조정대상지역 지정 발표(2026.6.29. 및 2026.7.1. 시행). 요율·세율은 2026년 12월 15일 확인 기준입니다.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>복비와 취득세에서 가장 많이 헷갈리는 7가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>2026년에도 중개수수료 요율표가 그대로인가요?</summary>
+        <div class="faq-body"><p>네. 2021년 10월 개정된 매매 0.4~0.7%, 임대차 0.3~0.6% 여섯 구간 구조가 2026년 12월 현재까지 유지되고 있습니다. 숫자는 시·도 조례가 정하므로 계약할 집의 지역 조례를 확인하는 편이 안전하고, 표의 값은 상한이라는 점을 기억하세요. 상한 이내 협의는 자유이고, 상한을 넘긴 부분은 무효입니다.</p></div>
+      </details>
+      <details>
+        <summary>매매가 9억원 경계에서 복비가 왜 갑자기 오르나요?</summary>
+        <div class="faq-body"><p>2억~9억원 구간 상한요율이 0.4%, 9억~12억원 구간이 0.5%이기 때문입니다. 8억 9,999만원의 상한은 3,599,960원, 9억원의 상한은 4,500,000원으로 1만원 차이에 90만원 넘게 벌어집니다. 매매는 9억·12억·15억원, 임대차는 6억·12억·15억원이 요율이 오르는 경계입니다. 금액이 경계 근처라면 계약 전에 두 구간을 함께 계산해 보세요.</p></div>
+      </details>
+      <details>
+        <summary>2주택을 사면 취득세가 무조건 8%인가요?</summary>
+        <div class="faq-body"><p>아닙니다. 8% 중과는 취득하는 주택이 조정대상지역에 있을 때 적용되고, 조정대상지역 밖의 2주택은 1~3% 표준세율입니다. 조정대상지역 안이라도 일시적 2주택 요건(신규 취득 후 2~3년 안에 종전 주택 처분)을 갖추면 1~3%를 적용받습니다. 기한을 넘기면 중과세율과의 차액을 추징당하므로 처분 일정을 먼저 정해 두어야 합니다.</p></div>
+      </details>
+      <details>
+        <summary>농어촌특별세는 언제 붙나요?</summary>
+        <div class="faq-body"><p>전용면적이 85㎡를 넘는 주택을 취득할 때 취득세와 함께 부과됩니다. 세율은 취득세율에 따라 1~3% 구간 0.2%, 8% 구간 0.6%, 12% 구간 1.0%입니다. 85㎡ 이하(국민주택규모)는 비과세이고, 이 계산기에서 '85㎡ 이하'를 체크하면 0원으로 계산됩니다. 오피스텔이나 상가는 별도 요율·세율이 적용되어 이 계산기의 대상이 아닙니다.</p></div>
+      </details>
+      <details>
+        <summary>월세 계약의 중개보수는 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>보증금과 월세를 하나의 거래금액으로 환산합니다. 거래금액 = 보증금 + (월세 × 100)이고, 이 합계가 5천만원 미만이면 보증금 + (월세 × 70)입니다. 보증금 1억원, 월세 50만원이면 1억 5,000만원이 되어 임대차 0.3% 구간, 상한 보수 45만원입니다. 이 계산기에서 거래 유형을 '임대차'로 바꾸면 자동으로 환산합니다.</p></div>
+      </details>
+      <details>
+        <summary>중개보수에 부가가치세가 붙나요? 누가 내나요?</summary>
+        <div class="faq-body"><p>요율표 금액은 부가가치세 별도입니다. 중개사무소가 일반과세자면 10%가 더 붙고, 간이과세자면 붙지 않습니다. 매매는 매도인·매수인, 임대차는 임대인·임차인이 각자 자기 몫을 부담합니다. 한 중개사가 양쪽을 중개한 단독 중개라도 양쪽에서 각각 받습니다. 지급 시기는 약정이 없으면 거래대금 지급이 완료된 날입니다.</p></div>
+      </details>
+      <details>
+        <summary>취득세 신고·납부 기한은 언제까지인가요?</summary>
+        <div class="faq-body"><p>취득일부터 60일 안에 신고·납부합니다. 취득일은 잔금일과 등기 접수일 중 빠른 날이고, 실무에서는 등기 접수 전에 납부해야 하므로 잔금일에 가까워 납부하는 경우가 많습니다. 상속은 6개월, 증여는 3개월입니다. 기한을 넘기면 신고불성실 가산세 20%와 납부지연 가산세가 붙으니 잔금 일정과 함께 미리 준비하세요.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell partner" id="credit-check">
+    <div class="aff-box">
+      <h3>집 살 때 가장 먼저 보는 것, 내 신용점수</h3>
+      <p class="aff-lead">취득세와 복비를 계산했다면 대출 한도도 함께 봐야 합니다. 신용점수와 금융이력을 무료로 확인해 두면 금리 협상과 한도 판단이 쉬워집니다.</p>
+      <div class="aff-buttons">
+        <a class="aff-btn primary" href="https://click.linkprice.com/click.php?m=allcredit&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">올크레딧 신용등급 무료조회 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=mycredit1&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">NICE지키미 신용점수 확인 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=signgate&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">한국정보인증 공동인증서 →</a>
+      </div>
+      <p class="aff-note">이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>매매를 결정하기 전에 대출 한도와 주거비를 함께 비교해 보세요.</p>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="../youth-policy-loan/">
+        <span class="tool-tag">대출 자격</span>
+        <h3>정책대출 자격·한도 판독기</h3>
+        <p>신생아특례·디딤돌·버팀목 자격을 한 번에 판정하고 예상 금리와 월 상환액을 계산합니다.</p>
+        <span class="tool-cta">자격 판정하기 →</span>
+      </a>
+      <a class="tool-card" href="../loan-refinance/">
+        <span class="tool-tag">대환대출</span>
+        <h3>대환 손익분기·스트레스 DSR</h3>
+        <p>기존 대출과 대환 조건을 넣어 월 상환액 차이와 손익분기 개월을 계산합니다.</p>
+        <span class="tool-cta">손익분기 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../jeonse-vs-wolse/">
+        <span class="tool-tag">주거비</span>
+        <h3>전세 vs 월세 손익</h3>
+        <p>전세대출 이자·기회비용과 월세·세액공제를 비교해 유리한 쪽을 알려 드립니다.</p>
+        <span class="tool-cta">주거비 비교하기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 매매가·보증금·주택 수는 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p class="disclaimer-line">자세한 내용은 <a href="../../privacy.html">개인정보처리방침</a>과 <a href="../../terms.html">이용약관 및 면책조항</a>, 사이트 운영 방식은 <a href="../../about.html">사이트 소개 및 문의</a>에서 확인할 수 있습니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <div class="footer-links">
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="../../">홈</a>
+        <a href="../real-estate-fee/">중개수수료·취득세</a>
+        <a href="../gift-tax/">증여세 계산기</a>
+        <a href="../salary-net/">연봉 실수령 계산기</a>
+        <a href="../jeonse-vs-wolse/">전세 vs 월세</a>
+        <a href="../youth-policy-loan/">정책대출</a>
+        <a href="#privacy">개인정보·쿠키</a>
+      </nav>
+      <nav class="footer-nav" aria-label="사이트 정보 및 약관">
+        <a href="../../about.html">사이트 소개</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값에 기반한 추정으로, 세무·법률·중개 자문이 아닙니다. 실제 중개보수는 협의로 정해지고, 취득세는 취득가액·감면 요건·지역 조례에 따라 달라집니다. 정확한 금액은 관할 지방자치단체 세무 부서나 세무사에게 확인하세요.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  function el(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n, d) {
+    if (!isFinite(n)) n = 0;
+    d = d || 0;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts.join('.');
+  }
+  function won(n) { return fmt(Math.round(n)) + '원'; }
+  function man(n) { return fmt(Math.round(n / 10000)) + '만원'; }
+  function money(n) { return n >= 100000000 ? fmt(n / 100000000, 2) + '억원' : man(n); }
+  function pct(v, d) { return fmt(v * 100, d === undefined ? 2 : d) + '%'; }
+
+  /* ============================================================
+     중개보수 상한요율 (공인중개사법 시행규칙 별표1, 2021.10.19. 신설)
+     ============================================================ */
+  var BROKER = {
+    sale: [
+      { limit: 50000000, rate: 0.006, cap: 250000 },
+      { limit: 200000000, rate: 0.005, cap: 800000 },
+      { limit: 900000000, rate: 0.004, cap: null },
+      { limit: 1200000000, rate: 0.005, cap: null },
+      { limit: 1500000000, rate: 0.006, cap: null },
+      { limit: Infinity, rate: 0.007, cap: null }
+    ],
+    lease: [
+      { limit: 50000000, rate: 0.005, cap: 200000 },
+      { limit: 100000000, rate: 0.004, cap: 300000 },
+      { limit: 600000000, rate: 0.003, cap: null },
+      { limit: 1200000000, rate: 0.004, cap: null },
+      { limit: 1500000000, rate: 0.005, cap: null },
+      { limit: Infinity, rate: 0.006, cap: null }
+    ]
+  };
+
+  /* 임대차 거래금액 환산 (시행규칙 제20조 제5항) */
+  function leaseDealAmount(deposit, rent) {
+    var base = deposit + rent * 100;
+    if (base < 50000000) base = deposit + rent * 70;
+    return base;
+  }
+
+  function brokerBracket(amount, type) {
+    var table = BROKER[type === 'lease' ? 'lease' : 'sale'];
+    for (var i = 0; i < table.length; i++) {
+      if (amount < table[i].limit) return table[i];
+    }
+    return table[table.length - 1];
+  }
+
+  function brokerFee(amount, type, negoRate, includeVat) {
+    var br = brokerBracket(amount, type);
+    var cap = br.cap === null ? Infinity : br.cap;
+    var ceiling = Math.min(amount * br.rate, cap);
+    var used = ceiling;
+    var negotiated = false;
+    if (negoRate > 0 && negoRate < br.rate) {
+      used = Math.min(amount * negoRate, cap);
+      negotiated = true;
+    }
+    used = Math.round(used);
+    var vat = includeVat ? Math.round(used * 0.1) : 0;
+    return {
+      bracket: br,
+      rate: br.rate,
+      cap: br.cap,
+      ceiling: ceiling,
+      base: used,
+      negotiated: negotiated,
+      vat: vat,
+      total: used + vat
+    };
+  }
+
+  /* 취득세 표준세율 1~3% (지방세법 제11조 제1항 제8호) */
+  function standardRate(price) {
+    if (price <= 600000000) return 0.01;
+    if (price <= 900000000) return (price * 2 / 300000000 - 3) / 100;
+    return 0.03;
+  }
+
+  function acquisition(price, houses, regulated, temp2, smallArea) {
+    var count = temp2 ? 1 : houses;
+    var rate;
+    if (count >= 4) rate = 0.12;
+    else if (count === 3) rate = regulated ? 0.12 : 0.08;
+    else if (count === 2) rate = regulated ? 0.08 : standardRate(price);
+    else rate = standardRate(price);
+
+    var edu = rate >= 0.08 ? 0.004 : rate * 0.1;
+    var farmRate = smallArea ? 0 : (rate >= 0.12 ? 0.01 : (rate >= 0.08 ? 0.006 : 0.002));
+
+    var acqTax = Math.round(price * rate);
+    var eduTax = Math.round(price * edu);
+    var farmTax = Math.round(price * farmRate);
+    return {
+      count: count,
+      rate: rate,
+      eduRate: edu,
+      farmRate: farmRate,
+      acqTax: acqTax,
+      eduTax: eduTax,
+      farmTax: farmTax,
+      total: acqTax + eduTax + farmTax
+    };
+  }
+
+  function readInputs() {
+    var type = el('deal-type').value === 'lease' ? 'lease' : 'sale';
+    var price;
+    if (type === 'lease') {
+      price = leaseDealAmount(Math.max(0, num(el('deposit').value)) * 10000, Math.max(0, num(el('rent').value)) * 10000);
+    } else {
+      price = Math.max(0, num(el('price').value)) * 10000;
+    }
+    return {
+      type: type,
+      price: price,
+      houses: clamp(Math.round(num(el('houses').value)) || 1, 1, 4),
+      regulated: el('region').value === 'yes',
+      temp2: el('temp2').checked,
+      smallArea: el('small').checked,
+      negoRate: clamp(num(el('nego-rate').value), 0, 100) / 100,
+      vat: el('vat').checked
+    };
+  }
+
+  var QUICK = [30000, 50000, 70000, 90000, 120000, 150000];
+
+  function render() {
+    var inp = readInputs();
+    var broker = brokerFee(inp.price, inp.type, inp.negoRate, inp.vat);
+    var acq = inp.type === 'sale'
+      ? acquisition(inp.price, inp.houses, inp.regulated, inp.temp2, inp.smallArea)
+      : { count: 0, rate: 0, eduRate: 0, farmRate: 0, acqTax: 0, eduTax: 0, farmTax: 0, total: 0 };
+
+    var buyerTotal = broker.total + acq.total;
+    var ratio = inp.price > 0 ? buyerTotal / inp.price : 0;
+
+    el('hero-value').textContent = won(buyerTotal);
+    el('hero-label').textContent = inp.type === 'sale' ? '매수인 총비용 (복비 + 취득세)' : '임차인 중개보수 (VAT 포함)';
+    el('hero-sub').textContent = (inp.type === 'sale' ? '매매가 ' : '거래금액 ') + money(inp.price) +
+      ' · 거래금액 대비 ' + pct(ratio, 2) + ' · 매도인 부담 ' + won(broker.total);
+
+    /* 배지 */
+    var badges = [];
+    if (inp.type === 'sale') {
+      if (acq.rate >= 0.12) badges.push({ cls: 'danger', text: '취득세 12% 중과' });
+      else if (acq.rate >= 0.08) badges.push({ cls: 'warn', text: '취득세 8% 중과' });
+      else badges.push({ cls: 'ok', text: '취득세 표준세율 ' + pct(acq.rate, 2) });
+      if (inp.temp2 && inp.houses >= 2) badges.push({ cls: 'ok', text: '일시적 2주택 · 1~3% 적용' });
+      if (inp.smallArea) badges.push({ cls: 'info', text: '85㎡ 이하 · 농특세 0원' });
+    }
+    if (broker.negotiated) badges.push({ cls: 'ok', text: '협의요율 ' + pct(inp.negoRate, 2) + ' 적용' });
+    if (broker.cap !== null) badges.push({ cls: 'info', text: '한도액 ' + won(broker.cap) + ' 적용 구간' });
+
+    var nextLimit = null;
+    var table = BROKER[inp.type === 'lease' ? 'lease' : 'sale'];
+    for (var i = 0; i < table.length - 1; i++) {
+      if (inp.price < table[i].limit) { nextLimit = table[i].limit; break; }
+    }
+    if (nextLimit !== null && inp.price > 0) {
+      var gap = nextLimit - inp.price;
+      if (gap <= 30000000) {
+        var over = brokerFee(nextLimit, inp.type, 0, inp.vat);
+        badges.push({ cls: 'warn', text: '경계 ' + money(gap) + ' 앞 · 상한 ' + won(over.ceiling) + ' 은 ' + won(over.ceiling - broker.ceiling) });
+      }
+    }
+
+    var bh = '';
+    for (var j = 0; j < badges.length; j++) bh += '<span class="badge ' + badges[j].cls + '">' + badges[j].text + '</span>';
+    el('ref-badges').innerHTML = bh;
+
+    /* 막대 */
+    var maxV = Math.max(broker.total, acq.total, 1);
+    function bar(label, val, cls) {
+      var p = clamp(val / maxV * 100, 1, 100);
+      return '<div class="bar-row"><div class="bar-head"><span>' + label + '</span><span class="bar-val">' + won(val) + '</span></div>' +
+        '<div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + p.toFixed(1) + '%"></div></div></div>';
+    }
+    if (inp.type === 'sale') {
+      el('ref-bars').innerHTML =
+        bar('중개보수 (VAT 포함)', broker.total, 'bad') +
+        bar('취득세 본세', acq.acqTax, 'muted') +
+        bar('지방교육세 + 농특세', acq.eduTax + acq.farmTax, 'good');
+    } else {
+      el('ref-bars').innerHTML = bar('중개보수 (VAT 포함)', broker.total, 'bad');
+    }
+
+    /* 명세 */
+    var rows = '';
+    function row(label, value, cls) {
+      rows += '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
+    }
+    row(inp.type === 'sale' ? '매매가 (거래금액)' : '거래금액 (환산)', won(inp.price));
+    if (inp.type === 'lease') {
+      row('└ 보증금', won(Math.max(0, num(el('deposit').value)) * 10000));
+      row('└ 월세 × ' + (inp.price < 50000000 ? '70' : '100'), won(Math.max(0, num(el('rent').value)) * 10000));
+    }
+    row('중개보수 상한요율 (' + (inp.type === 'sale' ? '매매' : '임대차') + ')', pct(broker.rate, 1));
+    row('중개보수 상한', won(broker.ceiling));
+    if (broker.negotiated) row('협의 적용 보수 (' + pct(inp.negoRate, 2) + ')', won(broker.base), 'is-key');
+    if (inp.vat) row('부가가치세 (10%)', won(broker.vat));
+    row('중개보수 합계 (한쪽 부담)', won(broker.total), 'is-key');
+    if (inp.type === 'sale') {
+      row('취득세율 (' + acq.count + '주택' + (inp.regulated ? ' · 조정대상지역' : ' · 조정 밖') + ')', pct(acq.rate, 4));
+      row('취득세 본세', won(acq.acqTax));
+      row('지방교육세 (' + pct(acq.eduRate, 4) + ')', won(acq.eduTax));
+      row('농어촌특별세 (' + pct(acq.farmRate, 2) + ')', won(acq.farmTax));
+      row('취득 관련 세금 합계', won(acq.total), 'is-key');
+      row('매수인 총비용', won(buyerTotal), 'is-total');
+      row('매도인 부담 (중개보수)', won(broker.total));
+    } else {
+      row('임차인 부담 합계', won(broker.total), 'is-total');
+      row('임대인 부담 (중개보수)', won(broker.total));
+    }
+    el('detail-body').innerHTML = rows;
+    el('detail-caption').textContent = (inp.type === 'sale' ? '매매 거래 비용 명세' : '임대차 중개보수 명세') + ' (단위: 원)';
+
+    /* 안내문 */
+    var noteHtml = '<strong>계산 가정:</strong> ' + (inp.type === 'sale'
+      ? '거래금액과 취득가액이 같다고 보고 계산했습니다. 실제 취득세 과세표준은 취득 당시가액(시가표준액 또는 실거래가)이라 다를 수 있고, 감면(생애최초·신혼부부 등)과 조례 가감은 반영하지 않았습니다. '
+      : '전세·월세는 취득세가 발생하지 않으므로 중개보수만 계산했습니다. 보증금 반환보증(HUG·HF) 보증료와 확정일자 비용은 포함되지 않았습니다. ');
+    noteHtml += '법무사·등기 비용, 국민주택채권 할인, 이사비는 계산에 넣지 않았습니다.';
+    el('ref-note').innerHTML = noteHtml;
+
+    /* 한눈표 */
+    var q = '';
+    for (var k = 0; k < QUICK.length; k++) {
+      var amt = QUICK[k] * 10000;
+      var bq = brokerFee(amt, inp.type, inp.negoRate, inp.vat);
+      var aq = inp.type === 'sale' ? acquisition(amt, inp.houses, inp.regulated, inp.temp2, inp.smallArea) : { total: 0 };
+      var tot = bq.total + aq.total;
+      var isMine = Math.abs(amt - inp.price) < 50000;
+      q += '<tr' + (isMine ? ' class="is-mine"' : '') + '>' +
+        '<th scope="row">' + fmt(QUICK[k] / 10000, 0) + '억원' + (isMine ? ' (내 금액)' : '') + '</th>' +
+        '<td class="amt">' + won(bq.total) + '</td>' +
+        '<td class="amt">' + won(aq.total) + '</td>' +
+        '<td class="amt">' + won(tot) + '</td>' +
+        '<td class="amt">' + pct(amt > 0 ? tot / amt : 0, 2) + '</td>' +
+        '</tr>';
+    }
+    el('quick-body').innerHTML = q;
+    el('quick-caption').textContent = (inp.type === 'sale' ? '거래금액별 중개보수와 취득세' : '거래금액별 중개보수') +
+      ' · ' + (inp.type === 'sale' ? inp.houses + '주택 ' + (inp.regulated ? '조정대상지역' : '조정 밖') : '임대차') + ' (단위: 원)';
+  }
+
+  function syncForm() {
+    var isLease = el('deal-type').value === 'lease';
+    el('lease-fields').classList.toggle('hidden', !isLease);
+    el('price-field').classList.toggle('hidden', isLease);
+    el('acq-group').classList.toggle('hidden', isLease);
+    el('price-label').textContent = isLease ? '전세보증금' : '매매가 (거래금액)';
+    el('deal-hint').textContent = isLease
+      ? '보증금과 월세로 거래금액을 환산합니다. 보증금 + (월세 × 100), 합계가 5천만원 미만이면 × 70입니다.'
+      : '매매는 매매가가 그대로 거래금액이 됩니다. 취득세는 매수인만 부담합니다.';
+    var presets = document.querySelectorAll ? document.querySelectorAll('#presets .preset') : [];
+    var cur = Math.round(num(el('price').value));
+    for (var i = 0; i < presets.length; i++) {
+      presets[i].setAttribute('aria-pressed', (!isLease && Number(presets[i].getAttribute('data-value')) === cur) ? 'true' : 'false');
+    }
+  }
+
+  var form = el('ref-form');
+  if (form) {
+    form.addEventListener('input', function () { syncForm(); render(); });
+    form.addEventListener('change', function () { syncForm(); render(); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  }
+
+  var presetWrap = el('presets');
+  if (presetWrap) {
+    presetWrap.addEventListener('click', function (e) {
+      var t = e.target;
+      if (!t || !t.getAttribute) return;
+      var v = t.getAttribute('data-value');
+      if (!v) return;
+      el('deal-type').value = 'sale';
+      el('price').value = v;
+      syncForm();
+      render();
+    });
+  }
+
+  var resetBtn = el('reset-btn');
+  if (resetBtn) resetBtn.addEventListener('click', function () {
+    el('deal-type').value = 'sale';
+    el('price').value = '70000';
+    el('deposit').value = '30000';
+    el('rent').value = '0';
+    el('houses').value = '1';
+    el('region').value = 'yes';
+    el('temp2').checked = false;
+    el('small').checked = true;
+    el('nego-rate').value = '';
+    el('vat').checked = true;
+    syncForm();
+    render();
+  });
+
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 */
+  var themeBtn = el('theme-toggle');
+  function applyTheme(theme, persist) {
+    root.setAttribute('data-theme', theme);
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+    if (persist) { try { localStorage.setItem('theme', theme); } catch (err) { /* 무시 */ } }
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
+    });
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') applyTheme(saved, false);
+    } catch (err) { /* 무시 */ }
+  }
+
+  /* 테스트용 노출 */
+  window.REF_TOOL = {
+    leaseDealAmount: leaseDealAmount,
+    brokerFee: brokerFee,
+    standardRate: standardRate,
+    acquisition: acquisition
+  };
+
+  syncForm();
+  render();
+})();
+</script>
+</body>
+</html>
