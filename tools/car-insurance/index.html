@@ -698,6 +698,7 @@
   function won(n) { return fmt(Math.round(n)) + '원'; }
   function man(n) { return fmt(Math.round(n / 10000)) + '만원'; }
   function pct(v, d) { return fmt(v, d === undefined ? 1 : d) + '%'; }
+  function frac(v, d) { return fmt(v * 100, d === undefined ? 1 : d) + '%'; }
 
   /* 보험사별 마일리지 할인율 (상한 km, 할인율%) — 2026년 공식 안내 기준 */
   var SAMSUNG = {
@@ -770,7 +771,7 @@
     el('hero-label').textContent = '예상 마일리지 환급액 (최대 · ' + best.name + ')';
     el('hero-value').textContent = won(best.refund);
     el('hero-sub').textContent = fmt(inp.km) + 'km · 할인율 ' + pct(best.rate, 1) +
-      ' · 환급 후 실효 보험료 ' + won(best.net) + ' · 갱신 예상 ' + man(renewed);
+      ' · 환급 후 실효 보험료 ' + won(best.net) + ' · 갱신 예상 ' + won(renewed);
 
     /* 배지 */
     var badges = [];
@@ -779,7 +780,7 @@
     else if (inp.km > 8000) badges.push({ cls: 'info', text: '중간 구간 · 할인율 5~17%' });
     else badges.push({ cls: 'ok', text: '단거리 구간 · 할인율 18% 이상' });
     if (inp.mode === 'connected') badges.push({ cls: 'info', text: '커넥티드 · 사진 등록 없음' });
-    if (inp.accident > 0) badges.push({ cls: 'warn', text: '사고 할증 ' + pct(inp.accident, 1) + ' 반영' });
+    if (inp.accident > 0) badges.push({ cls: 'warn', text: '사고 할증 ' + frac(inp.accident, 1) + ' 반영' });
     if (inp.autoRenew) badges.push({ cls: 'ok', text: '환급금 다음 보험료 차감 가능' });
     var bh = '';
     for (var b = 0; b < badges.length; b++) bh += '<span class="badge ' + badges[b].cls + '\">' + badges[b].text + '</span>';
@@ -804,10 +805,10 @@
       rows += '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
     }
     row('직전 보험료', won(inp.premium));
-    row('2026년 요율 인상 반영 (' + pct(inp.bump, 1) + ')', (inp.bump >= 0 ? '+' : '−') + won(Math.abs(inp.premium * inp.bump)));
-    row('사고 할증 반영 (' + pct(inp.accident, 1) + ')', (inp.accident >= 0 ? '+' : '−') + won(Math.abs(inp.premium * (1 + inp.bump) * inp.accident)));
+    row('2026년 요율 인상 반영 (' + frac(inp.bump, 1) + ')', (inp.bump >= 0 ? '+' : '−') + won(Math.abs(inp.premium * inp.bump)));
+    row('사고 할증 반영 (' + frac(inp.accident, 1) + ')', (inp.accident >= 0 ? '+' : '−') + won(Math.abs(inp.premium * (1 + inp.bump) * inp.accident)));
     row('갱신 예상 보험료', won(renewed), 'is-key');
-    row('할인 제외 (긴급출동·특약 ' + pct(inp.exclude, 0) + ')', '−' + won(renewed - discountBase));
+    row('할인 제외 (긴급출동·특약 ' + frac(inp.exclude, 0) + ')', '−' + won(renewed - discountBase));
     row('할인 대상 보험료', won(discountBase));
     row('내 구간 (' + fmt(inp.km) + 'km · ' + best.name + ')', pct(best.rate, 1));
     row('예상 환급액', won(best.refund), 'is-key');
@@ -847,7 +848,7 @@
         '<td class="amt">' + pct(list[k].rate, 1) + '</td>' +
         '<td class="amt">' + won(list[k].refund) + '</td>' +
         '<td class="amt">' + won(list[k].net) + '</td>' +
-        '<td class="amt">' + pct(list[k].share, 2) + '</td>' +
+        '<td class="amt">' + frac(list[k].share, 2) + '</td>' +
         '<td>' + list[k].note + '</td>' +
         '</tr>';
     }
@@ -878,7 +879,7 @@
       if (inp.preRate > 0 && inp.km <= 3000) {
         var preAmt = Math.round(discountBase * inp.preRate);
         var diff = best.refund - preAmt;
-        preWrap.textContent = '선할인 ' + pct(inp.preRate, 0) + ' = ' + won(preAmt) + ' 즉시 차감 · ' +
+        preWrap.textContent = '선할인 ' + frac(inp.preRate, 0) + ' = ' + won(preAmt) + ' 즉시 차감 · ' +
           '후할인 ' + pct(best.rate, 1) + ' = ' + won(best.refund) + ' 만기 환급 · 차이 ' +
           (diff >= 0 ? '+' : '−') + won(Math.abs(diff));
       } else if (inp.preRate > 0) {
