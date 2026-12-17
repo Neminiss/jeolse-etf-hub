@@ -53,6 +53,7 @@ check('EN Shopify Basic total 2,448', basic['total'], 2448)
 
 woo = ev(ctx, "window.StoreCost.costOf('woocommerce', %s)" % base)
 check('EN Woo plan 252+279', woo['plan'], 531)
+check('EN Woo pct 2.9%', woo['pct'], 0.029)
 check('EN Woo total 2,631', woo['total'], 2631)
 
 grow = ev(ctx, "window.StoreCost.costOf('shopify-grow', %s)" % base)

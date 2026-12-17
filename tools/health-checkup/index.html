@@ -423,7 +423,7 @@
               <tr><th scope="row">요검사(요단백)</th><td class="amt">약 2,000원</td></tr>
               <tr><th scope="row">시력·청력·혈압 측정</th><td class="amt">약 3,000원</td></tr>
               <tr><th scope="row">구강검진</th><td class="amt">약 12,000원</td></tr>
-              <tr class="is-key"><th scope="row">합계(공단 부담)</th><td class="amt">약 11만 3,000원</td></tr>
+              <tr class="is-key"><th scope="row">합계(공단 부담·공통 6항목)</th><td class="amt">112,920원</td></tr>
             </tbody>
           </table>
           <p class="table-note">상담료 62,920원은 건강검진 실시기준 별표 1의 검진비용(AA154×52.1%)입니다. 나머지 항목은 수가 구조를 반영한 추정치입니다.</p>
@@ -712,8 +712,9 @@
 
   function dday() {
     var now = new Date();
-    var diff = Math.ceil((DEADLINE - now) / 86400000);
-    return diff;
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var end = new Date(2026, 11, 31);
+    return Math.round((end - today) / 86400000);
   }
 
   function readInputs() {
