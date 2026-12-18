@@ -651,6 +651,14 @@
     return (neg ? '-' : '') + parts.join('.');
   }
   function won(n) { return fmt(Math.round(n)) + '원'; }
+  function kw(n) {
+    n = Math.round(n);
+    var eok = Math.floor(n / 100000000);
+    var man = Math.round((n - eok * 100000000) / 10000);
+    if (eok > 0 && man > 0) return fmt(eok) + '억 ' + fmt(man) + '만원';
+    if (eok > 0) return fmt(eok) + '억원';
+    return fmt(man) + '만원';
+  }
 
   var MAN = 10000;
   var EOK = 100000000;
@@ -812,15 +820,15 @@
     var r = compute(inp);
 
     el('hero-value').textContent = won(r.finalTax);
-    el('hero-sub').textContent = '상속재산 ' + fmt(r.estate / MAN) + '만원 · 과세표준 ' + fmt(Math.round(r.taxBase / MAN)) +
-      '만원 · 실효세율 ' + (r.effectiveRate * 100).toFixed(2) + '%';
+    el('hero-sub').textContent = '상속재산 ' + kw(r.estate) + ' · 과세표준 ' + kw(r.taxBase) +
+      ' · 실효세율 ' + (r.effectiveRate * 100).toFixed(2) + '%';
 
     var badges = [];
     badges.push({ cls: r.spouseOnly ? 'warn' : 'ok', text: r.baseMode });
-    if (inp.hasSpouse) badges.push({ cls: 'ok', text: '배우자공제 ' + fmt(Math.round(r.spouseDed / MAN)) + '만원' });
-    if (r.finDed > 0) badges.push({ cls: 'info', text: '금융재산공제 ' + fmt(Math.round(r.finDed / MAN)) + '만원' });
-    if (r.houseDed > 0) badges.push({ cls: 'info', text: '동거주택공제 ' + fmt(Math.round(r.houseDed / MAN)) + '만원' });
-    if (inp.gift > 0) badges.push({ cls: 'warn', text: '사전증여 합산 ' + fmt(Math.round(inp.gift / MAN)) + '만원' });
+    if (inp.hasSpouse) badges.push({ cls: 'ok', text: '배우자공제 ' + kw(r.spouseDed) });
+    if (r.finDed > 0) badges.push({ cls: 'info', text: '금융재산공제 ' + kw(r.finDed) });
+    if (r.houseDed > 0) badges.push({ cls: 'info', text: '동거주택공제 ' + kw(r.houseDed) });
+    if (inp.gift > 0) badges.push({ cls: 'warn', text: '사전증여 합산 ' + kw(inp.gift) });
     if (inp.skipGeneration) badges.push({ cls: 'warn', text: '세대생략 할증 30%' });
     if (r.finalTax === 0) badges.push({ cls: 'ok', text: '납부세액 0원' });
     if (r.finalTax > 20000000) badges.push({ cls: 'info', text: '연부연납(10년) 검토 가능' });
@@ -846,18 +854,18 @@
       return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
     }
     var t = '';
-    t += row('총 상속재산가액', fmt(r.estate / MAN));
-    t += row('채무·공과금·장례비 차감', '−' + fmt(r.debt / MAN));
-    t += row('사전증여 재산 합산', '+' + fmt(r.gift / MAN));
+    t += row('총 상속재산가액', fmt(Math.round(r.estate / MAN)));
+    if (r.debt > 0) t += row('채무·공과금·장례비 차감', '−' + fmt(Math.round(r.debt / MAN)));
+    if (r.gift > 0) t += row('사전증여 재산 합산', '+' + fmt(Math.round(r.gift / MAN)));
     t += row('상속세 과세가액', fmt(Math.round(r.taxableEstate / MAN)), 'is-key');
     t += row('기초공제', fmt(r.basic / MAN));
-    t += row('자녀공제 (' + inp.children + '명)', fmt(r.childrenDed / MAN));
+    if (r.childrenDed > 0) t += row('자녀공제 (' + inp.children + '명)', fmt(r.childrenDed / MAN));
     if (r.minorDed > 0) t += row('미성년자공제', fmt(Math.round(r.minorDed / MAN)));
     if (r.elderDed > 0) t += row('연로자공제', fmt(r.elderDed / MAN));
-    t += row('인적공제 합계', fmt(Math.round(r.personal / MAN)));
+    t += row('기초+인적공제 합계', fmt(Math.round(r.personal / MAN)));
     t += row('적용 기본공제 — ' + r.baseMode, fmt(r.baseDed / MAN));
-    t += row('배우자공제', fmt(Math.round(r.spouseDed / MAN)));
-    t += row('금융재산공제', fmt(Math.round(r.finDed / MAN)));
+    if (r.spouseDed > 0) t += row('배우자공제', fmt(Math.round(r.spouseDed / MAN)));
+    if (r.finDed > 0) t += row('금융재산공제', fmt(Math.round(r.finDed / MAN)));
     if (r.houseDed > 0) t += row('동거주택공제', fmt(r.houseDed / MAN));
     t += row('상속공제 합계', fmt(Math.round(r.totalDed / MAN)), 'is-total');
     t += row('과세표준', fmt(Math.round(r.taxBase / MAN)), 'is-key');
@@ -877,7 +885,7 @@
     var notes = [];
     if (inp.hasSpouse) {
       notes.push('배우자공제 한도는 법정상속분 ' + (r.spouseShare * 100).toFixed(2) + '%(약 ' +
-        fmt(Math.round(r.spouseLimit / MAN)) + '만원)와 30억원 중 작은 금액입니다. 신고기한 다음 날부터 6개월 안에 실제 분할·신고해야 이 금액이 인정됩니다.');
+        kw(r.spouseLimit) + ')와 30억원 중 작은 금액입니다. 신고기한 다음 날부터 6개월 안에 실제 분할·신고해야 이 금액이 인정됩니다.');
     } else {
       notes.push('배우자가 없으면 공제는 일괄공제 5억원에서 멈춥니다. 배우자 지분을 나누지 않으면 같은 재산이라도 세금이 크게 늘어납니다.');
     }

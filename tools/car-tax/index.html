@@ -735,10 +735,10 @@
 
   function daysToDeadline() {
     var now = new Date();
-    var due = new Date(now.getFullYear(), 11, 31, 23, 59, 59);
-    if (now > due) return null;
-    var d = Math.ceil((due - now) / 86400000);
-    return d;
+    var due = new Date(now.getFullYear(), 11, 31);
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    if (today > due) return null;
+    return Math.round((due - today) / 86400000);
   }
 
   function readInputs() {
@@ -848,7 +848,7 @@
     tb += row('연납으로 아끼는 금액', won(disc27 * (1 + (inp.business ? 0 : EDU_RATE))), 'is-win');
     el('detail-body').innerHTML = tb;
     el('detail-caption').textContent = '2026년 자동차세 명세 (단위: 원) — ' +
-      (t.flat ? '전기·수소 승용차' : fmt(inp.cc) + 'cc ' + bracketName(inp.cc, inp.business));
+      (t.flat ? '전기·수소 승용차' : fmt(inp.cc) + 'cc ' + (inp.business ? '영업용' : '비영업용') + ' · ' + bracketName(inp.cc, inp.business));
 
     var notes = [];
     if (t.annual <= 100000 && !t.flat) {
@@ -894,14 +894,14 @@
   function renderAge(inp) {
     var t = carTax(inp);
     var rows = '';
-    var maxAge = 13;
+    var maxAge = 12;
     for (var n = 1; n <= maxAge; n++) {
       var factor = t.reduce ? ageFactor(n) : 1;
       var annual = t.reduce ? t.baseAnnual * factor : t.baseAnnual;
       var edu = inp.business ? 0 : annual * EDU_RATE;
       var cut = t.reduce ? ageCut(n) : 0;
-      var label = n === 13 ? '12년차 이상' : n + '년차';
-      rows += '<tr' + (n === Math.min(t.age2, 13) ? ' class="is-key"' : '') + '><th scope="row">' + label +
+      var label = n === 12 ? '12년차 이상' : n + '년차';
+      rows += '<tr' + (n === Math.min(t.age2, 12) ? ' class="is-key"' : '') + '><th scope="row">' + label +
         '</th><td class="amt">' + (cut > 0 ? cut + '%' : '—') + '</td><td class="amt">' + fmt(Math.round(annual)) +
         '</td><td class="amt">' + fmt(Math.round(annual + edu)) + '</td></tr>';
     }
