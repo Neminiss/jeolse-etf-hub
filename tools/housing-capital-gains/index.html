@@ -870,14 +870,14 @@
         if (sur > tax) {
           tax = sur;
           surchargeExtra = fullExtra;
-          applied = '중과 +' + Math.round(fullExtra * 100) + '%p';
+          applied = base > 0 ? '중과 +' + Math.round(fullExtra * 100) + '%p' : '—';
         }
       }
     } else if (isSurcharge) {
       surchargeExtra = p.houses === '3' ? mode.surcharge3 : mode.surcharge2;
       tax = surchargeTax(base, surchargeExtra);
       var b = bracketFor(base);
-      applied = '기본 ' + Math.round(b.rate * 100) + '% + 중과 ' + Math.round(surchargeExtra * 100) + '%p';
+      applied = base > 0 ? '기본 ' + Math.round(b.rate * 100) + '% + 중과 ' + Math.round(surchargeExtra * 100) + '%p' : '—';
     } else {
       tax = baseTax(base);
       var b2 = bracketFor(base);
@@ -1000,7 +1000,7 @@
     } else {
       if (r.isHighValue) t += row('고가주택 과세 비율 (양도가액 − 12억) ÷ 양도가액', pct(r.highRatio, 2) + ' → 과세 양도차익 ' + won(r.taxableGain));
       if (r.isSurcharge) t += row('조정대상지역 다주택 중과', '장기보유특별공제 배제, 가산 +' + Math.round(r.surchargeExtra * 100) + '%p');
-      t += row('장기보유특별공제 — ' + r.lt.label + ' (' + pct(r.lt.rate, 1) + (r.lt.rate > 0 && r.lt.reside > 0 && r.lt.hold > 0 ? ', 보유 ' + pct(r.lt.hold, 0) + ' + 거주 ' + pct(r.lt.reside, 0) : '') + ')', '- ' + won(r.ltAmount));
+      t += row('장기보유특별공제 — ' + (r.isSurcharge ? '중과 대상으로 배제' : r.lt.label + ' (' + pct(r.lt.rate, 1) + (r.lt.rate > 0 && r.lt.reside > 0 && r.lt.hold > 0 ? ', 보유 ' + pct(r.lt.hold, 0) + ' + 거주 ' + pct(r.lt.reside, 0) : '') + ')'), '- ' + won(r.ltAmount));
       if (r.ltLimited) t += row('장기거주 소득공제 한도 적용 (' + shortWon(r.mode.cap) + ')', won(r.ltAmount));
       t += row('양도소득금액', won(r.incomeAmount), 'is-key');
       t += row('양도소득 기본공제 — ' + r.deductionKind, '- ' + won(r.deduction));
@@ -1047,7 +1047,11 @@
       var seq = modes.map(function (mk) { return { key: mk, total: compute(p, mk).total }; });
       var low = seq.reduce(function (a, b) { return b.total < a.total ? b : a; });
       var high = seq.reduce(function (a, b) { return b.total > a.total ? b : a; });
-      el('compare-note').textContent = '지금 조건에서 가장 낮은 시기는 ' + MODES[low.key].label + ' (' + won(low.total) + '), 가장 높은 시기는 ' + MODES[high.key].label + ' (' + won(high.total) + ')이며 차이는 ' + won(high.total - low.total) + '입니다. 지방소득세 10% 포함, 현재 선택한 감면 옵션을 2027·2028년에만 반영했습니다.';
+      if (high.total - low.total < 1) {
+        el('compare-note').textContent = '지금 조건에서는 양도 시기에 따른 세액 차이가 없습니다 — 합계 ' + won(low.total) + ' (지방소득세 10% 포함).';
+      } else {
+        el('compare-note').textContent = '지금 조건에서 가장 낮은 시기는 ' + MODES[low.key].label + ' (' + won(low.total) + '), 가장 높은 시기는 ' + MODES[high.key].label + ' (' + won(high.total) + ')이며 차이는 ' + won(high.total - low.total) + '입니다. 지방소득세 10% 포함, 현재 선택한 감면 옵션을 2027·2028년에만 반영했습니다.';
+      }
     }
 
     /* sale price table */
