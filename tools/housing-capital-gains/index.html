@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+  <meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E" />
+  <meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 양도소득세 계산기 | 다주택 중과 완화·장기거주 기본공제</title>
+<meta name="description" content="양도가액·취득가액·보유·거주기간·주택 수를 넣으면 2027년 양도소득세를 계산합니다. 조정대상지역 다주택 중과 한시 완화(2주택 +5%p·3주택 +10%p), 1세대 1주택 비과세 12억·고가주택, 장기보유특별공제와 2028년 개편, 10년 이상 거주 1주택 기본공제 2,500만원까지 한 화면에서 확인하세요.">
+<meta name="keywords" content="양도소득세 계산기, 2027 양도소득세, 다주택자 양도세 중과 완화, 양도세 중과세율 2027, 1세대 1주택 비과세 12억, 고가주택 양도세, 장기보유특별공제, 장기거주 소득공제, 양도소득 기본공제 2500만원, 조정대상지역 양도세, 양도소득세 예정신고 기한, 양도세 2028, 양도세 중과 유예 종료">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 양도소득세 — 다주택 중과 완화와 장기거주 기본공제 2,500만원">
+<meta property="og:description" content="조정대상지역 2주택 +5%p·3주택 +10%p, 10년 거주 1주택 기본공제 2,500만원. 2026·2027·2028·2029 양도 시기를 바꿔 가며 양도세를 비교합니다.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2027 양도소득세 계산기 — 중과 완화·장기거주 공제">
+<meta name="twitter:description" content="양도가액·취득가액·보유·거주기간·주택 수로 양도소득세와 지방소득세를 계산하고, 2026~2029 양도 시기별 세금 차이를 비교합니다.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865"
+     crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/#app",
+      "name": "2027 양도소득세 계산기 (다주택 중과 완화·장기거주 기본공제)",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "TaxCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "양도가액·취득가액·필요경비·보유·거주기간·주택 수·조정대상지역 여부로 양도소득세와 지방소득세를 계산합니다. 2026년 12월 22일 공포된 소득세법(법률 제22151호)의 2027년 조정대상지역 다주택 중과 한시 완화(+5%p·+10%p), 2027년 장기거주 1주택 기본공제 2,500만원, 2028년 장기거주 소득공제 개편을 반영합니다.",
+      "featureList": [
+        "2027년 조정대상지역 다주택 중과 한시 완화 세율 (2주택 기본세율+5%p, 3주택 이상 +10%p, 2028년 +10/+15%p, 2029년 이후 +20/+30%p)",
+        "1세대 1주택 비과세(2년 이상 보유·양도가액 12억원 이하)와 고가주택 과세 비율 (양도차익 × (양도가액−12억)÷양도가액)",
+        "장기보유특별공제: 1세대 1주택 보유 연 4%·거주 연 4%(최대 80%), 거주 2년 미만·다주택은 표1(연 2%·최대 30%)",
+        "2028년부터 장기거주 소득공제 개편(보유 연 2%+거주 연 6%, 한도 20억)과 2029년 이후(거주 연 8%, 한도 10억)",
+        "2027년 1월 1일 이후 양도분부터 10년 이상 거주·양도가액 30억원 이하 1세대 1주택 양도소득 기본공제 2,500만원",
+        "2026년 5월 10일~12월 31일 양도 후 2027년 신고 시 완화 세율 적용(부칙 제14조 제2항)",
+        "기본세율 6~45% 8단계 누진세율, 단기 보유 70%·60%, 지방소득세 10%",
+        "2026·2027·2028·2029 양도 시기별 세액 비교표와 양도가액별 세액 표",
+        "고령자 지방이주 양도세 감면(2027년 50%·5억 한도 등) 선택 반영"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "dateModified": "2026-12-22",
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "2027 양도소득세 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/housing-capital-gains/#faq",
+      "mainEntity": [
+          {
+                    "@type": "Question",
+                    "name": "2027년 양도소득세는 어떻게 달라지나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "2026년 12월 2일 국회를 통과하고 2026년 12월 22일 공포된 소득세법(법률 제22151호, 2027년 1월 1일 시행)에 따라 ① 조정대상지역 다주택 중과 가산세율이 2027년 2주택 +5%p·3주택 이상 +10%p, 2028년 +10%p·+15%p로 낮아지고 2029년에 다시 +20%p·+30%p로 돌아갑니다. ② 2027년 1월 1일 이후 양도분부터 보유기간 중 10년 이상 거주하고 양도가액 30억원 이하인 1세대 1주택은 양도소득 기본공제가 연 250만원에서 연 2,500만원으로 늘어납니다. ③ 장기보유특별공제의 거주 중심 개편(장기거주 소득공제)은 2028년 1월 1일 이후 양도분부터 적용되어 2027년까지는 현행 보유·거주 각 연 4%(최대 80%)가 유지됩니다."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "다주택자 양도세 중과는 2027년에 얼마나 줄어드나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "조정대상지역 주택을 파는 1세대 2주택자는 기본세율(6~45%)에 5%p, 3주택 이상은 10%p를 더합니다. 현행(+20%p·+30%p)보다 2주택은 15%p, 3주택 이상은 20%p 낮습니다. 과세표준 3억원 2주택자 기준으로 현행 1억 5,406만원 → 2027년 1억 906만원 → 2028년 1억 2,406만원입니다. 다만 완화 기간에도 중과 대상 주택은 장기보유특별공제를 받지 못하고, 완화 대상은 「보유기간 등을 고려하여 대통령령으로 정하는 주택」(정부안 기준 보유 2년 이상)이라 시행령으로 확정됩니다."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "2026년에 판 집도 완화 세율을 받을 수 있나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "네. 개정 소득세법 부칙 제14조 제2항에 따라 완화 대상 주택을 2026년 5월 10일부터 12월 31일 사이에 양도하고 2027년 1월 1일 이후 예정신고 또는 확정신고를 하면 2주택 +5%p, 3주택 이상 +10%p를 적용합니다. 예정신고 기한은 양도일이 속한 달의 말일부터 2개월이라 2026년 11월 양도분은 2027년 2월 1일, 12월 양도분은 2027년 3월 2일까지입니다. 2026년 안에 이미 중과세율로 예정신고했다면 2027년 5월 확정신고에서 완화 세율로 다시 계산해 차액을 정산합니다(경정청구 가능 여부는 국세청 안내 확인)."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "1세대 1주택 비과세 요건과 12억원 고가주택은 어떻게 계산하나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "1세대(본인·배우자·동거가족)가 주택을 1채만 보유하고 2년 이상 보유(취득 당시 조정대상지역 주택이면 거주 2년 이상)하면 양도가액 12억원 이하까지 전액 비과세입니다. 양도가액이 12억원을 넘는 고가주택은 양도차익 × (양도가액 − 12억원) ÷ 양도가액에 해당하는 부분만 과세하고, 장기보유특별공제액도 같은 비율로 계산합니다. 예를 들어 20억원에 팔고 양도차익이 11억 7,000만원이면 과세 양도차익은 11억 7,000만원 × 8억 ÷ 20억 = 4억 6,800만원입니다. 일시적 2주택 비과세 기간은 2026년 10월 1일 시행령 개정으로 조정대상지역에서 3년에서 2년으로 줄었습니다."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "장기보유특별공제는 2027년과 2028년에 어떻게 달라지나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "2027년 양도분까지는 현행입니다. 1세대 1주택(보유 3년 이상·거주 2년 이상)은 보유 연 4%(최대 40%) + 거주 연 4%(최대 40%)로 최대 80%, 거주 2년 미만이거나 다주택이면 표1(보유 연 2%, 최대 30%)입니다. 2028년 양도분부터는 장기거주 소득공제로 바뀌어 1세대 1주택은 보유 연 2%+거주 연 6%(합산 최대 80%, 연 20억원 한도), 2029년 이후에는 거주 연 8%만(연 10억원 한도) 적용됩니다. 조정대상지역 다주택 중과 대상은 완화 기간에도 공제가 배제됩니다."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "양도소득 기본공제 2,500만원은 누가 받나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "2027년 1월 1일 이후 양도분부터 보유기간 중 거주기간이 10년 이상이고 양도가액이 30억원 이하인 1세대 1주택(특수관계인 양도·비거주자 제외)을 양도하면 기본공제가 연 2,500만원으로 늘어납니다. 12억원 이하 주택은 이미 전액 비과세이므로, 세금이 줄어드는 곳은 12억원 초과~30억원 이하 고가주택입니다. 부부 공동명의는 각자 2,500만원, 그 외 공동소유는 지분 비율대로 나눕니다. 2026년 12월 31일까지 양도하면 종전 250만원입니다."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "예정신고 기한과 가산세는 어떻게 되나요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "양도소득세 예정신고는 양도일이 속하는 달의 말일부터 2개월 안에 하고(예: 2027년 1월 양도 → 3월 31일), 확정신고는 다음 해 5월 1일부터 31일까지 합니다. 기한 안에 예정신고를 한 사람은 확정신고를 생략할 수 있지만, 2회 이상 예정신고를 했거나 다른 소득이 있으면 확정신고로 정산합니다. 기한을 넘기면 무신고가산세 20%와 납부지연가산세(1일 10만분의 22)가 붙습니다. 기한 후 신고하면 무신고가산세의 50%를 감면받을 수 있지만 지연가산세는 남습니다."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "이 계산기에 반영하지 않은 것은 무엇인가요?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "이 계산기는 일반적인 주택 양도 1건을 기준으로 합니다. 일시적 2주택·상속주택·동거봉양·지방저가주택 등 주택 수 제외·중과 배제 특례, 조합원입주권·분양권, 환산취득가액과 감가상각비, 공동소유 지분 안분, 비사업용 토지, 국외자산, 고가주택 장기보유특별공제의 특례(상생임대주택 등), 무신고·지연 가산세, 2028년 이후 거주기간 인정 특례(취학·근무 이주, 어린이집 사용 등)는 반영하지 않았습니다. 감면은 선택한 경우에만 계산합니다. 실제 신고 전에는 홈택스 모의계산과 국세청·세무사 확인을 거치세요."
+                    }
+          }
+]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgrefub)"></rect>
+        <path d="M8 23V14l8-5 8 5v9" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M13 23v-6h6v6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linejoin="round"></path>
+        <defs><linearGradient id="bgrefub" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../real-estate-fee/">복비·취득세</a>
+      <a href="../inheritance-tax/">상속세</a>
+      <a href="../gift-tax/">증여세</a>
+      <a href="../../#popular-tools">인기 도구</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M12 2.5v2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026.12.22 공포 소득세법 반영 · 2027년 1월 1일 시행 · 무료</p>
+      <h1>양도소득세, <span class="grad">2027년에 팔면</span><br>얼마를 내나</h1>
+      <p class="lead">
+        양도가액·취득가액·보유기간·거주기간·주택 수를 넣으면
+        <strong>양도소득세와 지방소득세</strong>를 계산합니다.
+        2027년부터 조정대상지역 다주택 중과가 <strong>2주택 +5%p·3주택 이상 +10%p</strong>로 낮아지고,
+        <strong>10년 이상 거주한 1세대 1주택</strong>(양도가액 30억 이하)은 양도소득 기본공제가
+        <strong>250만원에서 2,500만원</strong>으로 늘어납니다.
+        2026년 12월 양도분(2027년 신고)부터 2029년 이후 양도까지 시기를 바꿔 가며 비교해 보세요.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">2주택 중과 <strong>+5%p</strong> (2027)</span>
+        <span class="chip" role="listitem">3주택 이상 <strong>+10%p</strong></span>
+        <span class="chip" role="listitem">기본공제 <strong>2,500만원</strong></span>
+        <span class="chip" role="listitem">1주택 비과세 <strong>12억원</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">내 양도세 계산하기</a>
+        <a class="btn btn-ghost" href="#rates">세율·장특공제 표 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 계산기입니다. 2026년 12월 22일 공포된 소득세법(법률 제22151호)과 2027년 1월 1일 시행 전제의 개정 내용을 반영했으며, 다주택 중과 완화 대상 주택 등 세부 요건은 시행령에서 확정됩니다. 실제 신고 전에는 국세청·세무사에게 확인하세요.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>양도소득세 계산</h2>
+      <p>금액은 만원 단위로 넣으세요. 양도가액 15억원이면 150000입니다. 입력 즉시 결과가 바뀝니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>양도 정보와 주택 조건</h3>
+        <p>양도일은 잔금 청산일과 등기접수일 중 빠른 날입니다. 취득일·양도일로 보유기간을 계산하고, 거주기간은 실제 거주한 기간(년)을 넣으세요.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="hcg-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 양도가액·취득가액</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="sale">양도가액 (매도 금액)</label>
+                <div class="input-wrap">
+                  <input id="sale" type="number" inputmode="numeric" min="0" max="100000000" step="100" value="200000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">예: 20억원 = 200000만원.</p>
+              </div>
+              <div class="field">
+                <label for="acq">취득가액 (매수 금액)</label>
+                <div class="input-wrap">
+                  <input id="acq" type="number" inputmode="numeric" min="0" max="100000000" step="100" value="80000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">실지거래가액. 상속·증여 취득은 취득 당시 평가액.</p>
+              </div>
+              <div class="field">
+                <label for="cost">필요경비 (취득세·중개보수·자본적지출 등)</label>
+                <div class="input-wrap">
+                  <input id="cost" type="number" inputmode="numeric" min="0" max="100000000" step="100" value="3000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">취득세, 중개보수, 인테리어·샷시 등 자본적지출, 양도 중개보수를 합산.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 취득일·양도일·거주기간</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="acq-date">취득일</label>
+                <div class="input-wrap">
+                  <input id="acq-date" type="date" value="2015-01-15">
+                </div>
+                <p class="hint">등기접수일(또는 잔금일) 기준. 상속·증여는 피상속인·증여자 취득일 특례 있음.</p>
+              </div>
+              <div class="field">
+                <label for="sale-date">양도일 (예정일)</label>
+                <div class="input-wrap">
+                  <input id="sale-date" type="date" value="2027-01-15">
+                </div>
+                <p class="hint">잔금일과 등기접수일 중 빠른 날.</p>
+              </div>
+              <div class="field">
+                <label for="reside">거주기간 — 년</label>
+                <div class="input-wrap">
+                  <input id="reside" type="number" inputmode="decimal" min="0" max="40" step="0.5" value="12">
+                  <span class="unit">년</span>
+                </div>
+                <p class="hint">보유기간 중 실제 거주기간. 표2 공제(거주 2년 이상)와 10년 거주 기본공제에 쓰입니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">③ 주택 수·조정대상지역·양도 시기</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="houses">양도일 현재 1세대 보유 주택 수</label>
+                <select id="houses">
+                  <option value="1" selected>1세대 1주택 (비과세 요건 충족)</option>
+                  <option value="2">1세대 2주택 (조합원입주권·분양권 1개 포함)</option>
+                  <option value="3">1세대 3주택 이상</option>
+                </select>
+                <p class="hint">1세대 = 본인 + 배우자 + 동거가족(직계존속·직계비속 등). 1주택은 보유 2년 이상(취득 당시 조정대상지역이면 거주 2년 이상) 요건을 충족한 경우입니다.</p>
+              </div>
+              <div class="field">
+                <label for="adjusted">양도 주택이 조정대상지역에 있나요?</label>
+                <select id="adjusted">
+                  <option value="no" selected>아니오 (비조정대상지역)</option>
+                  <option value="yes">예 (조정대상지역 — 다주택이면 중과 대상)</option>
+                </select>
+                <p class="hint">중과는 양도하는 주택이 조정대상지역일 때만 적용됩니다. 다른 주택은 어디에 있든 주택 수에 포함됩니다.</p>
+              </div>
+              <div class="field">
+                <label for="mode">양도 시기</label>
+                <select id="mode">
+                  <option value="2026">2026년 5월 10일~12월 31일 양도 (2027년 신고)</option>
+                  <option value="2027" selected>2027년 양도</option>
+                  <option value="2028">2028년 양도</option>
+                  <option value="2029">2029년 이후 양도</option>
+                </select>
+                <p class="hint">시기에 따라 중과 가산세율·장기보유특별공제·기본공제가 달라집니다.</p>
+              </div>
+            </div>
+            <div class="field-row" style="margin-top:12px">
+              <div class="field">
+                <label for="relief">감면 (1세대 1주택·2027~2028년 양도만)</label>
+                <select id="relief">
+                  <option value="none" selected>감면 없음</option>
+                  <option value="senior">60세 이상 — 수도권 주택 처분 후 비수도권 이주</option>
+                  <option value="young">60세 미만 — 비수도권 주택 취득·이주</option>
+                </select>
+                <p class="hint">2027년 50%(5억 한도)·25%(2억 한도), 2028년 30%(3억)·15%(1억). 전입 등 세부 요건은 시행령 확인.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="hcg-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label">총 납부세액 (양도소득세 + 지방소득세)</span>
+            <strong class="result-value" id="hero-value">—</strong>
+            <span class="result-sub" id="hero-sub"></span>
+          </div>
+
+          <div class="badges" id="hcg-badges"></div>
+
+          <div class="bars" id="hcg-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption id="detail-caption">양도소득세 계산 명세</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액·값</th></tr></thead>
+              <tbody id="detail-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="hcg-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="compare">
+    <div class="section-head">
+      <h2>같은 조건, 양도 시기별 세금 비교</h2>
+      <p>위에서 넣은 양도가액·취득가액·보유·거주기간·주택 수 그대로, 양도 시기만 바꾼 세액입니다. 지방소득세 10%를 포함했습니다.</p>
+    </div>
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption id="compare-caption">양도 시기별 비교</caption>
+          <thead>
+            <tr>
+              <th scope="col">양도 시기</th>
+              <th scope="col" class="amt">장특공제율</th>
+              <th scope="col" class="amt">기본공제</th>
+              <th scope="col" class="amt">가산세율</th>
+              <th scope="col" class="amt">양도소득세</th>
+              <th scope="col" class="amt">지방소득세</th>
+              <th scope="col" class="amt">합계</th>
+            </tr>
+          </thead>
+          <tbody id="compare-body"></tbody>
+        </table>
+      </div>
+      <p class="note" id="compare-note"></p>
+    </div>
+  </section>
+
+  <section class="shell" id="sale-table">
+    <div class="section-head">
+      <h2>양도가액별 양도소득세</h2>
+      <p>다른 조건(취득가액·필요경비·보유·거주기간·주택 수)은 그대로 두고 양도가액만 바꾼 금액입니다.</p>
+    </div>
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption id="sale-caption">양도가액별 세액</caption>
+          <thead>
+            <tr>
+              <th scope="col">양도가액</th>
+              <th scope="col" class="amt">과세 양도차익</th>
+              <th scope="col" class="amt">장특공제</th>
+              <th scope="col" class="amt">과세표준</th>
+              <th scope="col" class="amt">적용 세율</th>
+              <th scope="col" class="amt">총 납부세액</th>
+            </tr>
+          </thead>
+          <tbody id="sale-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell" id="rates">
+    <div class="section-head">
+      <h2>계산 근거가 되는 세율·공제표</h2>
+      <p>소득세법 제55조·제89조·제95조·제103조·제104조, 2026년 12월 22일 공포(법률 제22151호) 개정 내용. 2026년 12월 22일 확인 기준입니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>양도소득세 기본세율 (소득세법 제55조, 2023년~)</caption>
+          <thead><tr><th scope="col">과세표준</th><th scope="col" class="amt">세율</th><th scope="col" class="amt">누진공제</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1,400만원 이하</th><td class="amt">6%</td><td class="amt">0원</td></tr>
+            <tr><th scope="row">1,400만원 초과 ~ 5,000만원 이하</th><td class="amt">15%</td><td class="amt">126만원</td></tr>
+            <tr><th scope="row">5,000만원 초과 ~ 8,800만원 이하</th><td class="amt">24%</td><td class="amt">576만원</td></tr>
+            <tr><th scope="row">8,800만원 초과 ~ 1억 5,000만원 이하</th><td class="amt">35%</td><td class="amt">1,544만원</td></tr>
+            <tr><th scope="row">1억 5,000만원 초과 ~ 3억원 이하</th><td class="amt">38%</td><td class="amt">1,994만원</td></tr>
+            <tr><th scope="row">3억원 초과 ~ 5억원 이하</th><td class="amt">40%</td><td class="amt">2,594만원</td></tr>
+            <tr><th scope="row">5억원 초과 ~ 10억원 이하</th><td class="amt">42%</td><td class="amt">3,594만원</td></tr>
+            <tr><th scope="row">10억원 초과</th><td class="amt">45%</td><td class="amt">6,594만원</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">보유 1년 미만 70%, 1년 이상 2년 미만 60%의 단기세율(제104조 제1항)은 누진공제 없이 과세표준 전체에 적용합니다. 조정대상지역 다주택 중과 대상이 2년 미만이면 중과세율 세액과 단기세율 세액 중 큰 쪽을 냅니다(제104조 제9항).</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>조정대상지역 다주택 중과 가산세율 — 연도별 (제104조 제7항·제8항, 개정 부칙 제14조)</caption>
+          <thead><tr><th scope="col">양도 시기</th><th scope="col" class="amt">1세대 2주택</th><th scope="col" class="amt">1세대 3주택 이상</th><th scope="col" class="amt">장기보유특별공제</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2026.5.9.까지</th><td class="amt">+0%p (중과 배제, 보유 2년 이상)</td><td class="amt">+0%p (중과 배제)</td><td class="amt">표1 적용</td></tr>
+            <tr><th scope="row">2026.5.10.~12.31. 양도 · 2027년 예정·확정신고</th><td class="amt">+5%p</td><td class="amt">+10%p</td><td class="amt">배제</td></tr>
+            <tr class="is-key"><th scope="row">2027년 양도</th><td class="amt">+5%p</td><td class="amt">+10%p</td><td class="amt">배제</td></tr>
+            <tr><th scope="row">2028년 양도</th><td class="amt">+10%p</td><td class="amt">+15%p</td><td class="amt">배제</td></tr>
+            <tr><th scope="row">2029년 이후 양도</th><td class="amt">+20%p</td><td class="amt">+30%p</td><td class="amt">배제</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">기본세율(6~45%)에 더하는 세율입니다. 2027·2028년 완화와 2026년 양도분 특례는 「보유기간 등을 고려하여 대통령령으로 정하는 주택」에만 적용되며, 정부안 설명 기준은 보유 2년 이상 주택입니다. 완화 기간에도 중과 대상 주택은 장기보유특별공제를 받지 못합니다(제95조). 2026년 5월 10일~10월 31일 양도분은 2026년에 예정신고(중과세율)한 뒤 2027년 5월 확정신고에서 차액을 정산하는 방식이며, 11월 양도분은 2027년 2월 1일, 12월 양도분은 2027년 3월 2일이 예정신고 기한입니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>장기보유특별공제율 — 2027년 양도분까지 (소득세법 제95조 제2항)</caption>
+          <thead><tr><th scope="col">보유기간</th><th scope="col" class="amt">표1 (일반·다주택)</th><th scope="col" class="amt">표2 1세대 1주택 — 보유</th><th scope="col" class="amt">표2 — 거주</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2년 이상 ~ 3년 미만</th><td class="amt">—</td><td class="amt">—</td><td class="amt">8%</td></tr>
+            <tr><th scope="row">3년 이상 ~ 4년 미만</th><td class="amt">6%</td><td class="amt">12%</td><td class="amt">12%</td></tr>
+            <tr><th scope="row">4년 이상 ~ 5년 미만</th><td class="amt">8%</td><td class="amt">16%</td><td class="amt">16%</td></tr>
+            <tr><th scope="row">5년 이상 ~ 6년 미만</th><td class="amt">10%</td><td class="amt">20%</td><td class="amt">20%</td></tr>
+            <tr><th scope="row">6년 이상 ~ 7년 미만</th><td class="amt">12%</td><td class="amt">24%</td><td class="amt">24%</td></tr>
+            <tr><th scope="row">7년 이상 ~ 8년 미만</th><td class="amt">14%</td><td class="amt">28%</td><td class="amt">28%</td></tr>
+            <tr><th scope="row">8년 이상 ~ 9년 미만</th><td class="amt">16%</td><td class="amt">32%</td><td class="amt">32%</td></tr>
+            <tr><th scope="row">9년 이상 ~ 10년 미만</th><td class="amt">18%</td><td class="amt">36%</td><td class="amt">36%</td></tr>
+            <tr class="is-key"><th scope="row">10년 이상</th><td class="amt">20%</td><td class="amt">40%</td><td class="amt">40%</td></tr>
+            <tr><th scope="row">11년 ~ 14년</th><td class="amt">22% ~ 28%</td><td class="amt">40%</td><td class="amt">40%</td></tr>
+            <tr><th scope="row">15년 이상</th><td class="amt">30%</td><td class="amt">40%</td><td class="amt">40%</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">표2는 보유 3년 이상 + 거주 2년 이상인 1세대 1주택에 적용하며 보유·거주 공제를 합산해 최대 80%입니다. 거주 2년 미만이면 표2를 쓰지 못하고 표1(보유 연 2%, 최대 30%)을 적용합니다. 보유 3년 미만은 공제가 없고, 미등기·조정대상지역 다주택 중과 대상은 배제됩니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>2028년·2029년 이후 장기거주 소득공제 개편 (제95조 개정, 2028.1.1. 시행)</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col">2027년 양도분까지 (현행)</th><th scope="col">2028년 양도분</th><th scope="col">2029년 이후 양도분</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1세대 1주택 공제율</th><td>보유 연 4% + 거주 연 4% (각 최대 40%, 합산 80%)</td><td>보유 연 2% + 거주 연 6% (합산 최대 80%)</td><td>거주 연 8%만 (최대 80%)</td></tr>
+            <tr><th scope="row">그 밖의 주택 공제율</th><td>보유 연 2% (최대 30%)</td><td>보유 연 1%와 거주 연 2% 중 큰 것 (최대 30%)</td><td>거주 연 2% (최대 30%)</td></tr>
+            <tr><th scope="row">공제 한도</th><td>없음</td><td>납세자별·주택별 각 20억원</td><td>납세자별·주택별 각 10억원</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">거주기간 공제는 2년 이상 거주(보유 3년 이상)부터 적용됩니다. 2028년부터 개인 보유 비사업용 토지는 장기보유 공제 대상에서 빠집니다. 거주기간 인정 특례(취학·근무로 다른 시·군 이주 최장 4년, 어린이집 사용기간 등)는 시행령에서 정합니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>1세대 1주택 비과세·고가주택·기본공제 (제89조·제103조)</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col">내용</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">비과세 요건</th><td>1세대 1주택, 보유 2년 이상(취득 당시 조정대상지역 주택은 거주 2년 이상), 양도가액 12억원 이하 → 전액 비과세</td></tr>
+            <tr><th scope="row">고가주택 (12억 초과)</th><td>과세 양도차익 = 양도차익 × (양도가액 − 12억원) ÷ 양도가액. 장기보유특별공제액도 같은 비율로 계산</td></tr>
+            <tr class="is-key"><th scope="row">양도소득 기본공제</th><td>연 250만원. 2027년 1월 1일 이후 양도분부터 보유기간 중 <strong>거주 10년 이상·양도가액 30억원 이하 1세대 1주택</strong>은 <strong>연 2,500만원</strong> (특수관계인 양도·비거주자 제외, 초과분 2,250만원은 그 주택 양도소득금액에서만 공제)</td></tr>
+            <tr><th scope="row">감면 (2027~2028년 한시)</th><td>60세 이상 1주택자가 수도권 주택 처분 후 비수도권 이주: 2027년 50%(5억 한도), 2028년 30%(3억 한도) · 60세 미만 비수도권 주택 취득·이주: 2027년 25%(2억 한도), 2028년 15%(1억 한도)</td></tr>
+            <tr><th scope="row">지방소득세</th><td>양도소득세의 10% (개인지방소득세, 홈택스에서 함께 신고·납부)</td></tr>
+            <tr><th scope="row">신고 기한</th><td>예정신고: 양도일이 속하는 달의 말일부터 2개월 (2026년 11월 양도 → 2027.2.1., 12월 양도 → 2027.3.2.) / 확정신고: 다음 해 5월 1일~31일</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>양도소득세는 이 순서로 계산됩니다</h2>
+      <p>양도차익 → 장기보유특별공제 → 기본공제 → 과세표준 → 세율 → 감면 → 지방소득세.</p>
+    </div>
+
+    <div class="prose">
+      <h3>1. 양도차익 = 양도가액 − 취득가액 − 필요경비</h3>
+      <p>양도가액에서 취득가액과 필요경비(취득세, 중개보수, 인테리어·발코니 확장 같은 자본적지출, 양도 중개보수)를 뺍니다. 1세대 1주택이라도 양도가액이 12억원을 넘으면 <strong>과세 양도차익 = 양도차익 × (양도가액 − 12억원) ÷ 양도가액</strong>만 과세합니다.</p>
+
+      <h3>2. 장기보유특별공제 — 2027년까지는 현행, 2028년부터 거주 중심</h3>
+      <p>1세대 1주택은 보유 연 4%(최대 40%)와 거주 연 4%(최대 40%)를 합쳐 최대 80%를 공제합니다. 2027년 양도분까지는 이 현행 표2가 그대로 적용되고, 2028년부터는 보유 연 2%+거주 연 6%(한도 20억원), 2029년부터는 거주 연 8%만(한도 10억원) 적용됩니다. 거주 2년 미만이면 표2를 쓰지 못하고 표1(보유 연 2%, 최대 30%)로 떨어집니다.</p>
+
+      <h3>3. 양도소득 기본공제 — 2027년부터 10년 거주 1주택은 2,500만원</h3>
+      <p>보유기간 중 10년 이상 거주하고 양도가액 30억원 이하인 1세대 1주택은 2027년 1월 1일 이후 양도분부터 기본공제가 연 250만원에서 연 2,500만원으로 늘어납니다. 2026년 12월 31일까지 양도하면 종전 250만원입니다. 잔금일(또는 등기접수일)을 2027년으로 넘기면 늘어난 공제를 받습니다.</p>
+
+      <h3>4. 과세표준에 세율 적용 — 다주택 중과는 2027년이 가장 낮습니다</h3>
+      <p>기본세율은 6~45% 8단계입니다. 조정대상지역 다주택자는 기본세율에 가산세율이 붙는데, 2027년 양도분은 2주택 +5%p·3주택 이상 +10%p로 2026년(+20%p·+30%p)보다 크게 낮아지고, 2028년 +10%p·+15%p, 2029년에는 다시 +20%p·+30%p로 돌아갑니다. 중과 대상은 장기보유특별공제도 받지 못합니다. 예를 들어 과세표준 3억원인 2주택자는 현행 1억 5,406만원 → 2027년 1억 906만원 → 2028년 1억 2,406만원입니다.</p>
+
+      <h3>5. 감면과 지방소득세</h3>
+      <p>2027~2028년에는 고령자 지방이주 감면(60세 이상 수도권→비수도권 2027년 50%·5억 한도)이 새로 생깁니다. 산출세액에서 감면을 뺀 뒤 그 10%를 개인지방소득세로 함께 냅니다. 예정신고 기한을 넘기면 무신고가산세 20%와 납부지연가산세(1일 10만분의 22)가 붙으니 주의하세요.</p>
+
+      <p class="source-note">근거: 소득세법(법률 제22151호, 2026.12.22. 공포, 2027.1.1. 시행) 제55조·제89조·제95조·제103조·제104조·제105조·제110조, 같은 법 부칙 제1조·제11조·제13조·제14조, 2026.12.2. 국회 본회의 의결 대안(의안번호 2223414), 2026.12.15. 국무회의 공포안(연합뉴스), 2026년 세제개편안 설명자료(재정경제부), 국회예산정책처 나보포커스 제187호(2026.12.8.). 숫자는 2026년 12월 22일 확인 기준이며, 시행령 개정으로 세부 요건이 확정됩니다.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>2027년 양도소득세 개편에서 가장 많이 확인하는 8가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>2027년 양도소득세는 어떻게 달라지나요?</summary>
+        <div class="faq-body"><p>2026년 12월 2일 국회를 통과하고 2026년 12월 22일 공포된 소득세법(법률 제22151호, 2027년 1월 1일 시행)에 따라 ① 조정대상지역 다주택 중과 가산세율이 2027년 2주택 +5%p·3주택 이상 +10%p, 2028년 +10%p·+15%p로 낮아지고 2029년에 다시 +20%p·+30%p로 돌아갑니다. ② 2027년 1월 1일 이후 양도분부터 보유기간 중 10년 이상 거주하고 양도가액 30억원 이하인 1세대 1주택은 양도소득 기본공제가 연 250만원에서 연 2,500만원으로 늘어납니다. ③ 장기보유특별공제의 거주 중심 개편(장기거주 소득공제)은 2028년 1월 1일 이후 양도분부터 적용되어 2027년까지는 현행 보유·거주 각 연 4%(최대 80%)가 유지됩니다.</p></div>
+      </details>
+      <details>
+        <summary>다주택자 양도세 중과는 2027년에 얼마나 줄어드나요?</summary>
+        <div class="faq-body"><p>조정대상지역 주택을 파는 1세대 2주택자는 기본세율(6~45%)에 5%p, 3주택 이상은 10%p를 더합니다. 현행(+20%p·+30%p)보다 2주택은 15%p, 3주택 이상은 20%p 낮습니다. 과세표준 3억원 2주택자 기준으로 현행 1억 5,406만원 → 2027년 1억 906만원 → 2028년 1억 2,406만원입니다. 다만 완화 기간에도 중과 대상 주택은 장기보유특별공제를 받지 못하고, 완화 대상은 「보유기간 등을 고려하여 대통령령으로 정하는 주택」(정부안 기준 보유 2년 이상)이라 시행령으로 확정됩니다.</p></div>
+      </details>
+      <details>
+        <summary>2026년에 판 집도 완화 세율을 받을 수 있나요?</summary>
+        <div class="faq-body"><p>네. 개정 소득세법 부칙 제14조 제2항에 따라 완화 대상 주택을 2026년 5월 10일부터 12월 31일 사이에 양도하고 2027년 1월 1일 이후 예정신고 또는 확정신고를 하면 2주택 +5%p, 3주택 이상 +10%p를 적용합니다. 예정신고 기한은 양도일이 속한 달의 말일부터 2개월이라 2026년 11월 양도분은 2027년 2월 1일, 12월 양도분은 2027년 3월 2일까지입니다. 2026년 안에 이미 중과세율로 예정신고했다면 2027년 5월 확정신고에서 완화 세율로 다시 계산해 차액을 정산합니다(경정청구 가능 여부는 국세청 안내 확인).</p></div>
+      </details>
+      <details>
+        <summary>1세대 1주택 비과세 요건과 12억원 고가주택은 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>1세대(본인·배우자·동거가족)가 주택을 1채만 보유하고 2년 이상 보유(취득 당시 조정대상지역 주택이면 거주 2년 이상)하면 양도가액 12억원 이하까지 전액 비과세입니다. 양도가액이 12억원을 넘는 고가주택은 양도차익 × (양도가액 − 12억원) ÷ 양도가액에 해당하는 부분만 과세하고, 장기보유특별공제액도 같은 비율로 계산합니다. 예를 들어 20억원에 팔고 양도차익이 11억 7,000만원이면 과세 양도차익은 11억 7,000만원 × 8억 ÷ 20억 = 4억 6,800만원입니다. 일시적 2주택 비과세 기간은 2026년 10월 1일 시행령 개정으로 조정대상지역에서 3년에서 2년으로 줄었습니다.</p></div>
+      </details>
+      <details>
+        <summary>장기보유특별공제는 2027년과 2028년에 어떻게 달라지나요?</summary>
+        <div class="faq-body"><p>2027년 양도분까지는 현행입니다. 1세대 1주택(보유 3년 이상·거주 2년 이상)은 보유 연 4%(최대 40%) + 거주 연 4%(최대 40%)로 최대 80%, 거주 2년 미만이거나 다주택이면 표1(보유 연 2%, 최대 30%)입니다. 2028년 양도분부터는 장기거주 소득공제로 바뀌어 1세대 1주택은 보유 연 2%+거주 연 6%(합산 최대 80%, 연 20억원 한도), 2029년 이후에는 거주 연 8%만(연 10억원 한도) 적용됩니다. 조정대상지역 다주택 중과 대상은 완화 기간에도 공제가 배제됩니다.</p></div>
+      </details>
+      <details>
+        <summary>양도소득 기본공제 2,500만원은 누가 받나요?</summary>
+        <div class="faq-body"><p>2027년 1월 1일 이후 양도분부터 보유기간 중 거주기간이 10년 이상이고 양도가액이 30억원 이하인 1세대 1주택(특수관계인 양도·비거주자 제외)을 양도하면 기본공제가 연 2,500만원으로 늘어납니다. 12억원 이하 주택은 이미 전액 비과세이므로, 세금이 줄어드는 곳은 12억원 초과~30억원 이하 고가주택입니다. 부부 공동명의는 각자 2,500만원, 그 외 공동소유는 지분 비율대로 나눕니다. 2026년 12월 31일까지 양도하면 종전 250만원입니다.</p></div>
+      </details>
+      <details>
+        <summary>예정신고 기한과 가산세는 어떻게 되나요?</summary>
+        <div class="faq-body"><p>양도소득세 예정신고는 양도일이 속하는 달의 말일부터 2개월 안에 하고(예: 2027년 1월 양도 → 3월 31일), 확정신고는 다음 해 5월 1일부터 31일까지 합니다. 기한 안에 예정신고를 한 사람은 확정신고를 생략할 수 있지만, 2회 이상 예정신고를 했거나 다른 소득이 있으면 확정신고로 정산합니다. 기한을 넘기면 무신고가산세 20%와 납부지연가산세(1일 10만분의 22)가 붙습니다. 기한 후 신고하면 무신고가산세의 50%를 감면받을 수 있지만 지연가산세는 남습니다.</p></div>
+      </details>
+      <details>
+        <summary>이 계산기에 반영하지 않은 것은 무엇인가요?</summary>
+        <div class="faq-body"><p>이 계산기는 일반적인 주택 양도 1건을 기준으로 합니다. 일시적 2주택·상속주택·동거봉양·지방저가주택 등 주택 수 제외·중과 배제 특례, 조합원입주권·분양권, 환산취득가액과 감가상각비, 공동소유 지분 안분, 비사업용 토지, 국외자산, 고가주택 장기보유특별공제의 특례(상생임대주택 등), 무신고·지연 가산세, 2028년 이후 거주기간 인정 특례(취학·근무 이주, 어린이집 사용 등)는 반영하지 않았습니다. 감면은 선택한 경우에만 계산합니다. 실제 신고 전에는 홈택스 모의계산과 국세청·세무사 확인을 거치세요.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell partner" id="benefit-help">
+    <div class="aff-box">
+      <h3>양도세 신고 전에 — 준비할 것</h3>
+      <p class="aff-lead">양도소득세 예정신고는 홈택스(hometax.go.kr) 온라인 신고 또는 세무서 방문으로 합니다. 홈택스·정부24 로그인과 취득·양도 자료 확인에는 공동인증서(또는 간편인증)가 쓰이고, 신고 전 소득·신용 상태를 함께 점검해 두면 자금 계획에 도움이 됩니다.</p>
+      <div class="aff-buttons">
+        <a class="aff-btn primary" href="https://click.linkprice.com/click.php?m=signgate&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">한국정보인증 공동인증서 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=allcredit&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">올크레딧 신용등급 무료조회 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=mycredit1&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">NICE지키미 신용점수 확인 →</a>
+      </div>
+      <p class="aff-note">이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>매수·상속·증여와 양도세를 한 묶음으로 계산해 보세요.</p>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="../real-estate-fee/">
+        <span class="tool-tag">매수 비용</span>
+        <h3>부동산 중개수수료(복비)·취득세 계산기</h3>
+        <p>매매가·주택 수·조정대상지역으로 2026년 상한요율 복비와 취득세·지방교육세·농특세를 계산합니다.</p>
+        <span class="tool-cta">복비·취득세 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../inheritance-tax/">
+        <span class="tool-tag">상속</span>
+        <h3>2026 상속세 계산기</h3>
+        <p>기초공제·일괄공제 5억, 배우자공제 5억~30억, 10년 사전증여 합산과 세율까지. 상속주택을 팔 때의 양도세와 함께 보세요.</p>
+        <span class="tool-cta">상속세 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../gift-tax/">
+        <span class="tool-tag">증여</span>
+        <h3>2026 증여세 계산기</h3>
+        <p>관계별 10년 공제(배우자 6억·자녀 5천만), 혼인출산 공제 1억, 세대생략 할증까지.</p>
+        <span class="tool-cta">증여세 계산하기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 양도가액·취득가액·날짜·거주기간은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p class="disclaimer-line">자세한 내용은 <a href="../../privacy.html">개인정보처리방침</a>과 <a href="../../terms.html">이용약관 및 면책조항</a>, 사이트 운영 방식은 <a href="../../about.html">사이트 소개 및 문의</a>에서 확인할 수 있습니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융·생활 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <div class="footer-links">
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="../../">홈</a>
+        <a href="../housing-capital-gains/">양도소득세 계산기</a>
+        <a href="../real-estate-fee/">복비·취득세</a>
+        <a href="../inheritance-tax/">상속세 계산기</a>
+        <a href="#privacy">개인정보·쿠키</a>
+      </nav>
+      <nav class="footer-nav" aria-label="사이트 정보 및 약관">
+        <a href="../../about.html">사이트 소개</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값과 2026년 12월 22일 공포된 소득세법(법률 제22151호) 및 시행 예정 시행령에 기반한 추정으로, 세무 상담이나 신고를 대신하지 않습니다. 실제 세액은 개별 사실관계와 국세청 결정에 따라 달라질 수 있습니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  function el(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n, d) {
+    if (!isFinite(n)) n = 0;
+    d = d || 0;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts.join('.');
+  }
+  function won(n) { return fmt(Math.round(n)) + '원'; }
+  function man(n) { return fmt(Math.round(n / 10000)) + '만원'; }
+  function eok(n) {
+    var e = n / 100000000;
+    return (Math.round(e * 100) / 100).toString().replace(/\.0+$/, '') + '억';
+  }
+  function shortWon(n) {
+    var a = Math.abs(n);
+    if (a >= 100000000) return eok(n) + '원';
+    if (a >= 10000) return man(n);
+    return won(n);
+  }
+  function pct(r, d) { return (r * 100).toFixed(d === undefined ? 1 : d) + '%'; }
+
+  var W = 10000; /* 만원 → 원 */
+  var DAY = 86400000;
+
+  var RULES = {
+    bissceLimit: 1200000000,     /* 1세대 1주택 비과세 12억원 */
+    longResidentLimit: 3000000000, /* 장기거주 1주택 기본공제 30억원 */
+    baseDeduction: 2500000,      /* 일반 양도소득 기본공제 250만원 */
+    longResidentDeduction: 25000000, /* 10년 이상 거주 1주택 기본공제 2,500만원 */
+    localRate: 0.10,             /* 개인지방소득세 10% */
+    short1: 0.70,                /* 보유 1년 미만 */
+    short2: 0.60,                /* 보유 1~2년 미만 */
+    minHoldForLt: 36,            /* 장기보유특별공제 최소 보유 3년 */
+    minResideForTable2: 24,      /* 표2 최소 거주 2년 */
+    minHoldStep: 24              /* 비과세·중과 판정 2년 */
+  };
+
+  var BRACKETS = [
+    { limit: 14000000,   rate: 0.06, cut: 0 },
+    { limit: 50000000,   rate: 0.15, cut: 1260000 },
+    { limit: 88000000,   rate: 0.24, cut: 5760000 },
+    { limit: 150000000,  rate: 0.35, cut: 15440000 },
+    { limit: 300000000,  rate: 0.38, cut: 19940000 },
+    { limit: 500000000,  rate: 0.40, cut: 25940000 },
+    { limit: 1000000000, rate: 0.42, cut: 35940000 },
+    { limit: Infinity,   rate: 0.45, cut: 65940000 }
+  ];
+
+  var MODES = {
+    '2026': { label: '2026.5.10~12.31 양도 (2027년 신고)', full: '2026년 5월 10일~12월 31일 양도 · 2027년 예정·확정신고', surcharge2: 0.05, surcharge3: 0.10, ltRule: 'current', deduction: '2026', cap: Infinity },
+    '2027': { label: '2027년 양도', full: '2027년 1월 1일~12월 31일 양도', surcharge2: 0.05, surcharge3: 0.10, ltRule: 'current', deduction: '2027', cap: Infinity },
+    '2028': { label: '2028년 양도', full: '2028년 1월 1일~12월 31일 양도', surcharge2: 0.10, surcharge3: 0.15, ltRule: '2028', deduction: '2027', cap: 2000000000 },
+    '2029': { label: '2029년 이후 양도', full: '2029년 1월 1일 이후 양도', surcharge2: 0.20, surcharge3: 0.30, ltRule: '2029', deduction: '2027', cap: 1000000000 }
+  };
+
+  var RELIEF = {
+    none: { label: '감면 없음' },
+    senior: { label: '60세 이상 수도권→비수도권 이주', rate2027: 0.50, cap2027: 500000000, rate2028: 0.30, cap2028: 300000000 },
+    young: { label: '60세 미만 비수도권 취득·이주', rate2027: 0.25, cap2027: 200000000, rate2028: 0.15, cap2028: 100000000 }
+  };
+
+  function parseDate(s) {
+    if (!s) return null;
+    var p = String(s).split('-');
+    if (p.length < 3) return null;
+    var y = Number(p[0]), m = Number(p[1]), d = Number(p[2]);
+    if (!y || !m || !d) return null;
+    var t = Date.UTC(y, m - 1, d);
+    var dt = new Date(t);
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== m - 1 || dt.getUTCDate() !== d) return null;
+    return t;
+  }
+  function monthsBetween(a, b) {
+    var d = new Date(a), e = new Date(b);
+    var m = (e.getUTCFullYear() - d.getUTCFullYear()) * 12 + (e.getUTCMonth() - d.getUTCMonth());
+    if (e.getUTCDate() < d.getUTCDate()) m -= 1;
+    return m;
+  }
+  function iso(t) {
+    var d = new Date(t);
+    return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+  }
+
+  function bracketFor(taxable) {
+    for (var i = 0; i < BRACKETS.length; i++) {
+      if (taxable <= BRACKETS[i].limit) return BRACKETS[i];
+    }
+    return BRACKETS[BRACKETS.length - 1];
+  }
+  function baseTax(taxable) {
+    if (taxable <= 0) return 0;
+    var b = bracketFor(taxable);
+    return Math.max(0, Math.floor(taxable * b.rate - b.cut + 1e-4));
+  }
+  /* 중과: 과세표준 × (기본세율 + 가산) − 누진공제 */
+  function surchargeTax(taxable, extra) {
+    if (taxable <= 0) return 0;
+    var b = bracketFor(taxable);
+    return Math.max(0, Math.floor(taxable * (b.rate + extra) - b.cut + 1e-4));
+  }
+
+  /* 장기보유특별공제 (2028년부터 장기거주 소득공제) */
+  function ltRate(rule, holdMonths, resideMonths, isOneHouse, isSurcharge) {
+    if (isSurcharge) return { hold: 0, reside: 0, rate: 0, label: '중과 대상 — 배제' };
+    if (holdMonths < RULES.minHoldForLt) return { hold: 0, reside: 0, rate: 0, label: '보유 3년 미만 — 없음' };
+    var hy = Math.floor(holdMonths / 12);
+    var ry = Math.floor(resideMonths / 12);
+    var hold = 0, reside = 0, rate = 0;
+    if (isOneHouse && resideMonths >= RULES.minResideForTable2) {
+      if (rule === 'current') {
+        hold = 0.04 * Math.min(hy, 10);
+        reside = 0.04 * Math.min(ry, 10);
+      } else if (rule === '2028') {
+        hold = 0.02 * Math.min(hy, 10);
+        reside = 0.06 * Math.min(ry, 10);
+      } else {
+        hold = 0;
+        reside = 0.08 * Math.min(ry, 10);
+      }
+      rate = Math.min(0.80, hold + reside);
+      return { hold: hold, reside: reside, rate: rate, label: '표2 (1세대 1주택)' };
+    }
+    /* 표1 / 그 밖의 주택 */
+    if (rule === 'current') {
+      rate = 0.02 * Math.min(hy, 15);
+      return { hold: rate, reside: 0, rate: rate, label: '표1 (보유기간)' };
+    }
+    if (rule === '2028') {
+      hold = 0.01 * Math.min(hy, 15);
+      reside = 0.02 * Math.min(ry, 15);
+      rate = Math.max(hold, reside);
+      return { hold: hold, reside: reside, rate: rate, label: (reside > hold ? '거주기간' : '보유기간') + ' 중 큰 것' };
+    }
+    rate = 0.02 * Math.min(ry, 15);
+    return { hold: 0, reside: rate, rate: rate, label: '거주기간' };
+  }
+
+  function readForm() {
+    var acqT = parseDate(el('acq-date').value);
+    var saleT = parseDate(el('sale-date').value);
+    return {
+      sale: Math.max(0, num(el('sale').value) * W),
+      acq: Math.max(0, num(el('acq').value) * W),
+      cost: Math.max(0, num(el('cost').value) * W),
+      acqT: acqT,
+      saleT: saleT,
+      resideMonths: Math.round(Math.max(0, num(el('reside').value)) * 12),
+      houses: el('houses').value || '1',
+      adjusted: el('adjusted').value === 'yes',
+      mode: MODES[el('mode').value] ? el('mode').value : '2027',
+      relief: RELIEF[el('relief').value] ? el('relief').value : 'none'
+    };
+  }
+
+  function compute(p, modeKey) {
+    var mode = MODES[modeKey || p.mode];
+    var isOneHouse = p.houses === '1';
+    var isMulti = p.houses === '2' || p.houses === '3';
+    var holdMonths = (p.acqT !== null && p.saleT !== null && p.saleT > p.acqT) ? monthsBetween(p.acqT, p.saleT) : 0;
+    var resideMonths = clamp(p.resideMonths, 0, holdMonths || 480);
+    var gain = Math.max(0, p.sale - p.acq - p.cost);
+
+    var isExempt = isOneHouse && holdMonths >= RULES.minHoldStep && p.sale <= RULES.bissceLimit && gain > 0;
+    var isHighValue = isOneHouse && holdMonths >= RULES.minHoldStep && p.sale > RULES.bissceLimit;
+    var highRatio = isHighValue ? (p.sale - RULES.bissceLimit) / p.sale : 1;
+    var taxableGain = isExempt ? 0 : gain * highRatio;
+
+    var isSurcharge = p.adjusted && isMulti && holdMonths >= RULES.minHoldStep;
+    var isShort = holdMonths < RULES.minHoldStep;
+    var lt = ltRate(mode.ltRule, holdMonths, resideMonths, isOneHouse, isSurcharge);
+    var ltCap = mode.cap;
+    var ltAmount = Math.min(taxableGain * lt.rate, ltCap);
+    var ltLimited = taxableGain * lt.rate > ltCap;
+
+    var incomeAmount = Math.max(0, taxableGain - ltAmount); /* 양도소득금액 */
+
+    /* 양도소득 기본공제 */
+    var deduction, deductionKind;
+    if (mode.deduction === '2026') {
+      deduction = RULES.baseDeduction; deductionKind = '일반 250만원';
+    } else if (isOneHouse && Math.floor(resideMonths / 12) >= 10 && p.sale > 0 && p.sale <= RULES.longResidentLimit && !isExempt) {
+      deduction = RULES.longResidentDeduction; deductionKind = '장기거주 1주택 2,500만원';
+    } else {
+      deduction = RULES.baseDeduction; deductionKind = '일반 250만원';
+    }
+    deduction = Math.min(deduction, incomeAmount);
+    var base = Math.max(0, incomeAmount - deduction); /* 과세표준 */
+
+    var surchargeExtra = 0;
+    var applied = '';
+    var tax = 0;
+    if (isShort) {
+      var sRate = holdMonths < 12 ? RULES.short1 : RULES.short2;
+      var shortTax = Math.floor(base * sRate);
+      tax = shortTax;
+      applied = '단기 ' + Math.round(sRate * 100) + '%';
+      if (p.adjusted && isMulti) {
+        var fullExtra = p.houses === '3' ? 0.30 : 0.20;
+        var sur = surchargeTax(base, fullExtra);
+        if (sur > tax) {
+          tax = sur;
+          surchargeExtra = fullExtra;
+          applied = '중과 +' + Math.round(fullExtra * 100) + '%p';
+        }
+      }
+    } else if (isSurcharge) {
+      surchargeExtra = p.houses === '3' ? mode.surcharge3 : mode.surcharge2;
+      tax = surchargeTax(base, surchargeExtra);
+      var b = bracketFor(base);
+      applied = '기본 ' + Math.round(b.rate * 100) + '% + 중과 ' + Math.round(surchargeExtra * 100) + '%p';
+    } else {
+      tax = baseTax(base);
+      var b2 = bracketFor(base);
+      applied = base > 0 ? '기본 ' + Math.round(b2.rate * 100) + '%' : '—';
+    }
+
+    /* 감면: 1세대 1주택·2027/2028·비과세 아님 */
+    var reliefAmount = 0, reliefLabel = '—';
+    var rel = RELIEF[p.relief] || RELIEF.none;
+    if (p.relief !== 'none' && isOneHouse && !isExempt && (modeKey === '2027' || modeKey === '2028') && tax > 0) {
+      var rRate = modeKey === '2027' ? rel.rate2027 : rel.rate2028;
+      var rCap = modeKey === '2027' ? rel.cap2027 : rel.cap2028;
+      if (rRate) {
+        reliefAmount = Math.min(Math.floor(tax * rRate), rCap, tax);
+        reliefLabel = rel.label + ' ' + Math.round(rRate * 100) + '% (한도 ' + shortWon(rCap) + ')';
+      }
+    } else if (p.relief !== 'none' && (modeKey === '2026' || modeKey === '2029')) {
+      reliefLabel = '2026·2029년 양도분 — 감면 없음';
+    }
+    var taxAfter = Math.max(0, tax - reliefAmount);
+    var local = Math.floor(taxAfter * RULES.localRate);
+    var total = taxAfter + local;
+
+    var holdYears = Math.floor(holdMonths / 12);
+    var holdRem = holdMonths % 12;
+    var resideYears = Math.floor(resideMonths / 12);
+
+    return {
+      modeKey: modeKey || p.mode,
+      mode: mode,
+      isOneHouse: isOneHouse,
+      isMulti: isMulti,
+      holdMonths: holdMonths,
+      holdYears: holdYears,
+      holdRem: holdRem,
+      resideMonths: resideMonths,
+      resideYears: resideYears,
+      gain: gain,
+      isExempt: isExempt,
+      isHighValue: isHighValue,
+      highRatio: highRatio,
+      taxableGain: taxableGain,
+      isSurcharge: isSurcharge,
+      isShort: isShort,
+      lt: lt,
+      ltAmount: ltAmount,
+      ltLimited: ltLimited,
+      incomeAmount: incomeAmount,
+      deduction: deduction,
+      deductionKind: deductionKind,
+      base: base,
+      surchargeExtra: surchargeExtra,
+      applied: applied,
+      tax: tax,
+      reliefAmount: reliefAmount,
+      reliefLabel: reliefLabel,
+      taxAfter: taxAfter,
+      local: local,
+      total: total,
+      effective: gain > 0 ? total / gain : 0
+    };
+  }
+
+  function row(label, value, cls) {
+    return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
+  }
+
+  function render() {
+    var p = readForm();
+    var r = compute(p, p.mode);
+
+    el('hero-value').textContent = r.isExempt ? '0원 (비과세)' : won(r.total);
+    el('hero-sub').textContent = r.isExempt
+      ? '1세대 1주택 · 보유 2년 이상 · 양도가액 12억원 이하 → 양도소득세 비과세'
+      : (r.gain > 0
+        ? '양도차익 ' + shortWon(r.gain) + ' · 과세표준 ' + shortWon(r.base) + ' · 양도세 ' + shortWon(r.taxAfter) + ' + 지방소득세 ' + shortWon(r.local) + ' (' + r.mode.label + ')'
+        : '양도차익이 없어 세액이 0원입니다 (양도가액·취득가액·필요경비 확인)');
+
+    /* badges */
+    var badges = [];
+    if (r.isExempt) badges.push({ cls: 'ok', text: '1세대 1주택 비과세 (12억원 이하)' });
+    if (r.isHighValue) badges.push({ cls: 'info', text: '고가주택 — 과세 비율 ' + pct(r.highRatio, 1) + ' (12억원 초과분)' });
+    if (r.isSurcharge) badges.push({ cls: 'warn', text: '조정대상지역 다주택 중과 — ' + (p.houses === '3' ? '3주택 이상' : '2주택') + ' +' + Math.round(r.surchargeExtra * 100) + '%p, 장특공제 배제' });
+    else if (r.isMulti && p.adjusted) badges.push({ cls: 'info', text: '조정대상지역 다주택이지만 보유 2년 미만 — 단기세율과 비교' });
+    else if (r.isMulti) badges.push({ cls: 'info', text: '비조정대상지역 다주택 — 중과 없음, 표1 장특공제' });
+    if (r.isShort) badges.push({ cls: 'danger', text: '보유 2년 미만 — 단기세율 ' + (r.holdMonths < 12 ? '70%' : '60%') });
+    if (r.isOneHouse && !r.isShort && r.resideMonths >= RULES.minResideForTable2) badges.push({ cls: 'ok', text: '표2 장특공제 — 보유 ' + pct(r.lt.hold, 0) + ' + 거주 ' + pct(r.lt.reside, 0) + ' = ' + pct(r.lt.rate, 0) });
+    else if (!r.isExempt && r.lt.rate > 0) badges.push({ cls: 'info', text: r.lt.label + ' — 장특공제 ' + pct(r.lt.rate, 0) });
+    if (r.deductionKind.indexOf('장기거주') === 0) badges.push({ cls: 'ok', text: '장기거주 1주택 기본공제 2,500만원 (거주 ' + r.resideYears + '년)' });
+    if (r.reliefAmount > 0) badges.push({ cls: 'ok', text: '감면 ' + shortWon(r.reliefAmount) + ' — ' + r.reliefLabel });
+    el('hcg-badges').innerHTML = badges.map(function (b) {
+      return '<span class="badge ' + b.cls + '">' + b.text + '</span>';
+    }).join('');
+
+    /* bars */
+    var maxV = Math.max(r.gain, r.taxableGain, r.base, r.taxAfter, 1);
+    function bar(label, val, cls) {
+      var p2 = clamp(val / maxV * 100, val > 0 ? 1 : 0, 100);
+      return '<div class="bar-row"><div class="bar-head"><span>' + label + '</span><span class="bar-val">' + shortWon(val) + '</span></div>' +
+        '<div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + p2.toFixed(1) + '%"></div></div></div>';
+    }
+    var bars = '';
+    bars += bar('양도차익', r.gain, 'muted');
+    bars += bar('과세 양도차익', r.taxableGain, 'neutral');
+    bars += bar('과세표준', r.base, 'neutral');
+    bars += bar('양도소득세', r.taxAfter, 'bad');
+    bars += bar('총 납부세액 (지방세 포함)', r.total, 'bad');
+    el('hcg-bars').innerHTML = r.isExempt ? '' : bars;
+
+    /* detail */
+    var t = '';
+    t += row('양도가액', won(p.sale));
+    t += row('취득가액', '- ' + won(p.acq));
+    t += row('필요경비', '- ' + won(p.cost));
+    t += row('양도차익', won(r.gain), 'is-key');
+    t += row('보유기간', r.holdYears + '년 ' + r.holdRem + '개월 (' + fmt(r.holdMonths) + '개월)');
+    t += row('거주기간', r.resideYears + '년 ' + (r.resideMonths % 12) + '개월');
+    if (r.isExempt) {
+      t += row('1세대 1주택 비과세', '적용 — 양도소득세 0원', 'is-win');
+    } else {
+      if (r.isHighValue) t += row('고가주택 과세 비율 (양도가액 − 12억) ÷ 양도가액', pct(r.highRatio, 2) + ' → 과세 양도차익 ' + won(r.taxableGain));
+      if (r.isSurcharge) t += row('조정대상지역 다주택 중과', '장기보유특별공제 배제, 가산 +' + Math.round(r.surchargeExtra * 100) + '%p');
+      t += row('장기보유특별공제 — ' + r.lt.label + ' (' + pct(r.lt.rate, 1) + (r.lt.rate > 0 && r.lt.reside > 0 && r.lt.hold > 0 ? ', 보유 ' + pct(r.lt.hold, 0) + ' + 거주 ' + pct(r.lt.reside, 0) : '') + ')', '- ' + won(r.ltAmount));
+      if (r.ltLimited) t += row('장기거주 소득공제 한도 적용 (' + shortWon(r.mode.cap) + ')', won(r.ltAmount));
+      t += row('양도소득금액', won(r.incomeAmount), 'is-key');
+      t += row('양도소득 기본공제 — ' + r.deductionKind, '- ' + won(r.deduction));
+      t += row('과세표준', won(r.base), 'is-key');
+      t += row('적용 세율', r.applied);
+      t += row('산출세액', won(r.tax), 'is-key');
+      if (r.reliefAmount > 0) t += row('감면 — ' + r.reliefLabel, '- ' + won(r.reliefAmount));
+      t += row('양도소득세 (감면 후)', won(r.taxAfter), 'is-win');
+      t += row('개인지방소득세 (양도소득세의 10%)', won(r.local));
+      t += row('총 납부세액', won(r.total), 'is-win');
+      if (r.gain > 0) t += row('양도차익 대비 실효세율', pct(r.effective, 1));
+      if (r.resideMonths >= 120 && r.isOneHouse && r.modeKey === '2026') t += row('참고 — 2027년 이후 양도 시', '장기거주 1주택 기본공제 2,500만원 적용 가능');
+    }
+    el('detail-body').innerHTML = t;
+    el('detail-caption').textContent = '양도소득세 계산 명세 — ' + r.mode.full + ' · 1세대 ' + (p.houses === '3' ? '3주택 이상' : p.houses + '주택') + ' · ' + (p.adjusted ? '조정대상지역' : '비조정대상지역');
+    el('hcg-note').textContent = '양도일은 잔금일과 등기접수일 중 빠른 날입니다. 2027·2028년 다주택 완화와 2026년 양도분 특례는 「보유기간 등을 고려하여 대통령령으로 정하는 주택」(정부안 기준 보유 2년 이상)이 대상이며, 시행령에서 세부 요건이 확정됩니다. 이 계산기는 표2 거주요건(2년)을 충족한 1세대 1주택을 전제로 합니다.';
+
+    /* compare by mode */
+    var modes = ['2026', '2027', '2028', '2029'];
+    var cbody = '';
+    var best = null;
+    modes.forEach(function (mk) {
+      var q = compute(p, mk);
+      if (!best || q.total < best.total) best = { key: mk, total: q.total };
+    });
+    modes.forEach(function (mk) {
+      var q = compute(p, mk);
+      var isSel = mk === p.mode;
+      var ltTxt = q.isExempt ? '비과세' : pct(q.lt.rate, 0);
+      var surTxt = q.isExempt ? '—' : (q.surchargeExtra > 0 ? '+' + Math.round(q.surchargeExtra * 100) + '%p' : '없음');
+      cbody += '<tr' + (isSel ? ' class="is-selected"' : '') + '><td>' + MODES[mk].label + (isSel ? ' (지금 입력)' : '') + '</td>' +
+        '<td class="amt">' + ltTxt + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '—' : shortWon(q.deduction)) + '</td>' +
+        '<td class="amt">' + surTxt + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '0원' : shortWon(q.taxAfter)) + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '0원' : shortWon(q.local)) + '</td>' +
+        '<td class="amt"><strong>' + (q.isExempt ? '0원' : shortWon(q.total)) + '</strong></td></tr>';
+    });
+    el('compare-body').innerHTML = cbody;
+    el('compare-caption').textContent = '양도 시기별 비교 — 양도가액 ' + shortWon(p.sale) + ' · 취득가액 ' + shortWon(p.acq) + ' · 보유 ' + r.holdYears + '년 · 거주 ' + r.resideYears + '년 · 1세대 ' + (p.houses === '3' ? '3주택 이상' : p.houses + '주택') + ' · ' + (p.adjusted ? '조정대상지역' : '비조정대상지역');
+    if (r.isExempt) {
+      el('compare-note').textContent = '1세대 1주택 비과세(12억원 이하)에 해당해 모든 시기에서 양도소득세가 0원입니다.';
+    } else {
+      var seq = modes.map(function (mk) { return { key: mk, total: compute(p, mk).total }; });
+      var low = seq.reduce(function (a, b) { return b.total < a.total ? b : a; });
+      var high = seq.reduce(function (a, b) { return b.total > a.total ? b : a; });
+      el('compare-note').textContent = '지금 조건에서 가장 낮은 시기는 ' + MODES[low.key].label + ' (' + won(low.total) + '), 가장 높은 시기는 ' + MODES[high.key].label + ' (' + won(high.total) + ')이며 차이는 ' + won(high.total - low.total) + '입니다. 지방소득세 10% 포함, 현재 선택한 감면 옵션을 2027·2028년에만 반영했습니다.';
+    }
+
+    /* sale price table */
+    var sbody = '';
+    var prices = [800000000, 1000000000, 1200000000, 1500000000, 2000000000, 3000000000, 4000000000];
+    if (p.sale > 0 && prices.indexOf(p.sale) < 0) prices.push(p.sale);
+    prices.sort(function (a, b) { return a - b; });
+    prices.forEach(function (sp) {
+      var q = compute({
+        sale: sp, acq: p.acq, cost: p.cost, acqT: p.acqT, saleT: p.saleT,
+        resideMonths: p.resideMonths, houses: p.houses, adjusted: p.adjusted, mode: p.mode, relief: p.relief
+      }, p.mode);
+      var isSel = Math.abs(sp - p.sale) < 1;
+      sbody += '<tr' + (isSel ? ' class="is-selected"' : '') + '><td>' + shortWon(sp) + (isSel ? ' (지금 입력)' : '') + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '비과세' : shortWon(q.taxableGain)) + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '—' : shortWon(q.ltAmount)) + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '—' : shortWon(q.base)) + '</td>' +
+        '<td class="amt">' + (q.isExempt ? '—' : q.applied) + '</td>' +
+        '<td class="amt"><strong>' + (q.isExempt ? '0원' : shortWon(q.total)) + '</strong></td></tr>';
+    });
+    el('sale-body').innerHTML = sbody;
+    el('sale-caption').textContent = '양도가액별 세액 — ' + r.mode.label + ' · 취득가액 ' + shortWon(p.acq) + ' · 필요경비 ' + shortWon(p.cost) + ' · 보유 ' + r.holdYears + '년 · 거주 ' + r.resideYears + '년';
+  }
+
+  window.HCG = {
+    RULES: RULES,
+    BRACKETS: BRACKETS,
+    MODES: MODES,
+    RELIEF: RELIEF,
+    bracketFor: bracketFor,
+    baseTax: baseTax,
+    surchargeTax: surchargeTax,
+    ltRate: ltRate,
+    monthsBetween: monthsBetween,
+    compute: compute,
+    readForm: readForm,
+    render: render
+  };
+
+  var form = el('hcg-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+  }
+  var resetBtn = el('reset-btn');
+  if (resetBtn) resetBtn.addEventListener('click', function () {
+    setTimeout(render, 0);
+  });
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 토글 */
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved) root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  var themeBtn = el('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    themeBtn.setAttribute('aria-pressed', next === 'light' ? 'true' : 'false');
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
