@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+  <meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E" />
+  <meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026·2027 주택 매수 vs 전세·월세 순자산 비교 계산기 | 손익분기</title>
+<meta name="description" content="매매가·자기자본·금리·집값 상승률을 넣으면 2026년 취득세와 중개수수료, 주담대 원리금, 보유세·관리비, 전세대출 이자, 월세 세액공제까지 반영해 매수·전세·월세의 거주기간별 순자산과 손익분기를 비교합니다.">
+<meta name="keywords" content="매수 전세 비교 계산기, 집 사는게 나을까 전세가 나을까, 매수 vs 월세, 주택 매수 손익분기, 취득세 계산, 주담대 이자 계산, 전세대출 이자, 월세 세액공제 17%, 전세 보증금 기회비용, 2026 주담대 금리, 집값 상승률, 내 집 마련 계산기">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="주택 매수 vs 전세·월세 — 거주기간별 순자산과 손익분기">
+<meta property="og:description" content="취득세·중개수수료·주담대 이자·보유세·관리비·월세 세액공제·기회비용을 반영해 매수·전세·월세의 N년 뒤 순자산을 비교하고 손익분기 연수를 계산합니다.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026 주택 매수 vs 전세·월세 순자산 비교 계산기">
+<meta name="twitter:description" content="매매가·자기자본·금리·상승률로 매수·전세·월세의 거주기간별 순자산과 손익분기를 한 번에 비교합니다.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865"
+     crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/#app",
+      "name": "2026·2027 주택 매수 vs 전세·월세 순자산 비교 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "HousingCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "매매가·자기자본·주담대 금리·전세보증금·월세·집값 상승률·기회수익률을 넣으면 2026년 취득세(표준세율·조정대상지역 중과)와 매매 중개수수료, 주담대 원리금, 보유세·관리비, 전세대출 이자, 월세 세액공제(17%·15%)까지 반영해 매수·전세·월세의 거주기간별 최종 순자산과 손익분기 연수를 비교합니다.",
+      "featureList": [
+        "취득세 표준세율 1~3%(6억·9억 구간)와 조정대상지역 2주택 8%·3주택 이상 12%, 지방교육세·농어촌특별세 자동 계산",
+        "매매 중개수수료 상한요율(6구간 0.4~0.7%)과 매도 시 중개수수료 반영",
+        "주담대 원리금균등 월 상환액·총 이자·남은 대출잔액 (2026년 12월 17일 5대 은행 금리 반영, 기본 5.00%)",
+        "보유세율(재산세 등)·관리비·수선비 반영, 집값 상승률 가정",
+        "전세보증금·전세대출 비율·금리(2026년 12월 시중은행 4%대 중반)로 월 이자 계산",
+        "월세 세액공제(총급여 5,500만원 이하 17%·8,000만원 이하 15%, 연 1,000만원 한도, 지방소득세 효과 포함)",
+        "같은 자기자본을 기회수익률(세후)로 운용했다면 얻었을 수익까지 반영한 매수·전세·월세 순자산 비교",
+        "거주기간 1~30년별 순자산 표와 매수 우위 손익분기 연수",
+        "집값 상승률 0~5% × 기회수익률 2~5% 손익분기 민감도 표"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "주택 매수 vs 전세·월세 순자산 비교 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/rent-vs-buy/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "매수와 전세·월세 중 무엇이 유리한지는 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "매수·전세·월세를 모두 같은 자기자본(현금)에서 시작해, 거주기간 동안 나가는 모든 현금 유출(취득세·중개수수료·대출 원리금·이자·보유세·관리비·월세)을 기회수익률로 운용했더라면 얻었을 수익까지 반영하고, 기간 말에 매수는 집값 상승분에서 매도비용과 남은 대출을 뺀 순자산, 전세·월세는 보증금 반환을 더한 순자산을 비교합니다. 셋 중 최종 순자산이 가장 큰 쪽이 유리합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "취득세는 얼마나 드나요? 2026년 세율이 궁금합니다.",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 취득세는 지방세법 제11조 표준세율로 6억원 이하 1%, 6억~9억원 (취득가액×2/3억−3)%, 9억원 초과 3%이고, 여기에 지방교육세(세율의 10%, 8% 이상이면 0.4%)와 85㎡ 초과 주택 농어촌특별세(표준 0.2%, 8%면 0.6%, 12%면 1.0%)가 붙습니다. 조정대상지역 2주택은 8%, 3주택 이상과 4주택 이상은 12%입니다. 7억원 1주택이면 취득세율 1.667%로 취득세 1,167만원·지방교육세 117만원·농특세 140만원 등 약 1,423만원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "주담대 금리는 얼마로 넣어야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 17일 기준 5대 은행(KB·신한·하나·우리·NH) 주택담보대출은 6개월 변동형 연 4.45~6.75%, 5년 고정형 연 4.20~6.18%입니다. 11월 신규취급액 코픽스는 3.74%로 2년 11개월 만에 가장 높았고, 한국은행은 11월 26일 기준금리를 3.25%로 올렸습니다. 변동형이 고정형보다 높은 금리 역전이 이어지고 있습니다. 이 계산기는 기본값 5.00%를 쓰며, 본인 견적에 맞게 바꿔 넣으면 됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "월세 세액공제는 계산에 어떻게 반영되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 귀속 기준 무주택 세대주(요건을 충족한 세대원)로서 총급여 8,000만원 이하(종합소득금액 7,000만원 이하) 근로자가 국민주택규모(85㎡) 이하 또는 기준시가 4억원 이하 주택에 월세를 내면 연 1,000만원 한도로 총급여 5,500만원 이하 17%, 5,500만원 초과~8,000만원 이하 15%를 세액공제합니다. 이 계산기는 공제액에 지방소득세 효과 10%를 더해 월 주거비에서 차감합니다. 2027년 1월 1일 이후 내는 월세부터는 한도가 연 1,400만원으로 늘고 청년(15~34세)은 17%가 적용됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "집값 상승률과 기회수익률은 어떤 값을 넣어야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "기본값은 집값 상승률 연 3.0%, 기회수익률(세후) 연 3.5%입니다. 집값 상승률은 지역별 최근 상승률이나 주택 매매가격지수의 장기 평균을, 기회수익률은 예금·채권·ETF 등으로 운용했을 때 기대하는 세후 수익률을 넣으세요. 아래 민감도 표에서 상승률 0~5%와 수익률 2~5% 조합별 손익분기 연수를 함께 볼 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "손익분기 보유기간은 어떻게 나오나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보유 기간 1~30년의 해마다 세 가지 방식의 순자산을 계산해, 매수 순자산이 전세·월세 중 큰 값 이상이 되는 첫 해를 손익분기로 표시합니다. 대출금리가 높고 집값 상승률이 기회수익률보다 낮으면 손익분기는 10년을 넘기거나 30년 안에 오지 않을 수 있고, 상승률이 높으면 5년 안쪽으로 당겨집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "전세대출 이자와 보증금 기회비용은 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "전세는 전세보증금에 전세대출 비율(기본 80%)을 곱한 금액을 대출하고 이자를 월 단위로 냅니다. 전세대출 금리는 2026년 12월 기준 시중은행 전세자금대출이 연 4.64~6.52%(KB 4.71~6.11%, 신한 4.64~5.94%, 하나 4.74~5.54%, 우리 4.92~6.52%, NH 3.85~6.55%)이고, 버팀목 전세대출은 연 2.5~3.5%(청년 2.2~3.3%, 신혼 1.9~3.3%)입니다. 전세·월세 보증금과 매수 자기자본은 모두 기회수익률로 운용했더라면 얻었을 수익을 포기하는 것으로 계산에 반영됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "이 계산기에 반영하지 않은 것은 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "양도소득세(1세대 1주택 12억원 이하 비과세를 가정), 종합부동산세, 전세보증보험료·보증료, DSR·LTV·스트레스 DSR 같은 대출 규제, 인지세·등기비·감정료 등 대출 실행비용, 생애최초 등 취득세 감면, 이사비와 임대차 갱신 조건, 지역별 전세가율 차이, 2027년 월세 세액공제 개편(연 1,400만원 한도·청년 17%)은 반영하지 않았습니다. 실제 계약 전에는 대출 은행·세무서·중개사무소에서 조건을 확인하세요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bgrefub)"></rect>
+        <path d="M8 23V14l8-5 8 5v9" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M13 23v-6h6v6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linejoin="round"></path>
+        <defs><linearGradient id="bgrefub" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../jeonse-vs-wolse/">전세 vs 월세</a>
+      <a href="../housing-capital-gains/">양도소득세</a>
+      <a href="../loan-refinance/">대환대출</a>
+      <a href="../../#popular-tools">인기 도구</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M12 2.5v2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026년 12월 17일 주담대·전세대출 금리 반영 · 2026 취득세·중개보수 · 무료</p>
+      <h1>집을 사는 게 나을까,<br><span class="grad">전세·월세가 나을까</span></h1>
+      <p class="lead">
+        매매가·자기자본·금리·집값 상승률을 넣으면
+        <strong>취득세와 중개수수료, 주담대 원리금, 보유세·관리비, 전세대출 이자, 월세 세액공제</strong>까지
+        모두 반영해 <strong>매수·전세·월세의 거주기간별 순자산</strong>을 비교합니다.
+        2026년 말 주담대 고정형은 연 4.20~6.18%, 전세대출은 4%대 중반이고,
+        기준금리는 3.25%까지 올라 있습니다. 거주기간과 가정을 바꿔 가며
+        <strong>손익분기 시점</strong>을 확인해 보세요.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">주담대 <strong>4.20~6.18%</strong> (5년 고정)</span>
+        <span class="chip" role="listitem">취득세 <strong>1~3%</strong> · 조정 2주택 8%</span>
+        <span class="chip" role="listitem">월세 세액공제 <strong>17%</strong></span>
+        <span class="chip" role="listitem">전세대출 <strong>4%대 중반</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">내 조건으로 비교하기</a>
+        <a class="btn btn-ghost" href="#rates">세율·금리 표 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 시뮬레이션입니다. 2026년 12월 17일 시중은행 금리와 2026년 지방세법·조세특례제한법 기준을 반영했으며, 실제 세액·대출 조건은 개별 사실관계에 따라 달라집니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>매수 vs 전세 vs 월세 계산</h2>
+      <p>금액은 만원 단위로 넣으세요. 매매가 7억원이면 70000입니다. 입력 즉시 결과가 바뀝니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>주택·대출·임차 조건</h3>
+        <p>세 가지 방식 모두 같은 <strong>자기자본(현금)</strong>에서 출발한다고 가정합니다. 매수는 취득비용을 낸 뒤 남은 현금을 잔금에 넣고 모자란 만큼 대출합니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="rvb-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 주택 가격과 자기자본</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="price">매매가 (집값)</label>
+                <div class="input-wrap">
+                  <input id="price" type="number" inputmode="numeric" min="0" max="500000" step="100" value="70000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">예: 7억원 = 70000만원. 매도 시점 집값은 상승률로 추계.</p>
+              </div>
+              <div class="field">
+                <label for="cash">자기자본 (보유 현금)</label>
+                <div class="input-wrap">
+                  <input id="cash" type="number" inputmode="numeric" min="0" max="500000" step="100" value="25000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">세 방식 모두 이 현금에서 출발. 매수는 취득비용을 낸 뒤 잔금에 투입.</p>
+              </div>
+              <div class="field">
+                <label for="term">주담대 기간</label>
+                <div class="input-wrap">
+                  <input id="term" type="number" inputmode="numeric" min="1" max="50" step="1" value="30">
+                  <span class="unit">년</span>
+                </div>
+                <p class="hint">원리금균등(매월 같은 금액) 상환.</p>
+              </div>
+            </div>
+            <div class="field-row" style="margin-top:12px">
+              <div class="field">
+                <label for="houses">매수 후 주택 수 (취득세율)</label>
+                <select id="houses">
+                  <option value="1" selected>1주택 (무주택 → 1주택)</option>
+                  <option value="2">2주택</option>
+                  <option value="3">3주택 이상</option>
+                </select>
+                <p class="hint">조정대상지역 2주택은 8%, 3주택 이상은 12%.</p>
+              </div>
+              <div class="field">
+                <label for="adjusted">조정대상지역 주택인가요?</label>
+                <select id="adjusted">
+                  <option value="no" selected>아니오 (비조정대상지역)</option>
+                  <option value="yes">예 (조정대상지역)</option>
+                </select>
+                <p class="hint">1주택은 해당 없음. 2주택 이상만 세율에 반영.</p>
+              </div>
+              <div class="field">
+                <label for="small">전용면적 85㎡ 이하 (국민주택)</label>
+                <select id="small">
+                  <option value="no" selected>아니오 — 85㎡ 초과 (농특세 0.2~1.0%)</option>
+                  <option value="yes">예 — 85㎡ 이하 (농특세 없음)</option>
+                </select>
+                <p class="hint">농어촌특별세는 85㎡ 초과 주택에만 부과.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">② 주담대 금리·보유비용</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="rate">주담대 금리 — 연</label>
+                <div class="input-wrap">
+                  <input id="rate" type="number" inputmode="decimal" min="0" max="20" step="0.01" value="5.00">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">2026-12-17 5대 은행: 변동 4.45~6.75%, 5년 고정 4.20~6.18%.</p>
+              </div>
+              <div class="field">
+                <label for="hold-tax">연 보유세율 (재산세 등)</label>
+                <div class="input-wrap">
+                  <input id="hold-tax" type="number" inputmode="decimal" min="0" max="5" step="0.05" value="0.20">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">매매가 대비 연 보유세. 1주택 재산세 실효는 0.1~0.2% 수준(종부세 제외).</p>
+              </div>
+              <div class="field">
+                <label for="admin-buy">매수 시 월 관리비·수선비</label>
+                <div class="input-wrap">
+                  <input id="admin-buy" type="number" inputmode="numeric" min="0" max="500" step="1" value="18">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">관리비 + 수선충당금·노후 설비 교체비 평균.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">③ 전세 조건</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="jeonse">전세보증금</label>
+                <div class="input-wrap">
+                  <input id="jeonse" type="number" inputmode="numeric" min="0" max="500000" step="100" value="45000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">같은 집을 전세로 들 때의 보증금. 매매가의 65%면 45,500만원.</p>
+              </div>
+              <div class="field">
+                <label for="j-ratio">전세대출 비율</label>
+                <div class="input-wrap">
+                  <input id="j-ratio" type="number" inputmode="numeric" min="0" max="100" step="5" value="80">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">보증금 대비. 은행 전세대출은 보통 보증금의 80%까지.</p>
+              </div>
+              <div class="field">
+                <label for="j-rate">전세대출 금리 — 연</label>
+                <div class="input-wrap">
+                  <input id="j-rate" type="number" inputmode="decimal" min="0" max="20" step="0.01" value="4.50">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">시중은행 4.64~6.52%, 버팀목 2.5~3.5%, 은행 평균 4.04~4.93% (2026-12).</p>
+              </div>
+              <div class="field">
+                <label for="admin-j">전세 시 월 관리비</label>
+                <div class="input-wrap">
+                  <input id="admin-j" type="number" inputmode="numeric" min="0" max="500" step="1" value="12">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">임차인 부담 관리비.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">④ 월세 조건</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="w-deposit">월세 보증금</label>
+                <div class="input-wrap">
+                  <input id="w-deposit" type="number" inputmode="numeric" min="0" max="500000" step="100" value="5000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">월세 계약의 보증금.</p>
+              </div>
+              <div class="field">
+                <label for="rent">월세 — 월</label>
+                <div class="input-wrap">
+                  <input id="rent" type="number" inputmode="numeric" min="0" max="5000" step="5" value="130">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">매달 내는 월세. 세액공제 대상은 연 1,000만원 한도.</p>
+              </div>
+              <div class="field">
+                <label for="admin-w">월세 시 월 관리비</label>
+                <div class="input-wrap">
+                  <input id="admin-w" type="number" inputmode="numeric" min="0" max="500" step="1" value="12">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">임차인 부담 관리비.</p>
+              </div>
+              <div class="field">
+                <label for="salary">월세 세액공제용 총급여 — 연</label>
+                <div class="input-wrap">
+                  <input id="salary" type="number" inputmode="numeric" min="0" max="50000" step="100" value="5000">
+                  <span class="unit">만원</span>
+                </div>
+                <p class="hint">5,500만원 이하 17%, 8,000만원 이하 15%, 초과 시 공제 없음.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <h3 class="group-title">⑤ 가정 — 상승률·기회수익률·거주기간</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="growth">집값 상승률 — 연</label>
+                <div class="input-wrap">
+                  <input id="growth" type="number" inputmode="decimal" min="-10" max="20" step="0.1" value="3.0">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">매도 시점 집값 = 매매가 × (1 + 상승률)^거주기간.</p>
+              </div>
+              <div class="field">
+                <label for="ret">기회수익률 (세후) — 연</label>
+                <div class="input-wrap">
+                  <input id="ret" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="3.5">
+                  <span class="unit">%</span>
+                </div>
+                <p class="hint">예금·채권·ETF 등에 넣었을 때 기대하는 세후 수익률.</p>
+              </div>
+              <div class="field">
+                <label for="years">거주기간</label>
+                <div class="input-wrap">
+                  <input id="years" type="number" inputmode="numeric" min="1" max="30" step="1" value="5">
+                  <span class="unit">년</span>
+                </div>
+                <p class="hint">1~30년. 표에서 다른 기간과 비교.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="rvb-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="hero-label">거주기간 후 순자산 비교 — 가장 유리한 방식</span>
+            <strong class="result-value" id="hero-value">—</strong>
+            <span class="result-sub" id="hero-sub"></span>
+          </div>
+
+          <div class="badges" id="rvb-badges"></div>
+
+          <div class="bars" id="rvb-bars"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption id="detail-caption">매수·전세·월세 계산 명세</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액·값</th></tr></thead>
+              <tbody id="detail-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="rvb-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="period">
+    <div class="section-head">
+      <h2>거주기간별 순자산 비교</h2>
+      <p>지금 입력한 조건 그대로, 거주기간만 바꾼 순자산입니다. 굵은 표시가 가장 유리한 방식이고, 지금 선택한 기간은 배경으로 강조했습니다.</p>
+    </div>
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption id="period-caption">거주기간별 순자산</caption>
+          <thead>
+            <tr>
+              <th scope="col">거주기간</th>
+              <th scope="col" class="amt">매수 순자산</th>
+              <th scope="col" class="amt">전세 순자산</th>
+              <th scope="col" class="amt">월세 순자산</th>
+              <th scope="col" class="amt">가장 유리한 쪽</th>
+              <th scope="col" class="amt">매수 − 전세</th>
+            </tr>
+          </thead>
+          <tbody id="period-body"></tbody>
+        </table>
+      </div>
+      <p class="note" id="period-note"></p>
+    </div>
+  </section>
+
+  <section class="shell" id="sensitivity">
+    <div class="section-head">
+      <h2>손익분기 민감도 — 집값 상승률 × 기회수익률</h2>
+      <p>다른 조건은 그대로 두고 두 가정만 바꿨을 때, 매수 순자산이 전세·월세 중 유리한 쪽을 처음 따라잡는 거주기간(년)입니다. "—"는 30년 안에 따라잡지 못한다는 뜻입니다.</p>
+    </div>
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>매수 우위 손익분기 연수 (행: 집값 상승률, 열: 기회수익률)</caption>
+          <thead>
+            <tr>
+              <th scope="col">집값 상승률</th>
+              <th scope="col" class="amt">기회수익률 2%</th>
+              <th scope="col" class="amt">3%</th>
+              <th scope="col" class="amt">4%</th>
+              <th scope="col" class="amt">5%</th>
+            </tr>
+          </thead>
+          <tbody id="sens-body"></tbody>
+        </table>
+      </div>
+      <p class="table-note">표의 값은 지금 입력한 매매가·자기자본·금리·전세·월세 조건을 그대로 두고 상승률과 기회수익률만 바꾼 결과입니다.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="rates">
+    <div class="section-head">
+      <h2>계산 근거가 되는 세율·금리·공제표</h2>
+      <p>지방세법 제11조·제111조·제111조의2, 공인중개사법 시행규칙 별표1, 조세특례제한법 제95조의2, 2026년 12월 17일 시중은행 금리 공시. 확인일 2026년 12월 23일.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>2026년 취득세율 (지방세법 제11조, 주택)</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col" class="amt">취득세율</th><th scope="col" class="amt">지방교육세</th><th scope="col" class="amt">농어촌특별세 (85㎡ 초과)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1주택·비조정 2주택, 6억원 이하</th><td class="amt">1%</td><td class="amt">0.1%</td><td class="amt">0.2%</td></tr>
+            <tr><th scope="row">1주택·비조정 2주택, 6억 초과~9억 이하</th><td class="amt">(가액×2/3억−3)%</td><td class="amt">세율×0.1</td><td class="amt">0.2%</td></tr>
+            <tr><th scope="row">1주택·비조정 2주택, 9억원 초과</th><td class="amt">3%</td><td class="amt">0.3%</td><td class="amt">0.2%</td></tr>
+            <tr class="is-key"><th scope="row">조정대상지역 2주택</th><td class="amt">8%</td><td class="amt">0.4%</td><td class="amt">0.6%</td></tr>
+            <tr><th scope="row">3주택 이상(조정 여부 무관)·4주택 이상</th><td class="amt">12%</td><td class="amt">0.4%</td><td class="amt">1.0%</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">7억원 1주택(85㎡ 초과)이면 취득세율 1.667%(취득세 1,166.7만원) + 지방교육세 116.7만원 + 농특세 140만원 = 약 1,423만원입니다. 생애최초·지방 이전 등 감면은 반영하지 않았습니다. 일시적 2주택은 1주택으로 계산합니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>주택 매매 중개수수료(복비) 상한요율 (공인중개사법 시행규칙 별표1)</caption>
+          <thead><tr><th scope="col">거래금액</th><th scope="col" class="amt">상한요율</th><th scope="col" class="amt">한도액</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">5,000만원 미만</th><td class="amt">0.6%</td><td class="amt">25만원</td></tr>
+            <tr><th scope="row">5,000만원~2억원 미만</th><td class="amt">0.5%</td><td class="amt">80만원</td></tr>
+            <tr><th scope="row">2억원~9억원 미만</th><td class="amt">0.4%</td><td class="amt">—</td></tr>
+            <tr><th scope="row">9억원~12억원 미만</th><td class="amt">0.5%</td><td class="amt">—</td></tr>
+            <tr><th scope="row">12억원~15억원 미만</th><td class="amt">0.6%</td><td class="amt">—</td></tr>
+            <tr><th scope="row">15억원 이상</th><td class="amt">0.7%</td><td class="amt">—</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">매수 시 매매가, 매도 시 매도가(상승 반영)에 각각 상한요율을 적용하고 부가세 10%를 더했습니다. 실제 요율은 협의로 정해집니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>2026년 12월 17일 주담대·전세대출 금리 (연)</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col" class="amt">금리</th><th scope="col">기준</th></tr></thead>
+          <tbody>
+            <tr class="is-key"><th scope="row">5대 은행 주담대 — 6개월 변동</th><td class="amt">4.45~6.75%</td><td>KB·신한·하나·우리·NH, 12월 17일</td></tr>
+            <tr class="is-key"><th scope="row">5대 은행 주담대 — 5년 고정(혼합형)</th><td class="amt">4.20~6.18%</td><td>같은 날. 변동형보다 0.25~0.57%p 낮음</td></tr>
+            <tr><th scope="row">코픽스 (11월 신규취급액)</th><td class="amt">3.74%</td><td>전월 +0.12%p, 2년 11개월 만에 최고</td></tr>
+            <tr><th scope="row">한국은행 기준금리</th><td class="amt">3.25%</td><td>2026년 11월 26일 0.25%p 인상</td></tr>
+            <tr><th scope="row">시중은행 전세자금대출 (5대 은행)</th><td class="amt">4.64~6.52%</td><td>KB 4.71~6.11 · 신한 4.64~5.94 · 하나 4.74~5.54 · 우리 4.92~6.52 · NH 3.85~6.55</td></tr>
+            <tr><th scope="row">전세대출 은행 평균 (10월 취급분)</th><td class="amt">4.04~4.93%</td><td>은행연합회 소비자포털, 신한 4.93%·KB 4.63%·하나 4.04%</td></tr>
+            <tr><th scope="row">버팀목 전세대출 (기금)</th><td class="amt">2.5~3.5%</td><td>청년 2.2~3.3% · 신혼 1.9~3.3% (2026-10-19 고시)</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">주담대는 기본값 5.00%, 전세대출은 4.50%로 두었습니다. 본인 견적에 맞게 입력값을 바꾸세요. 코픽스가 오르면 변동형 주담대·전세대출 금리도 재산정 시점에 따라 오릅니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>월세 세액공제 (조세특례제한법 제95조의2, 2026년 귀속)</caption>
+          <thead><tr><th scope="col">총급여 (종합소득금액)</th><th scope="col" class="amt">공제율</th><th scope="col" class="amt">공제 대상 월세 한도</th><th scope="col" class="amt">최대 공제액</th></tr></thead>
+          <tbody>
+            <tr class="is-key"><th scope="row">5,500만원 이하 (4,500만원 이하)</th><td class="amt">17%</td><td class="amt">연 1,000만원</td><td class="amt">170만원</td></tr>
+            <tr><th scope="row">5,500만원 초과~8,000만원 이하 (7,000만원 이하)</th><td class="amt">15%</td><td class="amt">연 1,000만원</td><td class="amt">150만원</td></tr>
+            <tr><th scope="row">8,000만원 초과 또는 종합소득금액 7,000만원 초과</th><td class="amt">없음</td><td class="amt">—</td><td class="amt">0원</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">무주택 세대주(요건 충족 세대원), 국민주택규모(85㎡) 이하 또는 기준시가 4억원 이하 주택, 전입신고·계약서 주소 일치가 요건입니다. 공제액은 소득세에서 빼고 지방소득세 10% 효과를 더했습니다(예: 월 130만원이면 연 1,560만원 → 한도 1,000만원 × 17% = 170만원, 지방세 포함 187만원). 2027년 1월 1일 이후 내는 월세부터 한도가 연 1,400만원으로, 청년(15~34세)은 17%로 바뀝니다(2026-12-02 국회 통과).</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>재산세율 (지방세법 제111조·제111조의2, 2026년)</caption>
+          <thead><tr><th scope="col">과세표준</th><th scope="col" class="amt">표준세율</th><th scope="col" class="amt">1세대 1주택 특례 (공시 9억 이하)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">6,000만원 이하</th><td class="amt">0.1%</td><td class="amt">0.05%</td></tr>
+            <tr><th scope="row">6,000만원 초과~1.5억원 이하</th><td class="amt">0.15%</td><td class="amt">0.1%</td></tr>
+            <tr><th scope="row">1.5억원 초과~3억원 이하</th><td class="amt">0.25%</td><td class="amt">0.2%</td></tr>
+            <tr><th scope="row">3억원 초과</th><td class="amt">0.4%</td><td class="amt">0.35%</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">과세표준 = 공시가격 × 공정시장가액비율(2026년 1세대 1주택 43~45%, 그 외 60%), 여기에 도시지역분 0.14%와 지방교육세(본세의 20%)가 붙습니다. 이 계산기는 매매가의 연 0.20%를 보유세율 기본값으로 두고 종합부동산세는 제외했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>매수·전세·월세는 이 순서로 비교됩니다</h2>
+      <p>같은 자기자본에서 출발 → 현금 유출은 기회수익률로 운용 → 기간 말 순자산 비교 → 손익분기 확인.</p>
+    </div>
+
+    <div class="prose">
+      <h3>1. 세 방식 모두 같은 자기자본에서 출발합니다</h3>
+      <p>예를 들어 자기자본이 2억 5,000만원이면, 매수는 취득세·중개수수료를 내고 남은 현금을 집값 잔금에 넣은 뒤 모자란 만큼 주담대를 받습니다. 전세는 보증금에서 전세대출을 뺀 자기자금을, 월세는 보증금을 그 돈에서 내고 남은 현금은 기회수익률로 운용합니다. 세 방식이 남은 현금을 똑같이 운용한다고 가정해야 "주거비 때문에 얼마를 포기했는지"를 공정하게 비교할 수 있습니다.</p>
+
+      <h3>2. 매수 — 취득비용·대출이자·보유비용을 먼저 내고 집값 상승을 얻습니다</h3>
+      <p>매수 첫해에는 취득세(표준세율 1~3%, 조정대상지역 2주택 8%·3주택 이상 12%), 지방교육세, 농어촌특별세와 매매 중개수수료가 나갑니다. 7억원 1주택이면 취득비용만 약 1,423만원, 복비(0.4%+부가세) 약 308만원입니다. 이후 매달 원리금균등 상환액과 보유세·관리비를 냅니다. 5.00%·30년·대출 4억 6,000만원이면 첫해 이자만 약 2,300만원이고, 남은 대출잔액은 매년 줄지만 그만큼 현금이 묶입니다. 거주기간이 끝나면 집값은 상승률만큼 올라 있고, 판 값에서 매도 복비와 남은 대출을 뺀 금액이 매수의 순자산이 됩니다.</p>
+
+      <h3>3. 전세 — 보증금의 기회비용과 전세대출 이자가 비용입니다</h3>
+      <p>전세는 집값 상승의 이득도, 취득세·보유세 부담도 없습니다. 대신 보증금이 묶여 기회수익률을 포기하고, 보증금의 80%가 전세대출이면 그 이자를 매달 냅니다. 2026년 12월 시중은행 전세대출은 연 4%대 중반(4.64~6.52%)이고 버팀목은 2.5~3.5%입니다. 전세보증금 4억 5,000만원·대출 80%·금리 4.50%면 연 이자 1,620만원, 월 135만원입니다. 전세가 월세보다 유리할지 고민된다면 <a href="../jeonse-vs-wolse/">전세 vs 월세 계산기</a>에서 전환율 기준으로도 비교해 보세요.</p>
+
+      <h3>4. 월세 — 월세에서 세액공제를 뺀 만큼이 매달 나가는 비용입니다</h3>
+      <p>월세는 보증금이 작아 기회수익률 운용 여력이 크고, 총급여 5,500만원 이하면 월세의 17%, 8,000만원 이하면 15%를 연 1,000만원 한도로 세액공제받습니다. 월 130만원이면 공제액 170만원(지방세 포함 187만원)으로 월 실질 부담이 약 15만 6,000원 줄어듭니다. 다만 월세는 매달 사라지는 돈이라 거주기간이 길어질수록 불리해집니다.</p>
+
+      <h3>5. 손익분기 — 집값 상승률이 기회수익률을 넘어야 매수가 이깁니다</h3>
+      <p>매수는 초기에 취득세·복비를 쓰고 대출이자라는 큰 비용을 내는 대신, 집값이 오르면 그 상승분 전체(레버리지)를 가져갑니다. 그래서 집값 상승률이 기회수익률(+대출비용)보다 높으면 보유기간이 길어질수록 매수가 유리해지고, 반대면 전세·월세가 유리합니다. 위 민감도 표에서 상승률 0~5%·수익률 2~5% 조합별 손익분기 연수를 확인하고, 매도 시 양도세는 <a href="../housing-capital-gains/">양도소득세 계산기</a>로 따로 계산하세요. 대환·중도상환 판단은 <a href="../loan-refinance/">대환대출 손익분기 계산기</a>와 함께 보세요.</p>
+
+      <p class="source-note">근거: 지방세법 제11조(취득세)·제111조·제111조의2(재산세), 공인중개사법 시행규칙 별표1(중개보수), 조세특례제한법 제95조의2(월세 세액공제, 2026-12-02 통과 개정안 포함), 지방세법 시행령 제109조(공정시장가액비율), 한국은행 기준금리(2026-11-26), 은행연합회 코픽스(2026-12-15 공시, 11월 신규취급액 3.74%), 2026-12-17 5대 은행 주담대·전세대출 공시, 주택도시기금 버팀목 전세자금대출(2026-10-19 고시). 숫자는 2026년 12월 23일 확인 기준입니다.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>매수·전세·월세 비교에서 가장 많이 확인하는 8가지입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>매수와 전세·월세 중 무엇이 유리한지는 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>매수·전세·월세를 모두 같은 자기자본(현금)에서 시작해, 거주기간 동안 나가는 모든 현금 유출(취득세·중개수수료·대출 원리금·이자·보유세·관리비·월세)을 기회수익률로 운용했더라면 얻었을 수익까지 반영하고, 기간 말에 매수는 집값 상승분에서 매도비용과 남은 대출을 뺀 순자산, 전세·월세는 보증금 반환을 더한 순자산을 비교합니다. 셋 중 최종 순자산이 가장 큰 쪽이 유리합니다.</p></div>
+      </details>
+      <details>
+        <summary>취득세는 얼마나 드나요? 2026년 세율이 궁금합니다.</summary>
+        <div class="faq-body"><p>2026년 취득세는 지방세법 제11조 표준세율로 6억원 이하 1%, 6억~9억원 (취득가액×2/3억−3)%, 9억원 초과 3%이고, 여기에 지방교육세(세율의 10%, 8% 이상이면 0.4%)와 85㎡ 초과 주택 농어촌특별세(표준 0.2%, 8%면 0.6%, 12%면 1.0%)가 붙습니다. 조정대상지역 2주택은 8%, 3주택 이상과 4주택 이상은 12%입니다. 7억원 1주택이면 취득세율 1.667%로 취득세 1,167만원·지방교육세 117만원·농특세 140만원 등 약 1,423만원입니다.</p></div>
+      </details>
+      <details>
+        <summary>주담대 금리는 얼마로 넣어야 하나요?</summary>
+        <div class="faq-body"><p>2026년 12월 17일 기준 5대 은행(KB·신한·하나·우리·NH) 주택담보대출은 6개월 변동형 연 4.45~6.75%, 5년 고정형 연 4.20~6.18%입니다. 11월 신규취급액 코픽스는 3.74%로 2년 11개월 만에 가장 높았고, 한국은행은 11월 26일 기준금리를 3.25%로 올렸습니다. 변동형이 고정형보다 높은 금리 역전이 이어지고 있습니다. 이 계산기는 기본값 5.00%를 쓰며, 본인 견적에 맞게 바꿔 넣으면 됩니다.</p></div>
+      </details>
+      <details>
+        <summary>월세 세액공제는 계산에 어떻게 반영되나요?</summary>
+        <div class="faq-body"><p>2026년 귀속 기준 무주택 세대주(요건을 충족한 세대원)로서 총급여 8,000만원 이하(종합소득금액 7,000만원 이하) 근로자가 국민주택규모(85㎡) 이하 또는 기준시가 4억원 이하 주택에 월세를 내면 연 1,000만원 한도로 총급여 5,500만원 이하 17%, 5,500만원 초과~8,000만원 이하 15%를 세액공제합니다. 이 계산기는 공제액에 지방소득세 효과 10%를 더해 월 주거비에서 차감합니다. 2027년 1월 1일 이후 내는 월세부터는 한도가 연 1,400만원으로 늘고 청년(15~34세)은 17%가 적용됩니다.</p></div>
+      </details>
+      <details>
+        <summary>집값 상승률과 기회수익률은 어떤 값을 넣어야 하나요?</summary>
+        <div class="faq-body"><p>기본값은 집값 상승률 연 3.0%, 기회수익률(세후) 연 3.5%입니다. 집값 상승률은 지역별 최근 상승률이나 주택 매매가격지수의 장기 평균을, 기회수익률은 예금·채권·ETF 등으로 운용했을 때 기대하는 세후 수익률을 넣으세요. 아래 민감도 표에서 상승률 0~5%와 수익률 2~5% 조합별 손익분기 연수를 함께 볼 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>손익분기 보유기간은 어떻게 나오나요?</summary>
+        <div class="faq-body"><p>보유 기간 1~30년의 해마다 세 가지 방식의 순자산을 계산해, 매수 순자산이 전세·월세 중 큰 값 이상이 되는 첫 해를 손익분기로 표시합니다. 대출금리가 높고 집값 상승률이 기회수익률보다 낮으면 손익분기는 10년을 넘기거나 30년 안에 오지 않을 수 있고, 상승률이 높으면 5년 안쪽으로 당겨집니다.</p></div>
+      </details>
+      <details>
+        <summary>전세대출 이자와 보증금 기회비용은 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>전세는 전세보증금에 전세대출 비율(기본 80%)을 곱한 금액을 대출하고 이자를 월 단위로 냅니다. 전세대출 금리는 2026년 12월 기준 시중은행 전세자금대출이 연 4.64~6.52%(KB 4.71~6.11%, 신한 4.64~5.94%, 하나 4.74~5.54%, 우리 4.92~6.52%, NH 3.85~6.55%)이고, 버팀목 전세대출은 연 2.5~3.5%(청년 2.2~3.3%, 신혼 1.9~3.3%)입니다. 전세·월세 보증금과 매수 자기자본은 모두 기회수익률로 운용했더라면 얻었을 수익을 포기하는 것으로 계산에 반영됩니다.</p></div>
+      </details>
+      <details>
+        <summary>이 계산기에 반영하지 않은 것은 무엇인가요?</summary>
+        <div class="faq-body"><p>양도소득세(1세대 1주택 12억원 이하 비과세를 가정), 종합부동산세, 전세보증보험료·보증료, DSR·LTV·스트레스 DSR 같은 대출 규제, 인지세·등기비·감정료 등 대출 실행비용, 생애최초 등 취득세 감면, 이사비와 임대차 갱신 조건, 지역별 전세가율 차이, 2027년 월세 세액공제 개편(연 1,400만원 한도·청년 17%)은 반영하지 않았습니다. 실제 계약 전에는 대출 은행·세무서·중개사무소에서 조건을 확인하세요.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell partner" id="benefit-help">
+    <div class="aff-box">
+      <h3>매수·전세 전에 — 대출·신용·인증 준비</h3>
+      <p class="aff-lead">주담대·전세대출 한도와 금리는 은행·신용점수·우대조건에 따라 1%p 넘게 차이가 납니다. 계약 전에 신용점수를 확인하고, 홈택스·정부24의 취득세·주택 관련 서류를 뗄 때는 공동인증서가 쓰입니다.</p>
+      <div class="aff-buttons">
+        <a class="aff-btn primary" href="https://click.linkprice.com/click.php?m=signgate&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">한국정보인증 공동인증서 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=allcredit&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">올크레딧 신용등급 무료조회 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=mycredit1&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">NICE지키미 신용점수 확인 →</a>
+      </div>
+      <p class="aff-note">이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>매수·전세·월세 결정에 필요한 다른 계산기를 한 묶음으로 확인하세요.</p>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="../jeonse-vs-wolse/">
+        <span class="tool-tag">전세 vs 월세</span>
+        <h3>전세 vs 월세 주거비·월세 세액공제 계산기</h3>
+        <p>전세대출 이자·보증금 기회비용과 월세 세액공제 17%/15%를 반영해 연간·누적 주거비와 손익분기 전환율을 비교합니다.</p>
+        <span class="tool-cta">전세·월세 비교하기 →</span>
+      </a>
+      <a class="tool-card" href="../housing-capital-gains/">
+        <span class="tool-tag">양도세</span>
+        <h3>2027 양도소득세 계산기</h3>
+        <p>집을 팔 때 내는 양도소득세. 다주택 중과 완화, 1세대 1주택 비과세 12억, 장기보유특별공제, 2026~2029 비교.</p>
+        <span class="tool-cta">양도세 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../loan-refinance/">
+        <span class="tool-tag">대환·DSR</span>
+        <h3>주담대·전세 대환 손익분기 계산기</h3>
+        <p>중도상환수수료·인지세·채권 할인비용을 넣어 갈아타는 게 유리한지 손익분기 개월을 계산하고 스트레스 DSR 한도를 간이 산출합니다.</p>
+        <span class="tool-cta">대환 손익 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../real-estate-fee/">
+        <span class="tool-tag">복비·취득세</span>
+        <h3>부동산 중개수수료(복비)·취득세 계산기</h3>
+        <p>매매·임대차 상한요율 복비와 취득세·지방교육세·농특세를 거래별로 나눠 계산합니다.</p>
+        <span class="tool-cta">복비·취득세 계산 →</span>
+      </a>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 매매가·보증금·월세·금리·소득은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p class="disclaimer-line">자세한 내용은 <a href="../../privacy.html">개인정보처리방침</a>과 <a href="../../terms.html">이용약관 및 면책조항</a>, 사이트 운영 방식은 <a href="../../about.html">사이트 소개 및 문의</a>에서 확인할 수 있습니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융·생활 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <div class="footer-links">
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="../../">홈</a>
+        <a href="../rent-vs-buy/">매수 vs 전세·월세</a>
+        <a href="../jeonse-vs-wolse/">전세 vs 월세</a>
+        <a href="../housing-capital-gains/">양도소득세</a>
+        <a href="#privacy">개인정보·쿠키</a>
+      </nav>
+      <nav class="footer-nav" aria-label="사이트 정보 및 약관">
+        <a href="../../about.html">사이트 소개</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값과 2026년 12월 17일 시중은행 금리·2026년 지방세법·조세특례제한법 기준에 따른 추정으로, 세무·대출·투자 자문이 아닙니다. 실제 세액·대출 한도·금리는 개별 사실관계와 금융기관 심사에 따라 달라질 수 있습니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  function el(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n, d) {
+    if (!isFinite(n)) n = 0;
+    d = d || 0;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts.join('.');
+  }
+  function won(n) { return fmt(Math.round(n)) + '원'; }
+  function man(n) { return fmt(Math.round(n / 10000)) + '만원'; }
+  function eok(n) {
+    var e = n / 100000000;
+    return (Math.round(e * 100) / 100).toString().replace(/\.0+$/, '') + '억';
+  }
+  function shortWon(n) {
+    var a = Math.abs(n);
+    if (a >= 100000000) return eok(n) + '원';
+    if (a >= 10000) return man(n);
+    return won(n);
+  }
+  function pct(r, d) { return (r * 100).toFixed(d === undefined ? 1 : d) + '%'; }
+
+  var W = 10000; /* 만원 → 원 */
+
+  var RULES = {
+    /* 2026년 주담대·전세대출 금리 참고치 (2026-12-17) */
+    refMortgage: { varLow: 4.45, varHigh: 6.75, fixLow: 4.20, fixHigh: 6.18, cofix: 3.74, base: 3.25 },
+    refJeonse: { bankLow: 4.64, bankHigh: 6.52, avgLow: 4.04, avgHigh: 4.93, beotimmokLow: 2.5, beotimmokHigh: 3.5 },
+    rentCreditCap: 10000000,   /* 월세 세액공제 한도 연 1,000만원 (2026) */
+    rentCreditHigh: 0.17,      /* 총급여 5,500만원 이하 */
+    rentCreditLow: 0.15,       /* 총급여 8,000만원 이하 */
+    rentCreditSalaryHigh: 5500, /* 만원 */
+    rentCreditSalaryLow: 8000,  /* 만원 */
+    localFactor: 1.1,          /* 지방소득세 10% 효과 */
+    maxYears: 30
+  };
+
+  var BROKER = [
+    { limit: 50000000, rate: 0.006, cap: 250000 },
+    { limit: 200000000, rate: 0.005, cap: 800000 },
+    { limit: 900000000, rate: 0.004, cap: null },
+    { limit: 1200000000, rate: 0.005, cap: null },
+    { limit: 1500000000, rate: 0.006, cap: null },
+    { limit: Infinity, rate: 0.007, cap: null }
+  ];
+
+  function brokerBracket(amount) {
+    for (var i = 0; i < BROKER.length; i++) {
+      if (amount < BROKER[i].limit) return BROKER[i];
+    }
+    return BROKER[BROKER.length - 1];
+  }
+
+  /* 매매 중개수수료 상한요율 + 부가세 10% */
+  function brokerFee(amount) {
+    if (!(amount > 0)) return { rate: 0, base: 0, vat: 0, total: 0 };
+    var br = brokerBracket(amount);
+    var cap = br.cap === null ? Infinity : br.cap;
+    var base = Math.round(Math.min(amount * br.rate, cap));
+    var vat = Math.round(base * 0.1);
+    return { rate: br.rate, base: base, vat: vat, total: base + vat };
+  }
+
+  /* 취득세 표준세율 1~3% (지방세법 제11조) */
+  function standardRate(price) {
+    if (price <= 600000000) return 0.01;
+    if (price <= 900000000) return (price * 2 / 300000000 - 3) / 100;
+    return 0.03;
+  }
+
+  /* 취득세 + 지방교육세 + 농어촌특별세 */
+  function acquisitionTax(price, houses, adjusted, smallArea) {
+    var count = houses;
+    var rate;
+    if (count >= 4) rate = 0.12;
+    else if (count === 3) rate = 0.12;
+    else if (count === 2) rate = adjusted ? 0.08 : standardRate(price);
+    else rate = standardRate(price);
+    var edu = rate >= 0.08 ? 0.004 : rate * 0.1;
+    var farm = smallArea ? 0 : (rate >= 0.12 ? 0.01 : (rate >= 0.08 ? 0.006 : 0.002));
+    var acq = Math.round(price * rate);
+    var eduTax = Math.round(price * edu);
+    var farmTax = Math.round(price * farm);
+    return { rate: rate, eduRate: edu, farmRate: farm, acq: acq, eduTax: eduTax, farmTax: farmTax, total: acq + eduTax + farmTax };
+  }
+
+  /* 원리금균등 월 상환액 */
+  function monthlyPI(loan, annualPct, years) {
+    if (!(loan > 0)) return 0;
+    var n = Math.round(years * 12);
+    if (n <= 0) return loan;
+    var r = annualPct / 100 / 12;
+    if (r <= 0) return loan / n;
+    var f = Math.pow(1 + r, n);
+    return loan * r * f / (f - 1);
+  }
+
+  function rentCredit(salaryMan, monthlyRentWon) {
+    var annual = monthlyRentWon * 12;
+    var rate = 0;
+    if (salaryMan <= RULES.rentCreditSalaryHigh) rate = RULES.rentCreditHigh;
+    else if (salaryMan <= RULES.rentCreditSalaryLow) rate = RULES.rentCreditLow;
+    if (rate <= 0 || annual <= 0) return { rate: 0, base: 0, annual: 0 };
+    var base = Math.min(annual, RULES.rentCreditCap);
+    return { rate: rate, base: base, annual: base * rate * RULES.localFactor };
+  }
+
+  function readForm() {
+    return {
+      price: Math.max(0, num(el('price').value)) * W,
+      cash: Math.max(0, num(el('cash').value)) * W,
+      term: clamp(Math.round(num(el('term').value)) || 30, 1, 50),
+      houses: String(el('houses').value || '1'),
+      adjusted: el('adjusted').value === 'yes',
+      small: el('small').value === 'yes',
+      rate: clamp(num(el('rate').value), 0, 20),
+      holdTaxRate: clamp(num(el('hold-tax').value), 0, 5),
+      adminBuy: Math.max(0, num(el('admin-buy').value)) * W,
+      jeonse: Math.max(0, num(el('jeonse').value)) * W,
+      jRatio: clamp(num(el('j-ratio').value), 0, 100),
+      jRate: clamp(num(el('j-rate').value), 0, 20),
+      adminJ: Math.max(0, num(el('admin-j').value)) * W,
+      wDeposit: Math.max(0, num(el('w-deposit').value)) * W,
+      rent: Math.max(0, num(el('rent').value)) * W,
+      adminW: Math.max(0, num(el('admin-w').value)) * W,
+      salary: Math.max(0, num(el('salary').value)),
+      growth: clamp(num(el('growth').value), -10, 20),
+      ret: clamp(num(el('ret').value), 0, 20),
+      years: clamp(Math.round(num(el('years').value)) || 1, 1, RULES.maxYears)
+    };
+  }
+
+  /* 1년 단위 순자산 시계열 (maxYears년) */
+  function series(p, maxYears) {
+    var N = Math.min(maxYears || RULES.maxYears, RULES.maxYears);
+    var months = N * 12;
+    var rm = p.ret / 100 / 12;
+    var g = p.growth / 100;
+
+    /* ── 매수 ── */
+    var acq = acquisitionTax(p.price, parseInt(p.houses, 10) || 1, p.adjusted, p.small);
+    var buyFee = brokerFee(p.price);
+    var upfront = acq.total + buyFee.total;
+    var downCash = Math.min(p.price, Math.max(0, p.cash - upfront));
+    var loan = Math.max(0, p.price - downCash);
+    var pay = monthlyPI(loan, p.rate, p.term);
+    var mrate = p.rate / 100 / 12;
+    var bal = loan;
+    var acct = p.cash - upfront - downCash;
+    var buyInterest = 0, buyPrincipal = 0, holdTaxTotal = 0, adminBuyTotal = 0;
+    var buyMonthlyFirst = pay + p.holdTaxRate / 100 * p.price / 12 + p.adminBuy;
+    var buyArr = [];
+
+    /* ── 전세 ── */
+    var jLoan = p.jeonse * p.jRatio / 100;
+    var jSelf = p.jeonse - jLoan;
+    var jAcct = p.cash - jSelf;
+    var jInterestMonthly = jLoan * p.jRate / 100 / 12;
+    var jInterestTotal = 0, adminJTotal = 0;
+    var jArr = [];
+
+    /* ── 월세 ── */
+    var credit = rentCredit(p.salary, p.rent);
+    var wAcct = p.cash - p.wDeposit;
+    var wRentTotal = 0, wAdminTotal = 0, wCreditTotal = 0;
+    var wMonthlyFirst = p.rent + p.adminW - credit.annual / 12;
+    var wArr = [];
+
+    for (var m = 1; m <= months; m++) {
+      /* buy month */
+      var interest = bal * mrate;
+      var principal = 0;
+      var outflow = 0;
+      if (bal > 0) {
+        var pi = pay;
+        if (pi > bal + interest) pi = bal + interest;
+        principal = pi - interest;
+        if (principal > bal) principal = bal;
+        bal -= principal;
+        if (bal < 0.01) bal = 0;
+        outflow = pi;
+      }
+      buyInterest += interest;
+      buyPrincipal += principal;
+      var holdM = p.holdTaxRate / 100 * p.price / 12;
+      holdTaxTotal += holdM;
+      adminBuyTotal += p.adminBuy;
+      outflow += holdM + p.adminBuy;
+      acct = acct * (1 + rm) - outflow;
+
+      /* jeonse month */
+      jInterestTotal += jInterestMonthly;
+      adminJTotal += p.adminJ;
+      jAcct = jAcct * (1 + rm) - (jInterestMonthly + p.adminJ);
+
+      /* wolse month */
+      wRentTotal += p.rent;
+      wAdminTotal += p.adminW;
+      wCreditTotal += credit.annual / 12;
+      wAcct = wAcct * (1 + rm) - (p.rent + p.adminW - credit.annual / 12);
+
+      if (m % 12 === 0) {
+        var y = m / 12;
+        var houseVal = p.price * Math.pow(1 + g, y);
+        var sellFee = brokerFee(houseVal);
+        var buyNet = acct + houseVal - sellFee.total - bal;
+        buyArr.push({ year: y, net: buyNet, houseVal: houseVal, sellFee: sellFee.total, bal: bal, acct: acct,
+          cumInterest: buyInterest, cumPrincipal: buyPrincipal, cumHold: holdTaxTotal, cumAdmin: adminBuyTotal });
+        jArr.push({ year: y, net: jAcct + jSelf, acct: jAcct, self: jSelf, cumInterest: jInterestTotal, cumAdmin: adminJTotal });
+        wArr.push({ year: y, net: wAcct + p.wDeposit, acct: wAcct, deposit: p.wDeposit,
+          cumRent: wRentTotal, cumAdmin: wAdminTotal, cumCredit: wCreditTotal });
+      }
+    }
+
+    return {
+      N: N,
+      buy: buyArr,
+      jeonse: jArr,
+      wolse: wArr,
+      acq: acq,
+      buyFee: buyFee,
+      upfront: upfront,
+      downCash: downCash,
+      loan: loan,
+      monthlyPay: pay,
+      buyMonthlyFirst: buyMonthlyFirst,
+      jLoan: jLoan,
+      jSelf: jSelf,
+      jMonthlyInterest: jInterestMonthly,
+      credit: credit,
+      wMonthlyFirst: wMonthlyFirst
+    };
+  }
+
+  /* 거주기간 전체 비용 합계가 필요하므로 N년치를 따로 누적한다. */
+  function simulateN(p, years) {
+    var s = series(p, years);
+    return {
+      s: s,
+      buy: s.buy[years - 1],
+      jeonse: s.jeonse[years - 1],
+      wolse: s.wolse[years - 1]
+    };
+  }
+
+  function winnerOf(buyNet, jeonseNet, wolseNet) {
+    var best = buyNet, name = 'buy';
+    if (jeonseNet > best) { best = jeonseNet; name = 'jeonse'; }
+    if (wolseNet > best) { best = wolseNet; name = 'wolse'; }
+    return { name: name, net: best };
+  }
+
+  function breakEvenYear(p, maxYears) {
+    var s = series(p, maxYears || RULES.maxYears);
+    for (var i = 0; i < s.buy.length; i++) {
+      var rival = Math.max(s.jeonse[i].net, s.wolse[i].net);
+      if (s.buy[i].net >= rival) return i + 1;
+    }
+    return 0;
+  }
+
+  function row(label, value, cls) {
+    return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
+  }
+
+  var NAME = { buy: '매수', jeonse: '전세', wolse: '월세' };
+
+  function render() {
+    var p = readForm();
+    var maxY = RULES.maxYears;
+    var s = series(p, maxY);
+    var yIdx = p.years - 1;
+    var b = s.buy[yIdx], j = s.jeonse[yIdx], w = s.wolse[yIdx];
+    var win = winnerOf(b.net, j.net, w.net);
+    var sorted = [b.net, j.net, w.net].sort(function (a, c) { return c - a; });
+    var margin = sorted[0] - sorted[1];
+    var be = breakEvenYear(p, maxY);
+
+    el('hero-value').textContent = NAME[win.name] + '가 ' + shortWon(margin) + ' 유리';
+    el('hero-sub').textContent = p.years + '년 뒤 순자산 — 매수 ' + shortWon(b.net) + ' · 전세 ' + shortWon(j.net) + ' · 월세 ' + shortWon(w.net) +
+      ' (집값 상승률 연 ' + p.growth + '%, 기회수익률 연 ' + p.ret + '%)';
+
+    /* badges */
+    var badges = [];
+    badges.push({ cls: 'info', text: '취득세율 ' + pct(s.acq.rate, 3).replace(/0+$/, '').replace(/\.$/, '') + ' — 취득비용 ' + shortWon(s.acq.total + s.buyFee.total) });
+    badges.push({ cls: 'info', text: '주담대 ' + p.rate.toFixed(2) + '% — 월 원리금 ' + shortWon(s.monthlyPay) });
+    if (s.credit.rate > 0) badges.push({ cls: 'ok', text: '월세 세액공제 ' + pct(s.credit.rate, 0) + ' — 연 ' + shortWon(s.credit.annual) });
+    else badges.push({ cls: 'warn', text: '월세 세액공제 없음 (총급여 8,000만원 초과)' });
+    if (be > 0) badges.push({ cls: 'ok', text: '매수 우위 손익분기 ' + be + '년' });
+    else badges.push({ cls: 'warn', text: '30년 안에 매수 우위 없음' });
+    if (p.jeonse > 0 && s.jSelf > p.cash) badges.push({ cls: 'warn', text: '전세 자기자금이 보유 현금보다 큼 — 부족분 부채로 가정' });
+    if (p.cash < s.upfront) badges.push({ cls: 'danger', text: '자기자본이 취득비용보다 작음 — 매수 불가 가정' });
+    el('rvb-badges').innerHTML = badges.map(function (x) { return '<span class="badge ' + x.cls + '">' + x.text + '</span>'; }).join('');
+
+    /* bars */
+    var maxV = Math.max(b.net, j.net, w.net, 1);
+    var rows = [
+      { name: '매수', net: b.net, cls: win.name === 'buy' ? 'good' : 'muted' },
+      { name: '전세', net: j.net, cls: win.name === 'jeonse' ? 'good' : 'muted' },
+      { name: '월세', net: w.net, cls: win.name === 'wolse' ? 'good' : 'muted' }
+    ];
+    var bars = '';
+    rows.forEach(function (r) {
+      var wd = clamp(r.net / maxV * 100, r.net > 0 ? 1 : 0, 100);
+      bars += '<div class="bar-row"><div class="bar-head"><span>' + r.name + ' — ' + p.years + '년 뒤 순자산</span><span class="bar-val">' + shortWon(r.net) + '</span></div>' +
+        '<div class="bar-track"><div class="bar-fill ' + r.cls + '" style="width:' + wd.toFixed(1) + '%"></div></div></div>';
+    });
+    el('rvb-bars').innerHTML = bars;
+
+    /* detail table */
+    var t = '';
+    t += '<tr class="is-key"><th scope="row">비교 기준</th><td class="amt">자기자본 ' + shortWon(p.cash) + ' · ' + p.years + '년 거주 · 상승률 연 ' + p.growth + '% · 기회수익률 연 ' + p.ret + '%</td></tr>';
+    t += row('— 매수 —', '', '');
+    t += row('취득세 ' + pct(s.acq.rate, 3) + ' + 지방교육세 + 농특세', shortWon(s.acq.total) + ' (세율 ' + pct(s.acq.rate, 3) + ')');
+    t += row('매수 중개수수료 (' + pct(s.buyFee.rate, 1) + ' + 부가세)', shortWon(s.buyFee.total));
+    t += row('초기 취득비용 합계', shortWon(s.upfront), 'is-key');
+    t += row('잔금 투입 자기자본 / 주담대', shortWon(s.downCash) + ' / ' + shortWon(s.loan));
+    t += row('주담대 월 원리금 (' + p.rate.toFixed(2) + '%, ' + p.term + '년)', shortWon(s.monthlyPay));
+    t += row(p.years + '년간 납부 이자', shortWon(b.cumInterest));
+    t += row(p.years + '년간 상환 원금', shortWon(b.cumPrincipal));
+    t += row(p.years + '년간 보유세 (' + p.holdTaxRate.toFixed(2) + '%/년)', shortWon(b.cumHold));
+    t += row(p.years + '년간 관리비·수선비', shortWon(b.cumAdmin));
+    t += row(p.years + '년 후 집값 (연 ' + p.growth + '%)', shortWon(b.houseVal));
+    t += row('매도 중개수수료', '- ' + shortWon(b.sellFee));
+    t += row('남은 대출잔액', '- ' + shortWon(b.bal));
+    t += row('매수 최종 순자산', shortWon(b.net), win.name === 'buy' ? 'is-win' : 'is-key');
+    t += row('— 전세 —', '', '');
+    t += row('전세보증금 / 전세대출 / 자기자금', shortWon(p.jeonse) + ' / ' + shortWon(s.jLoan) + ' / ' + shortWon(s.jSelf));
+    t += row('전세대출 월 이자 (' + p.jRate.toFixed(2) + '%)', shortWon(s.jMonthlyInterest));
+    t += row(p.years + '년간 전세대출 이자', shortWon(j.cumInterest));
+    t += row(p.years + '년간 관리비', shortWon(j.cumAdmin));
+    t += row('전세 최종 순자산 (보증금 반환 포함)', shortWon(j.net), win.name === 'jeonse' ? 'is-win' : 'is-key');
+    t += row('— 월세 —', '', '');
+    t += row('월세보증금 / 월세', shortWon(p.wDeposit) + ' / ' + shortWon(p.rent));
+    t += row(p.years + '년간 월세 합계', shortWon(w.cumRent));
+    t += row(p.years + '년간 관리비', shortWon(w.cumAdmin));
+    t += row('월세 세액공제 (' + pct(s.credit.rate, 0) + ' · 지방세 효과 포함)', '- ' + shortWon(w.cumCredit));
+    t += row('월세 월 실질 주거비 (첫 달)', shortWon(s.wMonthlyFirst));
+    t += row('월세 최종 순자산 (보증금 반환 포함)', shortWon(w.net), win.name === 'wolse' ? 'is-win' : 'is-key');
+    el('detail-body').innerHTML = t;
+    el('detail-caption').textContent = '매수·전세·월세 계산 명세 — ' + p.years + '년 거주 · 매매가 ' + shortWon(p.price) + ' · 자기자본 ' + shortWon(p.cash);
+    el('rvb-note').textContent = '세 방식 모두 같은 자기자본에서 출발해, 매달 나가는 주거비가 기회수익률(연 ' + p.ret + '%)로 불어났다면 얻었을 수익을 포기한 것으로 계산했습니다. 양도소득세(1세대 1주택 12억 이하 비과세 가정)·종합부동산세·전세보증보험료·대출 실행비용·취득세 감면은 반영하지 않았습니다. 손익분기: ' + (be > 0 ? '매수 우위 ' + be + '년' : '30년 안에 매수 우위 없음') + '.';
+
+    /* period table */
+    var yearsList = [1, 2, 3, 4, 5, 7, 10, 12, 15, 20, 25, 30];
+    if (yearsList.indexOf(p.years) < 0) yearsList.push(p.years);
+    yearsList.sort(function (a, c) { return a - c; });
+    var pbody = '';
+    yearsList.forEach(function (y) {
+      if (y > maxY) return;
+      var qb = s.buy[y - 1], qj = s.jeonse[y - 1], qw = s.wolse[y - 1];
+      var qw2 = winnerOf(qb.net, qj.net, qw.net);
+      var isSel = y === p.years;
+      pbody += '<tr' + (isSel ? ' class="is-selected"' : '') + '><td>' + y + '년' + (isSel ? ' (지금 입력)' : '') + '</td>' +
+        '<td class="amt">' + (qw2.name === 'buy' ? '<strong>' + shortWon(qb.net) + '</strong>' : shortWon(qb.net)) + '</td>' +
+        '<td class="amt">' + (qw2.name === 'jeonse' ? '<strong>' + shortWon(qj.net) + '</strong>' : shortWon(qj.net)) + '</td>' +
+        '<td class="amt">' + (qw2.name === 'wolse' ? '<strong>' + shortWon(qw.net) + '</strong>' : shortWon(qw.net)) + '</td>' +
+        '<td class="amt">' + NAME[qw2.name] + '</td>' +
+        '<td class="amt">' + (qb.net - qj.net >= 0 ? '+' : '') + shortWon(qb.net - qj.net) + '</td></tr>';
+    });
+    el('period-body').innerHTML = pbody;
+    el('period-caption').textContent = '거주기간별 순자산 — 매매가 ' + shortWon(p.price) + ' · 자기자본 ' + shortWon(p.cash) + ' · 주담대 ' + p.rate.toFixed(2) + '% · 전세대출 ' + p.jRate.toFixed(2) + '% · 상승률 연 ' + p.growth + '% · 기회수익률 연 ' + p.ret + '%';
+    el('period-note').textContent = be > 0
+      ? '지금 조건에서는 ' + be + '년째부터 매수 순자산이 전세·월세 중 유리한 쪽을 따라잡습니다. 그 전까지는 ' + (s.jeonse[Math.max(0, Math.min(be - 2, maxY - 1))].net >= s.wolse[Math.max(0, Math.min(be - 2, maxY - 1))].net ? '전세' : '월세') + '가 유리합니다.'
+      : '지금 조건에서는 30년 안에 매수 순자산이 전세·월세를 따라잡지 못합니다. 집값 상승률을 높이거나 기회수익률·대출금리를 낮춰 보세요.';
+
+    /* sensitivity table */
+    var growthRows = [0, 1, 2, 3, 4, 5];
+    var retCols = [2, 3, 4, 5];
+    var sbody = '';
+    growthRows.forEach(function (gr) {
+      var cells = '<th scope="row">' + gr.toFixed(1).replace(/\.0$/, '') + '%' + (Math.abs(gr - p.growth) < 0.05 ? ' (지금)' : '') + '</th>';
+      retCols.forEach(function (rc) {
+        var q = {};
+        for (var k in p) { if (Object.prototype.hasOwnProperty.call(p, k)) q[k] = p[k]; }
+        q.growth = gr; q.ret = rc;
+        var by = breakEvenYear(q, maxY);
+        var isNow = Math.abs(gr - p.growth) < 0.05 && Math.abs(rc - p.ret) < 0.05;
+        cells += '<td class="amt">' + (isNow ? '<strong>' : '') + (by > 0 ? by + '년' : '—') + (isNow ? '</strong>' : '') + '</td>';
+      });
+      sbody += '<tr' + (Math.abs(gr - p.growth) < 0.05 ? ' class="is-selected"' : '') + '>' + cells + '</tr>';
+    });
+    el('sens-body').innerHTML = sbody;
+  }
+
+  window.RVB = {
+    RULES: RULES,
+    BROKER: BROKER,
+    brokerFee: brokerFee,
+    standardRate: standardRate,
+    acquisitionTax: acquisitionTax,
+    monthlyPI: monthlyPI,
+    rentCredit: rentCredit,
+    series: series,
+    simulateN: simulateN,
+    winnerOf: winnerOf,
+    breakEvenYear: breakEvenYear,
+    readForm: readForm,
+    render: render
+  };
+
+  var form = el('rvb-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+  }
+  var resetBtn = el('reset-btn');
+  if (resetBtn) resetBtn.addEventListener('click', function () {
+    setTimeout(render, 0);
+  });
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 토글 */
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved) root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  var themeBtn = el('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    themeBtn.setAttribute('aria-pressed', next === 'light' ? 'true' : 'false');
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
