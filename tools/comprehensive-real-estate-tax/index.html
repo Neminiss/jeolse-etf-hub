@@ -1041,14 +1041,14 @@
     q27b.year = 2027;
     var y26 = calcHousehold(q26b), y27 = calcHousehold(q27b);
     var yb = '';
-    var yr = function (lab, v26, v27, fmtFn) {
+    var yr = function (lab, v26, v27, fmtFn, diffFn) {
       var diff = v27 - v26;
-      var cls = Math.abs(diff) > 0.5 ? (diff > 0 ? 'warn' : 'ok') : '';
-      return '<tr><th scope="row">' + lab + '</th><td class="amt">' + fmtFn(v26) + '</td><td class="amt">' + fmtFn(v27) + '</td><td class="amt">' + (diff > 0 ? '+' : '') + amt(diff) + '</td></tr>';
+      var diffText = diffFn ? diffFn(diff) : (Math.abs(diff) < 0.5 ? '—' : (diff > 0 ? '+' : '') + amt(diff));
+      return '<tr><th scope="row">' + lab + '</th><td class="amt">' + fmtFn(v26) + '</td><td class="amt">' + fmtFn(v27) + '</td><td class="amt">' + diffText + '</td></tr>';
     };
     yb += '<tr><th scope="row">납세의무</th><td class="amt">' + (y26.liable ? '예' : '아니오') + '</td><td class="amt">' + (y27.liable ? '예' : '아니오') + '</td><td class="amt">—</td></tr>';
     yb += yr('공제금액', y26.deduct, y27.deduct, shortEok);
-    yb += yr('공정시장가액비율', y26.fmv, y27.fmv, function (v) { return pct(v, 0); });
+    yb += yr('공정시장가액비율', y26.fmv, y27.fmv, function (v) { return pct(v, 0); }, function (d) { return Math.abs(d) < 0.0005 ? '—' : (d > 0 ? '+' : '') + pct(d, 0).replace('%', '%p'); });
     yb += yr('과세표준', y26.base, y27.base, shortEok);
     yb += yr('산출세액 (재산세 공제 전)', y26.taxRaw, y27.taxRaw, shortEok);
     yb += yr('재산세 중복분 공제', y26.propOffset, y27.propOffset, shortEok);
