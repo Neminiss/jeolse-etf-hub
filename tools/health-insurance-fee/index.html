@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+  <meta name="google-site-verification" content="XfvHaJxNZcREldI3PkQn62riEyf6R8m-e4HqP0IkO_E" />
+  <meta name="naver-site-verification" content="15b913ea343f12f6e1e8546480979067b84833e9" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026·2027 건강보험료 계산기 | 직장·지역·임의계속가입·피부양자</title>
+<meta name="description" content="보수월액·소득·재산을 넣으면 2026·2027년 건강보험료와 장기요양보험료를 계산합니다. 직장가입자 7.19%(본인 3.595%), 장기요양 0.9448%→0.9994%, 지역가입자 소득·재산등급 60등급(점수당 211.5원), 임의계속가입 50% 경감(36개월), 피부양자 소득 2,000만원·재산 5.4억 판정까지.">
+<meta name="keywords" content="건강보험료 계산기, 2026 건강보험료, 2027 건강보험료, 장기요양보험료 계산기, 직장가입자 건강보험료, 지역가입자 건강보험료, 피부양자 자격 조건, 임의계속가입 보험료, 건강보험료율 7.19%, 장기요양보험료율 0.9994%, 재산점수 부과점수당 211.5원, 피부양자 2000만원, 5.4억, 건강보험료 상한 4591740">
+<meta name="author" content="절세ETF허브">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="절세ETF허브">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2026·2027 건강보험료 계산기 — 직장·지역·임의계속가입·피부양자">
+<meta property="og:description" content="보수월액·소득·재산으로 2026·2027년 건강보험료·장기요양보험료를 계산하고, 임의계속가입 50% 경감과 피부양자 자격(소득 2,000만원·재산 5.4억)을 판정합니다.">
+<meta property="og:url" content="https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026·2027 건강보험료 계산기">
+<meta name="twitter:description" content="직장 7.19%·장기요양 0.9448%→0.9994%·지역 재산점수 211.5원·임의계속 50% 경감·피부양자 2,000만원/5.4억 판정까지 한 번에.">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6604601582737865"
+     crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/#app",
+      "name": "2026·2027 건강보험료 계산기",
+      "url": "https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "InsuranceCalculator",
+      "operatingSystem": "Web",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "보수월액·소득·재산을 넣으면 2026·2027년 건강보험료와 장기요양보험료를 계산합니다. 직장가입자 7.19%(본인 3.595%), 장기요양보험료율 0.9448%(건강보험료의 13.14%)·2027년 0.9994%(13.90%), 지역가입자 소득 평가율(근로·연금 50%)과 재산등급 60등급(점수당 211.5원), 임의계속가입 50% 경감(36개월), 피부양자 소득 2,000만원·재산 5.4억 판정까지 계산합니다.",
+      "featureList": [
+        "직장가입자: 보수월액 × 7.19%의 절반(3.595%)과 장기요양보험료(2026년 0.9448%·2027년 0.9994%), 보수 외 소득월액보험료(연 2,000만원 초과분)",
+        "지역가입자: 소득월액 × 7.19% + 재산등급별 점수 × 211.5원, 소득 종류별 평가율(사업·기타 100%, 근로·연금 50%, 이자·배당 1,000만원 이하 제외)",
+        "재산 60등급 점수표와 기본공제 1억원, 무주택 세대 전월세 평가액 (보증금 + 월세 × 40) × 30%",
+        "월별 보험료 상·하한 20,160원~4,591,740원(직장 보수월액보험료 노사 합산 9,183,480원) 적용",
+        "임의계속가입: 최근 12개월 평균 보수월액 × 7.19% × 50% 경감, 36개월·지역보험료 비교",
+        "피부양자 자격 판정: 소득 2,000만원·사업소득 500만원·재산세 과세표준 5.4억/9억·형제자매 1.8억",
+        "2026년 vs 2027년 보수월액별·소득별 부담 비교표와 월급별 본인 부담 예시",
+        "장기요양보험료율 2025년 0.9182% → 2026년 0.9448% → 2027년 0.9994% 변화 반영"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "dateModified": "2026-12-25",
+      "publisher": {
+        "@type": "Organization",
+        "name": "절세ETF허브",
+        "url": "https://neminiss.github.io/jeolse-etf-hub/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "절세ETF허브", "item": "https://neminiss.github.io/jeolse-etf-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "건강보험료 계산기", "item": "https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neminiss.github.io/jeolse-etf-hub/tools/health-insurance-fee/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026년·2027년 건강보험료율은 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 직장·지역가입자 건강보험료율은 7.19%(2025년 7.09%에서 1.48% 인상)이고, 2027년도 7.19%로 동결됐습니다(2026년 9월 8일 건강보험정책심의위원회). 직장가입자는 절반인 3.595%를 본인이 부담하고 나머지는 사용자가 냅니다. 장기요양보험료율은 2026년 0.9448%(건강보험료의 13.14%), 2027년 0.9994%(13.90%, 5.78% 인상)로 2027년 1월분부터 인상됩니다. 지역가입자 재산보험료 부과점수당 금액은 2026·2027년 모두 211.5원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "직장가입자 건강보험료는 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "보수월액 × 7.19%가 전체 건강보험료이고, 이 중 50%(보수월액 × 3.595%)를 본인이 부담합니다. 장기요양보험료는 본인 부담 건강보험료 × (0.9448% ÷ 7.19%) 또는 (0.9994% ÷ 7.19%)로 계산합니다. 예: 보수월액 300만원이면 2026년 건강보험료 본인 107,850원, 장기요양보험료 14,170원(10원 미만 절사)으로 월 122,020원입니다. 월 보험료 하한은 20,160원(본인 10,080원), 상한은 9,183,480원(본인 4,591,740원)입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "지역가입자 건강보험료의 소득 보험료와 재산 보험료는 어떻게 나뉘나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "소득보험료 = 소득월액 × 7.19%이고, 소득월액은 연간 소득을 종류별 평가율로 반영해 12로 나눈 금액입니다. 사업·기타소득과 이자·배당소득은 100%(이자·배당은 합계 연 1,000만원 이하이면 합산 제외), 근로·연금소득은 50%만 반영합니다. 소득월액이 28만원(연 336만원) 이하이면 소득보험료 대신 하한액 20,160원이 부과됩니다. 재산보험료 = 재산등급별 점수 × 211.5원이며, 재산세 과세표준(무주택 세대는 전월세 평가액 포함)에서 1억원을 공제한 금액으로 60개 등급 중 점수를 찾습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "피부양자 자격 기준은 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "소득 요건은 이자·배당·사업·근로·연금·기타소득을 모두 합쳐 연 2,000만원 이하(공적연금은 전액 합산)이고, 사업소득은 원칙적으로 없어야 하며 사업자등록이 없는 경우 등은 연 500만원까지 인정합니다. 재산 요건은 재산세 과세표준 합계가 5.4억원 이하이면 되고, 5.4억원 초과~9억원 이하이면 연 소득 1,000만원 이하일 때만 인정되며, 9억원을 넘으면 탈락합니다. 형제자매는 재산세 과세표준 1.8억원 이하여야 합니다. 2026·2027년 기준은 2022년 9월 개편 이후 그대로입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "임의계속가입 보험료는 어떻게 계산되고 언제까지 신청하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "퇴직 전 18개월 동안 직장가입자 자격이 통산 1년 이상이면, 지역가입자가 된 뒤 최초로 고지받은 지역보험료 납부기한에서 2개월이 지나기 전까지 신청할 수 있습니다. 보험료는 퇴직 월을 포함한 최근 12개월 평균 보수월액 × 7.19%이고 50% 경감되어 재직 때 본인 부담과 같은 수준(평균 보수월액의 3.595%)이 됩니다. 기간은 퇴직 다음 날부터 최대 36개월이며 장기요양보험료가 따로 붙습니다. 지역보험료보다 싼 경우에만 신청할 이유가 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년에 보험료는 얼마나 오르나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2027년 건강보험료율은 7.19%로 동결됐지만 장기요양보험료율이 0.9448%에서 0.9994%로 5.78% 인상되어, 2027년 1월분부터 건강보험료의 13.14%에서 13.90%가 장기요양보험료로 붙습니다. 보수월액 300만원 직장가입자의 본인 부담 장기요양보험료는 월 14,991원(2026년 14,170원 안팎)이 됩니다. 가입자 세대당 월평균 장기요양보험료는 1만 9,029원에서 2만 129원으로 약 1,100원 늘어날 전망입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "직장가입자의 보수 외 소득이 있으면 보험료가 더 붙나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "연간 보수 외 소득(이자·배당·사업·근로·연금·기타)이 2,000만원을 넘으면 초과분에 대해 보수 외 소득월액보험료가 본인 전액 부담으로 별도 부과됩니다. 초과분을 12로 나눈 뒤 소득평가율(사업·이자·배당·기타 100%, 근로·연금 50%)을 곱한 금액에 7.19%를 적용하고 장기요양보험료가 함께 붙습니다. 월 상한은 4,591,740원이며, 이자·배당은 합계 연 1,000만원 이하이면 합산하지 않습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "건강보험료는 얼마부터 얼마까지 내나요? 상한과 하한은?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 고시(보건복지부고시 제2025-222호) 기준 직장가입자 보수월액보험료는 월 20,160원부터 9,183,480원까지(본인 부담은 10,080원~4,591,740원)이고, 지역가입자 월 보험료는 20,160원~4,591,740원입니다. 보수월액이 약 280,667원보다 적으면 하한이, 약 1억 2,773만원보다 많으면 상한이 적용됩니다. 2027년 상·하한 고시는 2026년 12월 24일 기준 아직 공고 전이어서 이 계산기는 2026년 값을 그대로 사용합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "건강보험료 말고 다른 4대보험료는 어디서 보나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "국민연금은 2026년 9.5%(본인 4.75%, 2027년 10%·본인 5%)이고 기준소득월액 상한은 659만원(2026.7.1.~2027.6.30.)입니다. 고용보험은 사업 규모와 업종에 따라 요율이 다릅니다. 이 계산기는 건강보험료와 장기요양보험료만 다루며, 국민연금은 국민연금 수령액·조기연기 손익 계산기와 연봉 실수령액 계산기에서 확인할 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "이 계산기에 포함되지 않은 것은?",
+          "acceptedAnswer": { "@type": "Answer", "text": "국민건강보험공단의 경감(노인·장애인·한부모 등)과 한시적 감액, 사업장별 건강보험 조합, 지역가입자의 소득·재산 조정 신청, 기혼 피부양자의 배우자 소득 합산 판정(부부 모두 소득요건 충족 필요), 국민연금·고용보험·산재보험은 포함하지 않았습니다. 실제 고지액은 국민건강보험공단 고지서나 The건강보험 앱에서 확인하세요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bghi)"></rect>
+        <path d="M16 24.5s-6.5-4.2-6.5-9.3a3.9 3.9 0 0 1 6.5-2.8 3.9 3.9 0 0 1 6.5 2.8c0 5.1-6.5 9.3-6.5 9.3Z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"></path>
+        <defs><linearGradient id="bghi" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#0f766e"></stop><stop offset="1" stop-color="#1d4ed8"></stop></linearGradient></defs>
+      </svg>
+      <span>절세ETF허브</span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="../salary-net/">연봉 실수령액</a>
+      <a href="../national-pension/">국민연금</a>
+      <a href="../health-checkup/">건강검진</a>
+      <a href="../../#popular-tools">인기 도구</a>
+      <a href="../../#tools">제휴·도구</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="라이트/다크 테마 전환" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16.5A8.5 8.5 0 0 1 9.5 6a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">2026·2027년 요율 확정 반영 · 보건복지부·국민건강보험공단 기준 · 무료</p>
+      <h1>건강보험료,<br><span class="grad">월급·소득·재산만 넣으면 바로</span></h1>
+      <p class="lead">
+        보수월액이나 소득·재산을 넣으면
+        <strong>직장가입자(7.19%·본인 3.595%)</strong>, <strong>지역가입자(소득 평가율 + 재산 60등급 점수 × 211.5원)</strong>,
+        <strong>임의계속가입(최근 12개월 평균 보수월액, 50% 경감·36개월)</strong>의
+        <strong>건강보험료와 장기요양보험료</strong>를 계산합니다.
+        2026년 장기요양보험료율 0.9448%에서 <strong>2027년 0.9994%(건강보험료의 13.90%)</strong>로 오르는 차이와
+        <strong>피부양자 자격(소득 2,000만원·재산 5.4억)</strong> 판정까지 한 화면에서 확인하세요.
+      </p>
+      <div class="hero-chips" role="list">
+        <span class="chip" role="listitem">건강보험료율 <strong>7.19%</strong></span>
+        <span class="chip" role="listitem">장기요양 <strong>0.9448% → 0.9994%</strong></span>
+        <span class="chip" role="listitem">지역 점수당 <strong>211.5원</strong></span>
+        <span class="chip" role="listitem">피부양자 <strong>2,000만원 · 5.4억</strong></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">내 보험료 계산하기</a>
+        <a class="btn btn-ghost" href="#rates">2026·2027 요율표 보기</a>
+      </div>
+      <p class="disclaimer-line">참고용 시뮬레이션입니다. 2026년 12월 25일 확인 기준 보건복지부·국민건강보험공단 공고(2026년 7.19%·0.9448%, 2027년 7.19% 동결·0.9994%, 보건복지부고시 제2025-222호)를 반영했으며, 실제 고지액은 공단의 소득·재산 자료와 경감에 따라 달라집니다.</p>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="calc">
+    <div class="section-head">
+      <h2>건강보험료·장기요양보험료 계산</h2>
+      <p>가입 유형과 연도를 고르고 금액을 원 단위로 넣으세요. 예: 월급 300만원 = 3000000. 입력 즉시 결과가 바뀝니다.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="panel-head">
+        <h3>가입 유형·연도·소득·재산 조건</h3>
+        <p>건강보험료율은 2026·2027년 모두 7.19%, 지역가입자 재산보험료 부과점수당 금액은 211.5원으로 같고, 장기요양보험료율만 2026년 0.9448%(13.14%) → 2027년 0.9994%(13.90%)로 오릅니다.</p>
+      </div>
+
+      <div class="calc-grid">
+        <form class="inputs" id="hi-form" novalidate>
+          <div class="form-group">
+            <h3 class="group-title">① 가입 유형과 기준 연도</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="type">가입 유형</label>
+                <select id="type">
+                  <option value="worker" selected>직장가입자 (보수월액 기준)</option>
+                  <option value="regional">지역가입자 (소득 + 재산)</option>
+                  <option value="voluntary">임의계속가입자 (퇴직 후 36개월)</option>
+                  <option value="dependent">피부양자 자격 판정</option>
+                </select>
+                <p class="hint">임의계속가입은 직장 퇴직 후 지역보험료보다 싼 경우에 신청하는 제도입니다.</p>
+              </div>
+              <div class="field">
+                <label for="year">기준 연도</label>
+                <select id="year">
+                  <option value="2026">2026년 (장기요양 0.9448% · 13.14%)</option>
+                  <option value="2027" selected>2027년 (장기요양 0.9994% · 13.90%)</option>
+                </select>
+                <p class="hint">2027년은 2027년 1월분부터 적용. 월별 보험료 상·하한 고시는 2026년 값을 사용합니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" id="fg-worker">
+            <h3 class="group-title">② 직장가입자 — 보수월액</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="salary">보수월액 (월급, 비과세 제외)</label>
+                <div class="input-wrap">
+                  <input id="salary" type="number" inputmode="numeric" min="0" max="500000000" step="10000" value="3500000">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">연봉이면 ÷12. 예: 월 350만원 = 3500000. 보수월액 약 280,667원 미만은 하한, 약 1억 2,773만원 초과는 상한이 적용됩니다.</p>
+              </div>
+              <div class="field">
+                <label for="extra">연간 보수 외 소득 (선택 — 2,000만원 초과분만 부과)</label>
+                <div class="input-wrap">
+                  <input id="extra" type="number" inputmode="numeric" min="0" max="1000000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">이자·배당·사업·근로·연금·기타소득 합계. 2,000만원 이하면 0원.</p>
+              </div>
+              <div class="field">
+                <label for="extraType">보수 외 소득의 종류</label>
+                <select id="extraType">
+                  <option value="biz" selected>사업·기타·임대 소득 (100% 반영)</option>
+                  <option value="fin">이자·배당 소득 (100%, 합계 1,000만원 이하 제외)</option>
+                  <option value="earn">근로·연금 소득 (50% 반영)</option>
+                </select>
+                <p class="hint">직장가입자는 전액 본인 부담, 월 상한 4,591,740원(장기요양 별도)입니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" id="fg-regional">
+            <h3 class="group-title">② 지역가입자 — 소득과 재산</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="biz">사업·기타소득 (연간, 필요경비 차감 후)</label>
+                <div class="input-wrap">
+                  <input id="biz" type="number" inputmode="numeric" min="0" max="1000000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">100% 반영. 프리랜서는 매출이 아니라 사업소득금액(소득금액증명)을 넣으세요.</p>
+              </div>
+              <div class="field">
+                <label for="fin">이자·배당소득 (연간)</label>
+                <div class="input-wrap">
+                  <input id="fin" type="number" inputmode="numeric" min="0" max="1000000000" step="100000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">합계 1,000만원 이하면 합산 제외, 넘으면 전액 반영.</p>
+              </div>
+              <div class="field">
+                <label for="work">근로소득 (연간)</label>
+                <div class="input-wrap">
+                  <input id="work" type="number" inputmode="numeric" min="0" max="1000000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">50%만 반영. 직장가입 기간은 제외하고 입력합니다.</p>
+              </div>
+              <div class="field">
+                <label for="pension">연금소득 (연간, 공적연금)</label>
+                <div class="input-wrap">
+                  <input id="pension" type="number" inputmode="numeric" min="0" max="1000000000" step="1000000" value="12000000">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">50%만 반영(연금소득공제 전 금액). 예: 국민연금 연 1,200만원.</p>
+              </div>
+            </div>
+            <div class="field-row" style="margin-top:12px">
+              <div class="field">
+                <label for="property">재산세 과세표준 합계 (주택·건물·토지 등)</label>
+                <div class="input-wrap">
+                  <input id="property" type="number" inputmode="numeric" min="0" max="100000000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">6월 1일 기준 과세표준. 공시가격이 아니라 재산세 과세표준입니다. 1억원 공제 후 60등급 점수로 계산.</p>
+              </div>
+              <div class="field">
+                <label for="deposit">전세보증금 (무주택 세대, 선택)</label>
+                <div class="input-wrap">
+                  <input id="deposit" type="number" inputmode="numeric" min="0" max="100000000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">재산세 과세표준이 0일 때만 반영: (보증금 + 월세×40) × 30%.</p>
+              </div>
+              <div class="field">
+                <label for="monthlyRent">월세 (월, 무주택 세대, 선택)</label>
+                <div class="input-wrap">
+                  <input id="monthlyRent" type="number" inputmode="numeric" min="0" max="10000000" step="10000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">전월세 평가액 = (보증금 + 월세 × 40) × 30%. 자동차는 2022년 개편으로 부과 대상에서 빠졌습니다.</p>
+              </div>
+              <div class="field">
+                <label for="loanDeduct">주택 관련 대출 공제액 (선택)</label>
+                <div class="input-wrap">
+                  <input id="loanDeduct" type="number" inputmode="numeric" min="0" max="100000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">1세대 1주택 담보대출은 잔액 × 공정시장가액비율 최대 5,000만원, 전세보증금 대출은 30% 공제.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" id="fg-voluntary">
+            <h3 class="group-title">② 임의계속가입 — 퇴직 전 최근 12개월 평균 보수월액</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="avgSalary">최근 12개월 평균 보수월액</label>
+                <div class="input-wrap">
+                  <input id="avgSalary" type="number" inputmode="numeric" min="0" max="500000000" step="10000" value="3000000">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">퇴직 월을 포함해 보수월액보험료가 산정된 최근 12개월 평균. 급여명세서 건강보험료 ÷ 3.595%로 역산할 수 있습니다.</p>
+              </div>
+              <div class="field">
+                <label for="compareRegion">비교: 첫 지역보험료 고지액 (월, 장기요양 포함, 선택)</label>
+                <div class="input-wrap">
+                  <input id="compareRegion" type="number" inputmode="numeric" min="0" max="10000000" step="1000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">고지서의 건강보험료+장기요양보험료 합계. 넣으면 월 차이와 36개월 차이를 보여 줍니다.</p>
+              </div>
+            </div>
+            <p class="hint" style="margin-top:8px">임의계속가입은 직장 퇴직 후 <strong>지역보험료보다 싼 경우에만</strong> 신청할 이유가 있습니다. 퇴직 전 18개월 중 직장가입 기간이 통산 1년 이상이어야 하며, 첫 지역보험료 납부기한에서 2개월이 지나기 전까지 신청하고, 기간은 퇴직 다음 날부터 최대 36개월입니다.</p>
+          </div>
+
+          <div class="form-group" id="fg-dependent">
+            <h3 class="group-title">② 피부양자 자격 판정 — 소득과 재산</h3>
+            <div class="field-row">
+              <div class="field">
+                <label for="depRelation">직장가입자와의 관계</label>
+                <select id="depRelation">
+                  <option value="spouse" selected>배우자</option>
+                  <option value="parent">직계존속 (부모·장인·장모 등)</option>
+                  <option value="child">직계비속 (자녀·며느리·사위 등)</option>
+                  <option value="sibling">형제·자매</option>
+                </select>
+                <p class="hint">형제자매는 재산세 과세표준 1.8억원 이하 + 30세 미만·65세 이상·장애인 등 부양요건이 따로 필요합니다.</p>
+              </div>
+              <div class="field">
+                <label for="depIncome">연 소득 합계 (이자·배당·사업·근로·연금·기타)</label>
+                <div class="input-wrap">
+                  <input id="depIncome" type="number" inputmode="numeric" min="0" max="1000000000" step="1000000" value="12000000">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">공적연금은 감액 없이 전액 합산. 기혼자는 부부 모두 이 요건을 충족해야 합니다.</p>
+              </div>
+              <div class="field">
+                <label for="depBiz">사업소득 금액 (연간)</label>
+                <div class="input-wrap">
+                  <input id="depBiz" type="number" inputmode="numeric" min="0" max="1000000000" step="1000000" value="0">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">원칙적으로 없어야 하며, 사업자등록이 없는 경우 등은 연 500만원까지 인정합니다.</p>
+              </div>
+              <div class="field">
+                <label for="depBizStatus">사업자등록·자격 상태</label>
+                <select id="depBizStatus">
+                  <option value="none" selected>사업자등록 없음 (사업소득 500만원 이하 허용)</option>
+                  <option value="reg">사업자등록 있음 (사업소득 0원이어야)</option>
+                  <option value="disabled">장애인·국가유공자 등 (등록 여부 무관 500만원 이하)</option>
+                </select>
+                <p class="hint">주택임대소득은 사업자등록 여부와 관계없이 사업소득이 있으면 제외됩니다.</p>
+              </div>
+              <div class="field">
+                <label for="depProperty">재산세 과세표준 합계 (본인 명의)</label>
+                <div class="input-wrap">
+                  <input id="depProperty" type="number" inputmode="numeric" min="0" max="100000000000" step="1000000" value="300000000">
+                  <span class="unit">원</span>
+                </div>
+                <p class="hint">토지·건축물·주택·선박·항공기의 재산세 과세표준. 예금·주식·자동차는 제외됩니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="reset-btn">초기화</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="print-btn">결과 인쇄</button>
+            <span class="instant-note">입력 즉시 자동 계산</span>
+          </div>
+        </form>
+
+        <div class="outputs" id="hi-output" aria-live="polite">
+          <div class="result-hero">
+            <span class="result-label" id="hero-label">월 건강보험료 + 장기요양보험료 (본인 부담)</span>
+            <strong class="result-value" id="hero-value">—</strong>
+            <span class="result-sub" id="hero-sub"></span>
+          </div>
+
+          <div class="badges" id="hi-badges"></div>
+
+          <div class="table-wrap">
+            <table class="summary-table">
+              <caption id="detail-caption">건강보험료 계산 명세</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col" class="amt">금액·값</th></tr></thead>
+              <tbody id="detail-body"></tbody>
+            </table>
+          </div>
+
+          <p class="note" id="hi-note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell" id="compare">
+    <div class="section-head">
+      <h2>2026년 vs 2027년 — 보수월액별·소득별 비교</h2>
+      <p>건강보험료율은 7.19%로 같고, 장기요양보험료율만 0.9448%에서 0.9994%로 오릅니다. 아래 표는 보수 외 소득·재산이 없다는 가정입니다.</p>
+    </div>
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption id="salary-caption">직장가입자 보수월액별 월 본인 부담 (건강보험료 + 장기요양보험료)</caption>
+          <thead>
+            <tr>
+              <th scope="col">보수월액</th>
+              <th scope="col" class="amt">2026년 (0.9448%)</th>
+              <th scope="col" class="amt">2027년 (0.9994%)</th>
+              <th scope="col" class="amt">차이 (2027−2026)</th>
+            </tr>
+          </thead>
+          <tbody id="salary-body"></tbody>
+        </table>
+        <p class="table-note" id="salary-note"></p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption id="regional-caption">지역가입자 연 소득별 월 부담 (재산·전월세 없음, 사업소득 100% 가정)</caption>
+          <thead>
+            <tr>
+              <th scope="col">연 소득</th>
+              <th scope="col" class="amt">2026년</th>
+              <th scope="col" class="amt">2027년</th>
+              <th scope="col" class="amt">차이 (2027−2026)</th>
+            </tr>
+          </thead>
+          <tbody id="regional-body"></tbody>
+        </table>
+        <p class="table-note" id="regional-note"></p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>직장가입자 월급별 본인 부담 예시 — 건강보험료 · 장기요양보험료 (보수 외 소득 없음)</caption>
+          <thead>
+            <tr>
+              <th scope="col">보수월액</th>
+              <th scope="col" class="amt">2026 건강보험료</th>
+              <th scope="col" class="amt">2026 장기요양</th>
+              <th scope="col" class="amt">2026 합계</th>
+              <th scope="col" class="amt">2027 건강보험료</th>
+              <th scope="col" class="amt">2027 장기요양</th>
+              <th scope="col" class="amt">2027 합계</th>
+            </tr>
+          </thead>
+          <tbody id="example-body"></tbody>
+        </table>
+        <p class="table-note">건강보험료는 원 단위 절사, 장기요양보험료는 10원 미만 절사. 사업주도 같은 금액을 부담합니다. 300만원 기준 2027년 장기요양보험료는 공단 안내 산식(건강보험료 × 0.9994% ÷ 7.19%)으로 14,991원 — 이 표의 14,990원과 1원 차이는 끝수 처리 시점 차이입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell" id="rates">
+    <div class="section-head">
+      <h2>계산 근거가 되는 요율·점수표·기준</h2>
+      <p>보건복지부 보도자료(2025.8.28. 2026년 7.19% 결정 · 2025.11.4. 2026년 장기요양 0.9448% · 2026.9.8. 제15차 건정심 2027년 7.19% 동결 · 2026.10.30. 장기요양위원회 2027년 0.9994% · 2026.12.22. 국무회의 의결), 보건복지부고시 제2025-222호(2025.12.24., 2026.1.1. 시행), 국민건강보험법 시행령 제41조·제42조·별표 4, 시행규칙 제44조·별표 1의2. 확인일 2026년 12월 25일.</p>
+    </div>
+
+    <div class="calc-card">
+      <div class="table-wrap">
+        <table class="summary-table">
+          <caption>건강보험료율·장기요양보험료율 — 2025년 → 2026년 → 2027년</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col" class="amt">2025년</th><th scope="col" class="amt">2026년</th><th scope="col" class="amt">2027년</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">건강보험료율 (직장·지역)</th><td class="amt">7.09%</td><td class="amt">7.19% (+0.10%p)</td><td class="amt">7.19% (동결)</td></tr>
+            <tr><th scope="row">직장가입자 본인 부담</th><td class="amt">3.545%</td><td class="amt">3.595%</td><td class="amt">3.595%</td></tr>
+            <tr class="is-key"><th scope="row">장기요양보험료율 (소득 대비)</th><td class="amt">0.9182%</td><td class="amt">0.9448%</td><td class="amt">0.9994% (5.78% 인상)</td></tr>
+            <tr class="is-key"><th scope="row">건강보험료 대비 장기요양보험료율</th><td class="amt">12.95%</td><td class="amt">13.14%</td><td class="amt">13.90%</td></tr>
+            <tr><th scope="row">지역 재산보험료 부과점수당 금액</th><td class="amt">—</td><td class="amt">211.5원</td><td class="amt">211.5원 (동결)</td></tr>
+            <tr><th scope="row">직장 월평균 보험료 (본인)</th><td class="amt">158,464원</td><td class="amt">160,699원</td><td class="amt">—</td></tr>
+            <tr><th scope="row">지역 월평균 보험료</th><td class="amt">88,962원</td><td class="amt">90,242원</td><td class="amt">—</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">2027년 장기요양보험료율은 2027년 1월 1일 시행(노인장기요양보험법 시행령 개정, 2026.12.22. 국무회의 의결). 가입자 세대당 월평균 장기요양보험료는 2026년 19,029원 → 2027년 20,129원(약 1,100원 증가)으로 전망됩니다.</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>월별 보험료 상한·하한 — 보건복지부고시 제2025-222호 (2026년 1월분부터)</caption>
+          <thead><tr><th scope="col">구분</th><th scope="col" class="amt">월 상한</th><th scope="col" class="amt">월 하한</th><th scope="col" class="amt">상·하한 해당 보수월액</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">직장가입자 보수월액보험료 (노사 합산)</th><td class="amt">9,183,480원</td><td class="amt">20,160원</td><td class="amt">약 1억 2,773만원 / 약 280,667원</td></tr>
+            <tr class="is-key"><th scope="row">직장가입자 본인 부담 (건강보험료)</th><td class="amt">4,591,740원</td><td class="amt">10,080원</td><td class="amt">—</td></tr>
+            <tr><th scope="row">보수 외 소득월액보험료 · 지역가입자 월 보험료</th><td class="amt">4,591,740원</td><td class="amt">20,160원</td><td class="amt">소득월액 280,389원</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">2027년 상·하한은 2026년 12월 24일 기준 아직 고시 전이어서 이 계산기는 2026년 고시 값을 그대로 적용합니다(고시 개정 시 달라질 수 있음).</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>지역가입자 재산등급별 점수 — 국민건강보험법 시행령 별표 4 (재산금액은 1억원 공제 후, 단위 만원)</caption>
+          <thead><tr><th scope="col">등급</th><th scope="col" class="amt">재산금액</th><th scope="col" class="amt">점수</th><th scope="col">등급</th><th scope="col" class="amt">재산금액</th><th scope="col" class="amt">점수</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="amt">450 이하</td><td class="amt">22</td><td>31</td><td class="amt">38,800 초과~43,200</td><td class="amt">757</td></tr>
+            <tr><td>2</td><td class="amt">450 초과~900</td><td class="amt">44</td><td>32</td><td class="amt">43,200 초과~48,100</td><td class="amt">785</td></tr>
+            <tr><td>3</td><td class="amt">900 초과~1,350</td><td class="amt">66</td><td>33</td><td class="amt">48,100 초과~53,600</td><td class="amt">812</td></tr>
+            <tr><td>4</td><td class="amt">1,350 초과~1,800</td><td class="amt">97</td><td>34</td><td class="amt">53,600 초과~59,700</td><td class="amt">841</td></tr>
+            <tr><td>5</td><td class="amt">1,800 초과~2,250</td><td class="amt">122</td><td>35</td><td class="amt">59,700 초과~66,500</td><td class="amt">881</td></tr>
+            <tr><td>6</td><td class="amt">2,250 초과~2,700</td><td class="amt">146</td><td>36</td><td class="amt">66,500 초과~74,000</td><td class="amt">921</td></tr>
+            <tr><td>7</td><td class="amt">2,700 초과~3,150</td><td class="amt">171</td><td>37</td><td class="amt">74,000 초과~82,400</td><td class="amt">961</td></tr>
+            <tr><td>8</td><td class="amt">3,150 초과~3,600</td><td class="amt">195</td><td>38</td><td class="amt">82,400 초과~91,800</td><td class="amt">1,001</td></tr>
+            <tr><td>9</td><td class="amt">3,600 초과~4,050</td><td class="amt">219</td><td>39</td><td class="amt">91,800 초과~103,000</td><td class="amt">1,041</td></tr>
+            <tr><td>10</td><td class="amt">4,050 초과~4,500</td><td class="amt">244</td><td>40</td><td class="amt">103,000 초과~114,000</td><td class="amt">1,091</td></tr>
+            <tr><td>11</td><td class="amt">4,500 초과~5,020</td><td class="amt">268</td><td>41</td><td class="amt">114,000 초과~127,000</td><td class="amt">1,141</td></tr>
+            <tr><td>12</td><td class="amt">5,020 초과~5,590</td><td class="amt">294</td><td>42</td><td class="amt">127,000 초과~142,000</td><td class="amt">1,191</td></tr>
+            <tr><td>13</td><td class="amt">5,590 초과~6,220</td><td class="amt">320</td><td>43</td><td class="amt">142,000 초과~158,000</td><td class="amt">1,241</td></tr>
+            <tr><td>14</td><td class="amt">6,220 초과~6,930</td><td class="amt">344</td><td>44</td><td class="amt">158,000 초과~176,000</td><td class="amt">1,291</td></tr>
+            <tr><td>15</td><td class="amt">6,930 초과~7,710</td><td class="amt">365</td><td>45</td><td class="amt">176,000 초과~196,000</td><td class="amt">1,341</td></tr>
+            <tr><td>16</td><td class="amt">7,710 초과~8,590</td><td class="amt">386</td><td>46</td><td class="amt">196,000 초과~218,000</td><td class="amt">1,391</td></tr>
+            <tr><td>17</td><td class="amt">8,590 초과~9,570</td><td class="amt">412</td><td>47</td><td class="amt">218,000 초과~242,000</td><td class="amt">1,451</td></tr>
+            <tr><td>18</td><td class="amt">9,570 초과~10,700</td><td class="amt">439</td><td>48</td><td class="amt">242,000 초과~270,000</td><td class="amt">1,511</td></tr>
+            <tr><td>19</td><td class="amt">10,700 초과~11,900</td><td class="amt">465</td><td>49</td><td class="amt">270,000 초과~300,000</td><td class="amt">1,571</td></tr>
+            <tr><td>20</td><td class="amt">11,900 초과~13,300</td><td class="amt">490</td><td>50</td><td class="amt">300,000 초과~330,000</td><td class="amt">1,641</td></tr>
+            <tr><td>21</td><td class="amt">13,300 초과~14,800</td><td class="amt">516</td><td>51</td><td class="amt">330,000 초과~363,000</td><td class="amt">1,711</td></tr>
+            <tr><td>22</td><td class="amt">14,800 초과~16,400</td><td class="amt">535</td><td>52</td><td class="amt">363,000 초과~399,300</td><td class="amt">1,781</td></tr>
+            <tr><td>23</td><td class="amt">16,400 초과~18,300</td><td class="amt">559</td><td>53</td><td class="amt">399,300 초과~439,230</td><td class="amt">1,851</td></tr>
+            <tr><td>24</td><td class="amt">18,300 초과~20,400</td><td class="amt">586</td><td>54</td><td class="amt">439,230 초과~483,153</td><td class="amt">1,921</td></tr>
+            <tr><td>25</td><td class="amt">20,400 초과~22,700</td><td class="amt">611</td><td>55</td><td class="amt">483,153 초과~531,468</td><td class="amt">1,991</td></tr>
+            <tr><td>26</td><td class="amt">22,700 초과~25,300</td><td class="amt">637</td><td>56</td><td class="amt">531,468 초과~584,615</td><td class="amt">2,061</td></tr>
+            <tr><td>27</td><td class="amt">25,300 초과~28,100</td><td class="amt">659</td><td>57</td><td class="amt">584,615 초과~643,077</td><td class="amt">2,131</td></tr>
+            <tr><td>28</td><td class="amt">28,100 초과~31,300</td><td class="amt">681</td><td>58</td><td class="amt">643,077 초과~707,385</td><td class="amt">2,201</td></tr>
+            <tr><td>29</td><td class="amt">31,300 초과~34,900</td><td class="amt">706</td><td>59</td><td class="amt">707,385 초과~778,124</td><td class="amt">2,271</td></tr>
+            <tr><td>30</td><td class="amt">34,900 초과~38,800</td><td class="amt">731</td><td>60</td><td class="amt">778,124 초과</td><td class="amt">2,341</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">재산보험료(월) = 점수 × 211.5원. 재산금액 = 재산세 과세표준 합계 + (무주택 세대 전월세 평가액) − 기본공제 1억원 − 주택 관련 대출 공제액. 전월세 평가액 = (보증금 + 월세 × 40) × 30%. 자동차는 부과 대상에서 제외(2022년 7월 개편).</p>
+      </div>
+
+      <div class="table-wrap" style="margin-top:18px">
+        <table class="summary-table">
+          <caption>피부양자 자격 기준 — 국민건강보험법 시행규칙 별표 1·별표 1의2 (2026·2027년 동일)</caption>
+          <thead><tr><th scope="col">요건</th><th scope="col">기준</th><th scope="col">결과</th></tr></thead>
+          <tbody>
+            <tr class="is-key"><th scope="row">소득 요건</th><td>6가지 소득 합계 연 2,000만원 이하 (공적연금은 전액 합산)</td><td>초과 시 탈락</td></tr>
+            <tr><th scope="row">사업소득</th><td>원칙적으로 없음. 사업자등록 없는 경우·장애인·유공자 등은 연 500만원 이하</td><td>초과 시 탈락</td></tr>
+            <tr><th scope="row">재산 요건 ①</th><td>재산세 과세표준 5.4억원 이하</td><td>인정 가능</td></tr>
+            <tr><th scope="row">재산 요건 ②</th><td>재산세 과세표준 5.4억원 초과~9억원 이하 + 연 소득 1,000만원 이하</td><td>조건부 인정</td></tr>
+            <tr><th scope="row">재산 요건 ③</th><td>재산세 과세표준 9억원 초과</td><td>탈락</td></tr>
+            <tr><th scope="row">형제자매</th><td>재산세 과세표준 1.8억원 이하 + 30세 미만·65세 이상·장애인 등 부양요건</td><td>초과 시 탈락</td></tr>
+            <tr><th scope="row">기혼자</th><td>부부 모두 소득 요건 충족</td><td>미충족 시 탈락</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">2022년 9월 부과체계 개편 이후 소득·재산 기준은 2027년에도 그대로입니다. 탈락 첫해 80% 경감은 2026년 8월분으로 종료되었습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell guide" id="guide">
+    <div class="section-head">
+      <h2>건강보험료는 이 순서로 계산됩니다</h2>
+      <p>가입 유형에 따라 계산식이 다르지만, 모두 ① 기준액 → ② 건강보험료율 7.19% → ③ 장기요양보험료율(13.14% / 13.90%) 순서입니다.</p>
+    </div>
+    <div class="prose">
+      <h3>1. 직장가입자 — 보수월액의 절반이 본인 부담</h3>
+      <p>건강보험료 = 보수월액 × 7.19%, 이 중 50%(보수월액 × 3.595%)가 급여에서 빠집니다. 사업주도 같은 금액을 냅니다. 장기요양보험료 = 본인 부담 건강보험료 × 13.14%(2026년) 또는 13.90%(2027년)이고, 급여명세서에는 두 항목이 함께 찍힙니다. 월급 300만원이면 2026년 107,850원 + 14,170원 = 122,020원, 2027년에는 장기요양만 올라 107,850원 + 14,990원 = 122,840원입니다.</p>
+      <h3>2. 지역가입자 — 소득보험료 + 재산보험료</h3>
+      <p>소득보험료 = 소득월액 × 7.19%. 소득월액은 연간 소득을 종류별 평가율로 반영해 12로 나눕니다. 사업·기타소득과 이자·배당(합계 1,000만원 초과 시)은 100%, 근로·연금소득은 50%만 반영하고, 소득월액이 28만원(연 336만원) 이하이면 소득보험료 대신 하한액 20,160원이 부과됩니다. 재산보험료는 재산세 과세표준(+무주택 세대 전월세 평가액)에서 1억원을 빼고 60개 등급의 점수를 찾아 211.5원을 곱합니다. 예: 공적연금 연 2,400만원(평가 후 1,200만원 → 월 100만원)이면 건강보험료 71,900원에 장기요양보험료 9,990원(2027년)으로 월 81,890원입니다.</p>
+      <h3>3. 임의계속가입 — 퇴직 후 36개월, 재직 때 수준으로</h3>
+      <p>최근 12개월 평균 보수월액 × 7.19%를 전액 본인이 낸 뒤 50%를 경감받으므로 결과는 평균 보수월액의 3.595% — 재직 때 본인 부담과 같습니다. 예: 평균 300만원이면 건강보험료 107,850원 + 장기요양 14,170원(2026년) = 122,020원입니다. 지역보험료 첫 고지액이 이보다 비쌀 때만 신청할 이유가 있고, 기간은 퇴직 다음 날부터 최대 36개월(신청이 늦어도 연장되지 않음)입니다.</p>
+      <h3>4. 피부양자 — 소득 2,000만원, 재산 5.4억/9억</h3>
+      <p>배우자·직계존속·직계비속(그 배우자)은 소득 합계 연 2,000만원 이하, 사업소득 500만원 이하(사업자등록이 없거나 장애인 등), 재산세 과세표준 5.4억원 이하이면 피부양자로 인정됩니다. 재산이 5.4억원을 넘어 9억원 이하이면 연 소득 1,000만원 이하일 때만 인정되고, 9억원을 넘으면 탈락입니다. 공적연금은 전액 합산되는 점이 헷갈리므로 주의하세요.</p>
+      <h3>5. 2027년에 달라지는 것</h3>
+      <p>2027년 1월분부터 장기요양보험료율이 0.9448% → 0.9994%(건강보험료의 13.14% → 13.90%)로 5.78% 인상됩니다. 건강보험료율 7.19%와 지역 재산점수당 211.5원은 동결됐고, 피부양자 소득·재산 기준도 그대로입니다. 다만 2027년 월별 보험료 상·하한 고시는 아직 공고 전이어서 이 계산기는 2026년 값을 사용합니다.</p>
+      <p class="source-note">출처: 보건복지부 보도자료(2026년 건강보험료율 7.19%, 2026년도 장기요양보험료율 0.9448%, 2027년 건강보험료율 7.19% 동결, 2027년 장기요양보험료율 0.9994%), 보건복지부고시 제2025-222호 「월별 건강보험료액의 상한과 하한에 관한 고시」, 국민건강보험공단 「보험료율 인상 안내」「직장가입자 보수 외 소득월액보험료」「지역가입자 부과체계」「임의계속가입자 가입안내」, 국민건강보험법 시행령 제41조·제42조·별표 4·제77조, 시행규칙 제44조·별표 1의2·제62조·제63조.</p>
+    </div>
+  </section>
+
+  <section class="shell" id="faq">
+    <div class="section-head">
+      <h2>자주 묻는 질문</h2>
+      <p>건강보험료 계산·장기요양보험료·임의계속가입·피부양자 기준에 대해 자주 묻는 내용입니다.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>2026년·2027년 건강보험료율은 얼마인가요?</summary>
+        <div class="faq-body"><p>2026년 직장·지역가입자 건강보험료율은 7.19%(2025년 7.09%에서 1.48% 인상)이고, 2027년도 7.19%로 동결됐습니다(2026년 9월 8일 건강보험정책심의위원회). 직장가입자는 절반인 3.595%를 본인이 부담하고 나머지는 사용자가 냅니다. 장기요양보험료율은 2026년 0.9448%(건강보험료의 13.14%), 2027년 0.9994%(13.90%, 5.78% 인상)로 2027년 1월분부터 인상됩니다. 지역가입자 재산보험료 부과점수당 금액은 2026·2027년 모두 211.5원입니다.</p></div>
+      </details>
+      <details>
+        <summary>직장가입자 건강보험료는 어떻게 계산하나요?</summary>
+        <div class="faq-body"><p>보수월액 × 7.19%가 전체 건강보험료이고, 이 중 50%(보수월액 × 3.595%)를 본인이 부담합니다. 장기요양보험료는 본인 부담 건강보험료 × (0.9448% ÷ 7.19%) 또는 (0.9994% ÷ 7.19%)로 계산합니다. 예: 보수월액 300만원이면 2026년 건강보험료 본인 107,850원, 장기요양보험료 14,170원(10원 미만 절사)으로 월 122,020원입니다. 월 보험료 하한은 20,160원(본인 10,080원), 상한은 9,183,480원(본인 4,591,740원)입니다.</p></div>
+      </details>
+      <details>
+        <summary>지역가입자 건강보험료의 소득 보험료와 재산 보험료는 어떻게 나뉘나요?</summary>
+        <div class="faq-body"><p>소득보험료 = 소득월액 × 7.19%이고, 소득월액은 연간 소득을 종류별 평가율로 반영해 12로 나눈 금액입니다. 사업·기타소득과 이자·배당소득은 100%(이자·배당은 합계 연 1,000만원 이하이면 합산 제외), 근로·연금소득은 50%만 반영합니다. 소득월액이 28만원(연 336만원) 이하이면 소득보험료 대신 하한액 20,160원이 부과됩니다. 재산보험료 = 재산등급별 점수 × 211.5원이며, 재산세 과세표준(무주택 세대는 전월세 평가액 포함)에서 1억원을 공제한 금액으로 60개 등급 중 점수를 찾습니다.</p></div>
+      </details>
+      <details>
+        <summary>피부양자 자격 기준은 무엇인가요?</summary>
+        <div class="faq-body"><p>소득 요건은 이자·배당·사업·근로·연금·기타소득을 모두 합쳐 연 2,000만원 이하(공적연금은 전액 합산)이고, 사업소득은 원칙적으로 없어야 하며 사업자등록이 없는 경우 등은 연 500만원까지 인정합니다. 재산 요건은 재산세 과세표준 합계가 5.4억원 이하이면 되고, 5.4억원 초과~9억원 이하이면 연 소득 1,000만원 이하일 때만 인정되며, 9억원을 넘으면 탈락합니다. 형제자매는 재산세 과세표준 1.8억원 이하여야 합니다. 2026·2027년 기준은 2022년 9월 개편 이후 그대로입니다.</p></div>
+      </details>
+      <details>
+        <summary>임의계속가입 보험료는 어떻게 계산되고 언제까지 신청하나요?</summary>
+        <div class="faq-body"><p>퇴직 전 18개월 동안 직장가입자 자격이 통산 1년 이상이면, 지역가입자가 된 뒤 최초로 고지받은 지역보험료 납부기한에서 2개월이 지나기 전까지 신청할 수 있습니다. 보험료는 퇴직 월을 포함한 최근 12개월 평균 보수월액 × 7.19%이고 50% 경감되어 재직 때 본인 부담과 같은 수준(평균 보수월액의 3.595%)이 됩니다. 기간은 퇴직 다음 날부터 최대 36개월이며 장기요양보험료가 따로 붙습니다. 지역보험료보다 싼 경우에만 신청할 이유가 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>2027년에 보험료는 얼마나 오르나요?</summary>
+        <div class="faq-body"><p>2027년 건강보험료율은 7.19%로 동결됐지만 장기요양보험료율이 0.9448%에서 0.9994%로 5.78% 인상되어, 2027년 1월분부터 건강보험료의 13.14%에서 13.90%가 장기요양보험료로 붙습니다. 보수월액 300만원 직장가입자의 본인 부담 장기요양보험료는 월 14,991원(2026년 14,170원 안팎)이 됩니다. 가입자 세대당 월평균 장기요양보험료는 1만 9,029원에서 2만 129원으로 약 1,100원 늘어날 전망입니다.</p></div>
+      </details>
+      <details>
+        <summary>직장가입자의 보수 외 소득이 있으면 보험료가 더 붙나요?</summary>
+        <div class="faq-body"><p>연간 보수 외 소득(이자·배당·사업·근로·연금·기타)이 2,000만원을 넘으면 초과분에 대해 보수 외 소득월액보험료가 본인 전액 부담으로 별도 부과됩니다. 초과분을 12로 나눈 뒤 소득평가율(사업·이자·배당·기타 100%, 근로·연금 50%)을 곱한 금액에 7.19%를 적용하고 장기요양보험료가 함께 붙습니다. 월 상한은 4,591,740원이며, 이자·배당은 합계 연 1,000만원 이하이면 합산하지 않습니다.</p></div>
+      </details>
+      <details>
+        <summary>건강보험료는 얼마부터 얼마까지 내나요? 상한과 하한은?</summary>
+        <div class="faq-body"><p>2026년 고시(보건복지부고시 제2025-222호) 기준 직장가입자 보수월액보험료는 월 20,160원부터 9,183,480원까지(본인 부담은 10,080원~4,591,740원)이고, 지역가입자 월 보험료는 20,160원~4,591,740원입니다. 보수월액이 약 280,667원보다 적으면 하한이, 약 1억 2,773만원보다 많으면 상한이 적용됩니다. 2027년 상·하한 고시는 2026년 12월 24일 기준 아직 공고 전이어서 이 계산기는 2026년 값을 그대로 사용합니다.</p></div>
+      </details>
+      <details>
+        <summary>건강보험료 말고 다른 4대보험료는 어디서 보나요?</summary>
+        <div class="faq-body"><p>국민연금은 2026년 9.5%(본인 4.75%, 2027년 10%·본인 5%)이고 기준소득월액 상한은 659만원(2026.7.1.~2027.6.30.)입니다. 고용보험은 사업 규모와 업종에 따라 요율이 다릅니다. 이 계산기는 건강보험료와 장기요양보험료만 다루며, 국민연금은 국민연금 수령액·조기연기 손익 계산기와 연봉 실수령액 계산기에서 확인할 수 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>이 계산기에 포함되지 않은 것은?</summary>
+        <div class="faq-body"><p>국민건강보험공단의 경감(노인·장애인·한부모 등)과 한시적 감액, 사업장별 건강보험 조합, 지역가입자의 소득·재산 조정 신청, 기혼 피부양자의 배우자 소득 합산 판정(부부 모두 소득요건 충족 필요), 국민연금·고용보험·산재보험은 포함하지 않았습니다. 실제 고지액은 국민건강보험공단 고지서나 The건강보험 앱에서 확인하세요.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="shell partner" id="benefit-help">
+    <div class="aff-box">
+      <h3>건강보험료·피부양자 확인 전 — 인증·신용 준비</h3>
+      <p class="aff-lead">The건강보험 앱·정부24·홈택스에서 소득·재산 자료를 확인하려면 공동인증서가 쓰이고, 피부양자에서 탈락해 지역보험료를 내게 되면 신용점수와 금융 거래 조건을 미리 확인해 두는 것이 좋습니다.</p>
+      <div class="aff-buttons">
+        <a class="aff-btn primary" href="https://click.linkprice.com/click.php?m=signgate&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">한국정보인증 공동인증서 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=allcredit&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">올크레딧 신용등급 무료조회 →</a>
+        <a class="aff-btn" href="https://click.linkprice.com/click.php?m=mycredit1&amp;a=A100711830&amp;l=0000" target="_blank" rel="noopener noreferrer sponsored">NICE지키미 신용점수 확인 →</a>
+      </div>
+      <p class="aff-note">이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="shell tools" id="tools">
+    <div class="section-head">
+      <h2>함께 보면 좋은 도구</h2>
+      <p>건강보험료와 함께 확인하면 좋은 세금·연금·검진 계산기입니다.</p>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="../salary-net/">
+        <span class="tool-tag">연봉 실수령액</span>
+        <h3>2026·2027 연봉 실수령액·퇴직금</h3>
+        <p>4대보험(건강보험·국민연금·고용보험)과 근로소득세를 뺀 월 실수령액을 계산합니다.</p>
+        <span class="tool-cta">실수령액 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../national-pension/">
+        <span class="tool-tag">국민연금</span>
+        <h3>국민연금 예상 수령액·조기연기 손익</h3>
+        <p>가입기간과 평균소득으로 예상 월 연금액과 조기·연기 손익분기 나이를 계산합니다.</p>
+        <span class="tool-cta">수령액 계산하기 →</span>
+      </a>
+      <a class="tool-card" href="../dividend-etf-tax/">
+        <span class="tool-tag">피부양자·금융소득</span>
+        <h3>월배당 ETF 세후 수령액·건보료</h3>
+        <p>배당·이자 소득이 생기면 금융소득종합과세 2,000만원과 피부양자 탈락 여부를 확인하세요.</p>
+        <span class="tool-cta">세후 수령액 계산 →</span>
+      </a>
+      <a class="tool-card" href="../health-checkup/">
+        <span class="tool-tag">건강검진</span>
+        <h3>2026 국가건강검진 대상 판정기</h3>
+        <p>출생연도와 가입 유형으로 검진 대상 여부와 무료 검사 항목, 추가 검사비를 확인합니다.</p>
+        <span class="tool-cta">검진 대상 판정 →</span>
+      </a>
+    </div>
+  </section>
+
+  <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
+    <span class="ad-label">AD</span>
+    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
+    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
+  </aside>
+
+  <section class="shell privacy" id="privacy">
+    <h2>개인정보와 쿠키</h2>
+    <ul>
+      <li>계산기에 입력한 보수월액·소득·재산·가입 유형은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
+      <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <p class="disclaimer-line">자세한 내용은 <a href="../../privacy.html">개인정보처리방침</a>과 <a href="../../terms.html">이용약관 및 면책조항</a>, 사이트 운영 방식은 <a href="../../about.html">사이트 소개 및 문의</a>에서 확인할 수 있습니다.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>절세ETF허브</strong>
+      <p>2026·2027년 절세·금융·생활 계산기를 무료로 제공하는 정보 사이트입니다.</p>
+    </div>
+    <div class="footer-links">
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <a href="../../">홈</a>
+        <a href="../salary-net/">연봉 실수령액</a>
+        <a href="../national-pension/">국민연금</a>
+        <a href="../health-checkup/">건강검진</a>
+        <a href="#privacy">개인정보·쿠키</a>
+      </nav>
+      <nav class="footer-nav" aria-label="사이트 정보 및 약관">
+        <a href="../../about.html">사이트 소개</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../terms.html">이용약관</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>참고용 안내:</strong> 본 사이트의 계산 결과는 입력값과 2026년 12월 25일 확인 기준 보건복지부·국민건강보험공단의 보험료율·고시에 따른 추정으로, 의료·세무 자문이 아닙니다. 실제 고지액은 공단의 소득·재산 자료와 경감에 따라 달라질 수 있습니다.</p>
+    <p>© 2026 절세ETF허브. All rights reserved.</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">이 계산기는 JavaScript를 사용합니다. 브라우저에서 JavaScript를 켜면 결과가 자동으로 계산됩니다.</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  function el(id) { return document.getElementById(id); }
+  function num(v) { v = Number(v); return isFinite(v) ? v : 0; }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n, d) {
+    if (!isFinite(n)) n = 0;
+    d = d || 0;
+    var neg = n < 0;
+    var s = Math.abs(n).toFixed(d);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts.join('.');
+  }
+  function won(n) { return fmt(Math.round(n)) + '원'; }
+  function manwon(n) { return fmt(Math.round(n / 10000)) + '만원'; }
+  function pct(r, d) { return (r * 100).toFixed(d === undefined ? 1 : d) + '%'; }
+  function floor10(n) { return Math.floor((n + 1e-6) / 10) * 10; }
+
+  /* 2026·2027 보험료율 — 보건복지부·건정심·장기요양위원회 확정값 */
+  var RATES = {
+    2026: { health: 0.0719, ltc: 0.009448, ltcRatio: 0.009448 / 0.0719, ltcPctText: '13.14%', ltcText: '0.9448%', point: 211.5, empMin: 10080, empMax: 4591740, totalMin: 20160, totalMax: 9183480 },
+    2027: { health: 0.0719, ltc: 0.009994, ltcRatio: 0.009994 / 0.0719, ltcPctText: '13.90%', ltcText: '0.9994%', point: 211.5, empMin: 10080, empMax: 4591740, totalMin: 20160, totalMax: 9183480 }
+  };
+  var FIN_EXCLUDE = 10000000;      /* 이자·배당 합계 1,000만원 이하 합산 제외 */
+  var EXTRA_THRESHOLD = 20000000;  /* 보수 외 소득 2,000만원 초과분만 부과 */
+  var PROP_BASE_DEDUCT = 100000000; /* 재산 기본공제 1억원 */
+  var LOW_INCOME_MONTHLY = 280000;  /* 소득월액 28만원 이하 → 하한 20,160원 */
+
+  /* 재산등급별 점수 60등급 — 시행령 별표 4 (상한 만원, 점수) */
+  var GRADES = [
+    [450, 22], [900, 44], [1350, 66], [1800, 97], [2250, 122], [2700, 146], [3150, 171], [3600, 195], [4050, 219], [4500, 244],
+    [5020, 268], [5590, 294], [6220, 320], [6930, 344], [7710, 365], [8590, 386], [9570, 412], [10700, 439], [11900, 465], [13300, 490],
+    [14800, 516], [16400, 535], [18300, 559], [20400, 586], [22700, 611], [25300, 637], [28100, 659], [31300, 681], [34900, 706], [38800, 731],
+    [43200, 757], [48100, 785], [53600, 812], [59700, 841], [66500, 881], [74000, 921], [82400, 961], [91800, 1001], [103000, 1041], [114000, 1091],
+    [127000, 1141], [142000, 1191], [158000, 1241], [176000, 1291], [196000, 1341], [218000, 1391], [242000, 1451], [270000, 1511], [300000, 1571], [330000, 1641],
+    [363000, 1711], [399300, 1781], [439230, 1851], [483153, 1921], [531468, 1991], [584615, 2061], [643077, 2131], [707385, 2201], [778124, 2271], [Infinity, 2341]
+  ];
+
+  function gradeFor(amount) {
+    if (amount <= 0) return { grade: 0, score: 0, limit: 0 };
+    var man = amount / 10000;
+    for (var i = 0; i < GRADES.length; i++) {
+      if (man <= GRADES[i][0]) return { grade: i + 1, score: GRADES[i][1], limit: GRADES[i][0] };
+    }
+    return { grade: 60, score: 2341, limit: Infinity };
+  }
+
+  /* 직장가입자 보수 외 소득월액보험료 (본인 전액) */
+  function extraMonthly(extraAnnual, extraType, year) {
+    var R = RATES[year];
+    var e = Math.max(0, extraAnnual);
+    if (extraType === 'fin' && e <= FIN_EXCLUDE) e = 0;
+    if (e <= EXTRA_THRESHOLD) {
+      return { extraIncome: e, excessAnnual: 0, assessedMonthly: 0, health: 0, ltc: 0, total: 0 };
+    }
+    var ratio = extraType === 'earn' ? 0.5 : 1;
+    var assessedMonthly = (e - EXTRA_THRESHOLD) / 12 * ratio;
+    var health = Math.min(floor10(assessedMonthly * R.health), R.empMax);
+    var ltc = floor10(health * R.ltcRatio);
+    return { extraIncome: e, excessAnnual: e - EXTRA_THRESHOLD, assessedMonthly: assessedMonthly, health: health, ltc: ltc, total: health + ltc };
+  }
+
+  /* 직장가입자: 보수월액 기준 */
+  function worker(salary, year, extraAnnual, extraType) {
+    var R = RATES[year];
+    salary = Math.max(0, salary);
+    var empHealth = Math.floor(salary * R.health * 0.5 + 1e-6);
+    var capped = '';
+    if (empHealth < R.empMin) { empHealth = R.empMin; capped = 'min'; }
+    if (empHealth > R.empMax) { empHealth = R.empMax; capped = 'max'; }
+    var ltc = floor10(empHealth * R.ltcRatio);
+    var ex = extraMonthly(extraAnnual, extraType, year);
+    var monthly = empHealth + ltc + ex.total;
+    return {
+      type: 'worker', year: year, salary: salary, empHealth: empHealth, empLtc: ltc,
+      employerHealth: empHealth, employerLtc: ltc, employerMonthly: empHealth + ltc,
+      ex: ex, monthly: monthly, annual: monthly * 12, capped: capped,
+      effectiveRate: salary > 0 ? (empHealth + ltc) / salary : 0,
+      rate: R
+    };
+  }
+
+  /* 지역가입자: 소득월액 × 7.19% + 재산점수 × 211.5원 */
+  function regional(inp) {
+    var year = inp.year;
+    var R = RATES[year];
+    var fin = Math.max(0, inp.fin || 0);
+    var finCounted = fin > FIN_EXCLUDE ? fin : 0;
+    var assessedIncome = Math.max(0, inp.biz || 0) + finCounted + 0.5 * (Math.max(0, inp.work || 0) + Math.max(0, inp.pension || 0));
+    var monthlyIncome = assessedIncome / 12;
+    var lowIncome = monthlyIncome <= LOW_INCOME_MONTHLY;
+    var incomePremium = lowIncome ? R.totalMin : floor10(monthlyIncome * R.health);
+
+    var propBase = Math.max(0, inp.property || 0);
+    var rentVal = propBase === 0 ? (Math.max(0, inp.deposit || 0) + Math.max(0, inp.monthlyRent || 0) * 40) * 0.3 : 0;
+    var loanDeduct = Math.min(propBase + rentVal, Math.max(0, inp.loanDeduct || 0));
+    var propAmount = Math.max(0, propBase + rentVal - PROP_BASE_DEDUCT - loanDeduct);
+    var g = gradeFor(propAmount);
+    var propPremium = g.score * R.point;
+
+    var health = floor10(incomePremium + propPremium);
+    var capped = '';
+    if (health < R.totalMin) { health = R.totalMin; capped = 'min'; }
+    if (health > R.empMax) { health = R.empMax; capped = 'max'; }
+    var ltc = floor10(health * R.ltcRatio);
+    var monthly = health + ltc;
+    return {
+      type: 'regional', year: year, finCounted: finCounted, assessedIncome: assessedIncome, monthlyIncome: monthlyIncome,
+      lowIncome: lowIncome, incomePremium: incomePremium, propBase: propBase, rentVal: rentVal, loanDeduct: loanDeduct,
+      propAmount: propAmount, grade: g, propPremium: propPremium, health: health, ltc: ltc,
+      monthly: monthly, annual: monthly * 12, capped: capped, rate: R
+    };
+  }
+
+  /* 임의계속가입: 최근 12개월 평균 보수월액 × 7.19% × 50% 경감, 36개월 */
+  function voluntary(avgSalary, year, extraAnnual, extraType) {
+    var R = RATES[year];
+    avgSalary = Math.max(0, avgSalary);
+    var fullHealth = Math.floor(avgSalary * R.health + 1e-6);
+    var reducedHealth = Math.floor(fullHealth * 0.5 + 1e-6);
+    var capped = '';
+    if (reducedHealth < R.empMin) { reducedHealth = R.empMin; capped = 'min'; }
+    if (reducedHealth > R.empMax) { reducedHealth = R.empMax; capped = 'max'; }
+    var ltc = floor10(reducedHealth * R.ltcRatio);
+    var ex = extraMonthly(extraAnnual, extraType, year);
+    var monthly = reducedHealth + ltc + ex.total;
+    return {
+      type: 'voluntary', year: year, avgSalary: avgSalary, fullHealth: fullHealth, health: reducedHealth,
+      ltc: ltc, ex: ex, monthly: monthly, annual: monthly * 12, month36: monthly * 36, capped: capped, rate: R
+    };
+  }
+
+  /* 피부양자 자격 판정: 소득 2,000만원 · 사업소득 500만원 · 재산 5.4억/9억 · 형제 1.8억 */
+  function dependent(inp) {
+    var income = Math.max(0, inp.income || 0);
+    var biz = Math.max(0, inp.biz || 0);
+    var prop = Math.max(0, inp.property || 0);
+    var relation = inp.relation || 'spouse';
+    var bizStatus = inp.bizStatus || 'none';
+    var reasons = [];
+
+    var incomeOk = income <= 20000000;
+    if (!incomeOk) reasons.push('연 소득 합계 ' + won(income) + '이 2,000만원을 넘습니다');
+
+    var bizLimit = bizStatus === 'reg' ? 0 : 5000000;
+    var bizOk = biz <= bizLimit;
+    if (!bizOk) reasons.push('사업소득 ' + won(biz) + '이 한도(' + won(bizLimit) + ')를 넘습니다');
+
+    var isSibling = relation === 'sibling';
+    var baseLimit = isSibling ? 180000000 : 540000000;
+    var propLimit = isSibling ? 180000000 : 900000000;
+    var propOk = true;
+    if (prop > propLimit) {
+      propOk = false;
+      reasons.push('재산세 과세표준 ' + manwon(prop) + '이 ' + manwon(propLimit) + '을 넘습니다');
+    } else if (!isSibling && prop > baseLimit) {
+      if (income > 10000000) {
+        propOk = false;
+        reasons.push('재산세 과세표준이 5.4억원을 넘어 연 소득 1,000만원 이하 조건이 적용되는데 연 소득이 ' + won(income) + '입니다');
+      }
+    }
+    var eligible = incomeOk && bizOk && propOk;
+    return {
+      type: 'dependent', eligible: eligible, incomeOk: incomeOk, bizOk: bizOk, propOk: propOk,
+      income: income, biz: biz, prop: prop, relation: relation, bizStatus: bizStatus,
+      bizLimit: bizLimit, baseLimit: baseLimit, propLimit: propLimit, reasons: reasons
+    };
+  }
+
+  function calc(p) {
+    if (p.type === 'regional') {
+      return regional({ year: p.year, biz: p.biz, fin: p.fin, work: p.work, pension: p.pension, property: p.property, deposit: p.deposit, monthlyRent: p.monthlyRent, loanDeduct: p.loanDeduct });
+    }
+    if (p.type === 'voluntary') return voluntary(p.avgSalary, p.year, p.extra, p.extraType);
+    if (p.type === 'dependent') return dependent({ income: p.depIncome, biz: p.depBiz, property: p.depProperty, relation: p.depRelation, bizStatus: p.depBizStatus });
+    return worker(p.salary, p.year, p.extra, p.extraType);
+  }
+
+  function readForm() {
+    return {
+      type: el('type').value,
+      year: parseInt(el('year').value, 10) || 2027,
+      salary: Math.max(0, num(el('salary').value)),
+      extra: Math.max(0, num(el('extra').value)),
+      extraType: el('extraType').value,
+      biz: Math.max(0, num(el('biz').value)),
+      fin: Math.max(0, num(el('fin').value)),
+      work: Math.max(0, num(el('work').value)),
+      pension: Math.max(0, num(el('pension').value)),
+      property: Math.max(0, num(el('property').value)),
+      deposit: Math.max(0, num(el('deposit').value)),
+      monthlyRent: Math.max(0, num(el('monthlyRent').value)),
+      loanDeduct: Math.max(0, num(el('loanDeduct').value)),
+      avgSalary: Math.max(0, num(el('avgSalary').value)),
+      compareRegion: Math.max(0, num(el('compareRegion').value)),
+      depRelation: el('depRelation').value,
+      depIncome: Math.max(0, num(el('depIncome').value)),
+      depBiz: Math.max(0, num(el('depBiz').value)),
+      depBizStatus: el('depBizStatus').value,
+      depProperty: Math.max(0, num(el('depProperty').value))
+    };
+  }
+
+  function trow(label, value, cls) {
+    return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><th scope="row">' + label + '</th><td class="amt">' + value + '</td></tr>';
+  }
+  function badge(cls, text) { return '<span class="badge ' + cls + '">' + text + '</span>'; }
+
+  var REL_LABEL = { spouse: '배우자', parent: '직계존속', child: '직계비속', sibling: '형제·자매' };
+  var BIZ_LABEL = { none: '사업자등록 없음', reg: '사업자등록 있음', disabled: '장애인·국가유공자 등' };
+
+  function render() {
+    var p = readForm();
+    var groups = ['worker', 'regional', 'voluntary', 'dependent'];
+    for (var i = 0; i < groups.length; i++) {
+      var gEl = el('fg-' + groups[i]);
+      if (gEl) gEl.style.display = (p.type === groups[i]) ? '' : 'none';
+    }
+    var r = calc(p);
+    var y = p.year;
+    var R = RATES[y];
+    var yLabel = y + '년';
+
+    var badges = [];
+    var rows = '';
+    var note = '';
+    var heroLabel = el('hero-label');
+    var heroValue = el('hero-value');
+    var heroSub = el('hero-sub');
+
+    if (r.type === 'worker') {
+      heroLabel.textContent = '월 건강보험료 + 장기요양보험료 (본인 부담, ' + yLabel + ')';
+      heroValue.textContent = won(r.monthly);
+      heroSub.textContent = '연 ' + won(r.annual) + ' · 보수월액의 ' + pct(r.effectiveRate, 2) + ' · 노사 합산 월 ' + won(r.employerMonthly * 2 + r.ex.total);
+      badges.push(badge('info', '건강보험료 7.19% (본인 3.595%)'));
+      badges.push(badge('info', '장기요양 ' + R.ltcText + ' (건강보험료의 ' + R.ltcPctText + ')'));
+      badges.push(badge(r.capped ? 'warn' : 'ok', r.capped === 'max' ? '상한 적용 — 본인 4,591,740원' : (r.capped === 'min' ? '하한 적용 — 본인 10,080원' : '보수월액 ' + won(r.salary) + ' 기준')));
+      if (r.ex.total > 0) badges.push(badge('warn', '보수 외 소득월액보험료 포함 ' + won(r.ex.total) + '/월'));
+
+      rows += trow('보수월액', won(r.salary), 'is-key');
+      rows += trow('건강보험료율 (직장·지역 공통)', '7.19% — 본인 3.595% / 사용자 3.595%');
+      rows += trow('건강보험료 — 본인 부담 (월)', won(r.empHealth));
+      rows += trow('건강보험료 — 사용자 부담 (월)', won(r.employerHealth) + ' (동일)');
+      rows += trow('건강보험료 합계 — 노사 (월)', won(r.empHealth + r.employerHealth));
+      rows += trow('장기요양보험료율 (' + yLabel + ')', R.ltcText + ' — 건강보험료의 ' + R.ltcPctText);
+      rows += trow('장기요양보험료 — 본인 부담 (월)', won(r.empLtc) + ' (10원 미만 절사)');
+      rows += trow('장기요양보험료 — 사용자 부담 (월)', won(r.employerLtc));
+      if (r.ex.total > 0) {
+        rows += trow('보수 외 소득 (연 ' + won(r.ex.extraIncome) + ' − 2,000만원) ÷ 12 × 평가율', won(r.ex.assessedMonthly) + '/월');
+        rows += trow('보수 외 소득월액보험료 — 건강보험료 (본인 전액)', won(r.ex.health) + '/월');
+        rows += trow('보수 외 소득월액보험료 — 장기요양보험료', won(r.ex.ltc) + '/월');
+      }
+      rows += trow('월 본인 부담 합계', '<strong>' + won(r.monthly) + '</strong>', 'is-key');
+      rows += trow('연간 본인 부담 (×12)', won(r.annual));
+      rows += trow('실효 부담률 (본인 ÷ 보수월액)', pct(r.effectiveRate, 2));
+      note = '본인·사업주 각 50% 부담. 건강보험료는 원 단위 절사, 장기요양보험료는 10원 미만 절사입니다.' + (r.capped === 'max' ? ' 보수월액이 약 1억 2,773만원을 넘어 건강보험료 상한(본인 4,591,740원)이 적용되었습니다.' : '') + (r.capped === 'min' ? ' 보수월액이 약 280,667원 미만이어서 하한(본인 10,080원)이 적용되었습니다.' : '') + (y === 2027 ? ' 2027년 월별 보험료 상·하한 고시는 2026년 12월 24일 기준 공고 전이어서 2026년 고시 값을 사용했습니다.' : '');
+    } else if (r.type === 'regional') {
+      heroLabel.textContent = '월 건강보험료 + 장기요양보험료 (지역가입자, ' + yLabel + ')';
+      heroValue.textContent = won(r.monthly);
+      heroSub.textContent = '연 ' + won(r.annual) + ' · 소득월액 ' + won(Math.round(r.monthlyIncome)) + ' · 재산 ' + (r.grade.grade > 0 ? (r.grade.grade + '등급 ' + r.grade.score + '점') : '없음');
+      badges.push(badge('info', '건강보험료 7.19% + 재산점수 × 211.5원'));
+      badges.push(badge('info', '장기요양 ' + R.ltcText + ' (건강보험료의 ' + R.ltcPctText + ')'));
+      badges.push(badge(r.lowIncome ? 'warn' : 'ok', r.lowIncome ? '소득월액 28만원 이하 — 소득보험료 하한 20,160원' : '소득월액 ' + won(Math.round(r.monthlyIncome))));
+      badges.push(badge(r.capped ? 'warn' : 'ok', r.capped === 'max' ? '지역 상한 적용 — 4,591,740원' : (r.capped === 'min' ? '지역 하한 적용 — 20,160원' : '재산등급 ' + (r.grade.grade || 0) + '등급')));
+
+      rows += trow('평가 반영 연 소득 (사업·기타 100%, 근로·연금 50%)', won(r.assessedIncome), 'is-key');
+      rows += trow('소득월액 (연 소득 ÷ 12)', won(Math.round(r.monthlyIncome)));
+      rows += trow('소득보험료 (월)', won(r.incomePremium) + (r.lowIncome ? ' (하한 20,160원)' : ' (소득월액 × 7.19%)'));
+      rows += trow('재산세 과세표준', won(r.propBase));
+      if (r.rentVal > 0) rows += trow('전월세 평가액 (보증금 + 월세 × 40) × 30%', won(r.rentVal));
+      rows += trow('기본공제 1억원' + (r.loanDeduct > 0 ? ' + 주택 관련 대출 공제 ' + won(r.loanDeduct) : ''), '−' + won(Math.min(r.propBase + r.rentVal, PROP_BASE_DEDUCT + r.loanDeduct)));
+      rows += trow('재산금액 (등급 기준)', won(r.propAmount));
+      rows += trow('재산등급 · 점수', r.grade.grade > 0 ? (r.grade.grade + '등급 · ' + r.grade.score + '점') : '해당 없음 (0점)');
+      rows += trow('재산보험료 (점수 × 211.5원)', won(r.propPremium) + '/월');
+      rows += trow('건강보험료 합계 (월)', '<strong>' + won(r.health) + '</strong>');
+      rows += trow('장기요양보험료 (월)', won(r.ltc));
+      rows += trow('월 합계', '<strong>' + won(r.monthly) + '</strong>', 'is-key');
+      rows += trow('연간 합계 (×12)', won(r.annual));
+      note = '지역가입자는 세대 단위로 부과됩니다. 소득월액이 연 336만원(월 28만원) 이하이면 소득보험료 대신 하한액 20,160원이 부과되고, 재산보험료가 더해집니다. 전월세 평가액은 재산세 과세표준이 없는(무주택) 세대에만 반영했습니다.' + (y === 2027 ? ' 2027년 상·하한은 고시 전이어서 2026년 고시 값을 사용했습니다.' : '');
+    } else if (r.type === 'voluntary') {
+      heroLabel.textContent = '월 임의계속가입 보험료 (50% 경감 후, ' + yLabel + ')';
+      heroValue.textContent = won(r.monthly);
+      heroSub.textContent = '36개월 합계 ' + won(r.month36) + ' · 경감 전 ' + won(r.fullHealth + r.ltc) + '/월 (건강보험료 기준)';
+      badges.push(badge('info', '평균 보수월액 × 7.19% × 50% 경감'));
+      badges.push(badge('info', '장기요양 ' + R.ltcText + ' (13.14% → 13.90%)'));
+      badges.push(badge('ok', '최대 36개월 · 재직 때 본인 부담과 동일 수준'));
+      if (r.ex.total > 0) badges.push(badge('warn', '보수 외 소득월액보험료 포함 ' + won(r.ex.total) + '/월'));
+
+      rows += trow('최근 12개월 평균 보수월액', won(r.avgSalary), 'is-key');
+      rows += trow('경감 전 보수월액보험료 (× 7.19%)', won(r.fullHealth) + '/월');
+      rows += trow('50% 경감 후 건강보험료 — 본인 부담 (월)', won(r.health));
+      rows += trow('장기요양보험료 (월)', won(r.ltc) + ' (10원 미만 절사)');
+      if (r.ex.total > 0) rows += trow('보수 외 소득월액보험료 (본인 전액)', won(r.ex.total) + '/월');
+      rows += trow('월 합계', '<strong>' + won(r.monthly) + '</strong>', 'is-key');
+      rows += trow('연간 합계 (×12)', won(r.annual));
+      rows += trow('36개월 합계 (최대 가입기간)', '<strong>' + won(r.month36) + '</strong>');
+      if (p.compareRegion > 0) {
+        var diffM = p.compareRegion - r.monthly;
+        rows += trow('비교: 첫 지역보험료 고지액 (월)', won(p.compareRegion));
+        rows += trow('임의계속 vs 지역 — 월 차이', (diffM >= 0 ? '임의계속이 ' + won(diffM) + ' 저렴' : '지역이 ' + won(-diffM) + ' 저렴'));
+        rows += trow('36개월 차이', (diffM >= 0 ? '임의계속이 ' + won(diffM * 36) + ' 유리' : '지역이 ' + won(-diffM * 36) + ' 유리'), 'is-key');
+      }
+      note = '임의계속가입 보험료 = 퇴직 월을 포함한 최근 12개월 보수월액의 평균 × 연도별 직장가입자 보험료율(7.19%) × 50% 경감(보험료 경감고시 제9조). 퇴직 전 18개월 중 직장가입 기간이 통산 1년 이상이어야 하며, 지역가입자가 된 뒤 최초 고지 지역보험료 납부기한에서 2개월이 지나기 전까지 신청해야 합니다. 가입기간은 퇴직 다음 날부터 최대 36개월입니다.';
+    } else {
+      heroLabel.textContent = '피부양자 자격 판정 (' + REL_LABEL[r.relation] + ')';
+      heroValue.textContent = r.eligible ? '인정 가능' : '자격 불가';
+      heroSub.textContent = r.eligible ? '소득·사업소득·재산 요건을 모두 충족합니다 (부양요건 별도 확인).' : r.reasons.join(' · ');
+      badges.push(badge(r.incomeOk ? 'ok' : 'danger', '소득 ' + won(r.income) + (r.incomeOk ? ' — 2,000만원 이하' : ' — 2,000만원 초과')));
+      badges.push(badge(r.bizOk ? 'ok' : 'danger', '사업소득 ' + won(r.biz) + (r.bizOk ? ' — 한도 ' + won(r.bizLimit) + ' 이하' : ' — 한도 초과')));
+      badges.push(badge(r.propOk ? 'ok' : 'danger', '재산 과세표준 ' + manwon(r.prop) + (r.propOk ? '' : ' — 기준 초과')));
+      if (r.relation === 'sibling') badges.push(badge('warn', '형제·자매: 부양요건(30세 미만·65세 이상·장애인 등) 별도'));
+
+      rows += trow('부양관계', REL_LABEL[r.relation], 'is-key');
+      rows += trow('연 소득 합계 (6가지 소득 합산, 공적연금 전액)', won(r.income) + ' — ' + (r.incomeOk ? '통과 (2,000만원 이하)' : '초과 (2,000만원 초과)'));
+      rows += trow('사업소득 (' + BIZ_LABEL[r.bizStatus] + ')', won(r.biz) + ' — ' + (r.bizOk ? '통과 (한도 ' + won(r.bizLimit) + ' 이하)' : '초과 (한도 ' + won(r.bizLimit) + ')'));
+      rows += trow('재산세 과세표준 합계', manwon(r.prop) + ' — ' + (r.relation === 'sibling' ? '형제자매 기준 1.8억원' : '5.4억원 이하 / 5.4억~9억원은 소득 1,000만원 이하'));
+      rows += trow('재산 요건 판정', r.propOk ? '통과' : '탈락');
+      rows += trow('최종 판정', '<strong>' + (r.eligible ? '피부양자 인정 가능' : '피부양자 자격 불가') + '</strong>', 'is-key');
+      if (r.reasons.length) rows += trow('탈락 사유', r.reasons.join('; '));
+      note = '부양요건(배우자·직계존속·직계비속과 그 배우자, 제한적 형제자매)은 별도로 충족해야 합니다. 기혼자는 부부 모두 소득 요건(연 2,000만원 이하)을 충족해야 합니다. 자격이 탈락하면 지역가입자가 되므로, 위에서 가입 유형을 "지역가입자"로 바꿔 예상 보험료를 계산해 보세요.';
+    }
+
+    el('hi-badges').innerHTML = badges.join('');
+    el('detail-body').innerHTML = rows;
+    el('detail-caption').textContent = '건강보험료 계산 명세 — ' + yLabel + ' · ' + (r.type === 'worker' ? '직장가입자' : (r.type === 'regional' ? '지역가입자' : (r.type === 'voluntary' ? '임의계속가입자' : '피부양자 판정')));
+    el('hi-note').textContent = note;
+
+    /* 직장가입자 보수월액별 2026 vs 2027 */
+    var salRows = '';
+    var salList = [2500000, 3000000, 3500000, 4000000, 5000000, 6000000, 8000000, 10000000];
+    for (var a = 0; a < salList.length; a++) {
+      var s = salList[a];
+      var w26 = worker(s, 2026, 0, 'biz');
+      var w27 = worker(s, 2027, 0, 'biz');
+      var cur = (r.type === 'worker') && Math.abs(p.salary - s) <= 250000;
+      salRows += '<tr' + (cur ? ' class="is-selected"' : '') + '><td>' + won(s) + (cur ? ' (지금)' : '') + '</td>' +
+        '<td class="amt">' + won(w26.monthly) + '</td>' +
+        '<td class="amt"><strong>' + won(w27.monthly) + '</strong></td>' +
+        '<td class="amt">+' + won(w27.monthly - w26.monthly) + '</td></tr>';
+    }
+    el('salary-body').innerHTML = salRows;
+    el('salary-caption').textContent = '직장가입자 보수월액별 월 본인 부담 (건강보험료 + 장기요양보험료) — 2026년 vs 2027년';
+    el('salary-note').textContent = '보수 외 소득·상한·하한 적용 전 기준(상한 해당 보수월액은 2027년에도 2026년 고시 값을 사용). 차이는 장기요양보험료율 0.9448% → 0.9994% 인상분입니다.';
+
+    /* 지역가입자 연 소득별 2026 vs 2027 */
+    var regRows = '';
+    var incList = [10000000, 20000000, 30000000, 40000000, 50000000, 70000000, 100000000];
+    for (var b = 0; b < incList.length; b++) {
+      var inc = incList[b];
+      var g26 = regional({ year: 2026, biz: inc, fin: 0, work: 0, pension: 0, property: 0, deposit: 0, monthlyRent: 0, loanDeduct: 0 });
+      var g27 = regional({ year: 2027, biz: inc, fin: 0, work: 0, pension: 0, property: 0, deposit: 0, monthlyRent: 0, loanDeduct: 0 });
+      var curR = (r.type === 'regional') && Math.abs(r.assessedIncome - inc) <= 2500000;
+      regRows += '<tr' + (curR ? ' class="is-selected"' : '') + '><td>' + manwon(inc) + (curR ? ' (지금)' : '') + '</td>' +
+        '<td class="amt">' + won(g26.monthly) + '</td>' +
+        '<td class="amt"><strong>' + won(g27.monthly) + '</strong></td>' +
+        '<td class="amt">+' + won(g27.monthly - g26.monthly) + '</td></tr>';
+    }
+    el('regional-body').innerHTML = regRows;
+    el('regional-caption').textContent = '지역가입자 연 소득별 월 부담 (재산·전월세 없음, 사업소득 100% 가정) — 2026년 vs 2027년';
+    el('regional-note').textContent = '소득월액 28만원 이하 구간은 소득보험료 하한 20,160원이 적용됩니다. 재산·근로·연금소득이 있으면 위 계산기에 직접 넣어 확인하세요.';
+
+    /* 월급별 본인 부담 예시 */
+    var exRows = '';
+    var exList = [2000000, 3000000, 4000000, 5000000];
+    for (var c = 0; c < exList.length; c++) {
+      var sal = exList[c];
+      var e26 = worker(sal, 2026, 0, 'biz');
+      var e27 = worker(sal, 2027, 0, 'biz');
+      exRows += '<tr><td>' + won(sal) + '</td>' +
+        '<td class="amt">' + won(e26.empHealth) + '</td><td class="amt">' + won(e26.empLtc) + '</td><td class="amt">' + won(e26.monthly) + '</td>' +
+        '<td class="amt">' + won(e27.empHealth) + '</td><td class="amt">' + won(e27.empLtc) + '</td><td class="amt"><strong>' + won(e27.monthly) + '</strong></td></tr>';
+    }
+    el('example-body').innerHTML = exRows;
+  }
+
+  window.HI = {
+    RATES: RATES,
+    GRADES: GRADES,
+    gradeFor: gradeFor,
+    extraMonthly: extraMonthly,
+    worker: worker,
+    regional: regional,
+    voluntary: voluntary,
+    dependent: dependent,
+    calc: calc,
+    readForm: readForm,
+    render: render
+  };
+
+  var form = el('hi-form');
+  if (form) {
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+  }
+  var resetBtn = el('reset-btn');
+  if (resetBtn) resetBtn.addEventListener('click', function () { setTimeout(render, 0); });
+  var printBtn = el('print-btn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* 테마 토글 */
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved) root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  var themeBtn = el('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    themeBtn.setAttribute('aria-pressed', next === 'light' ? 'true' : 'false');
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
