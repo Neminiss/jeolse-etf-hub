@@ -499,6 +499,7 @@ check("en hdhpValue HDHP ✓", en.eval("document.getElementById('hdhpValue').tex
 check("en roomValue $0", en.eval("document.getElementById('roomValue').textContent"), "$0")
 check("en growthBody 25행", en.eval("document.getElementById('growthBody').innerHTML").count("<tr"), 25)
 check("en scenarioBody 6행", en.eval("document.getElementById('scenarioBody').innerHTML").count("<tr"), 6)
+check("en scenario family 행 No + $569,241", "No" in en.eval("document.getElementById('scenarioBody').innerHTML") and "$569,241" in en.eval("document.getElementById('scenarioBody').innerHTML"), True)
 check("en verdict good", "verdict good" in en.eval("document.getElementById('verdict').className"), True)
 check("en verdict $1,559 문구", "$1,559" in en.eval("document.getElementById('verdict').innerHTML"), True)
 
