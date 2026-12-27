@@ -326,6 +326,9 @@ html[data-theme="light"] .btn-primary { color: #ffffff; }
 }
 .ad-mid { margin-top: 34px; }
 
+/* 광고 단위가 채워지기 전의 빈 광고 자리는 화면에 표시하지 않습니다 (광고 코드 삽입 시 자동 표시). */
+.ad-slot:not(:has(ins.adsbygoogle)) { display: none; }
+
 /* ---------------- 공통 섹션 ---------------- */
 .shell {
   max-width: var(--max);

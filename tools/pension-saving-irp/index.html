@@ -183,8 +183,6 @@
 
   <aside class="ad-slot ad-top" data-ad-slot="top" aria-label="광고">
     <span class="ad-label">AD</span>
-    <p>광고 영역 — AdSense 승인 후 이 자리에 반응형 광고 단위 코드를 넣습니다.</p>
-    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
   </aside>
 
   <section class="shell" id="calc">
@@ -361,8 +359,6 @@
 
   <aside class="ad-slot ad-mid" data-ad-slot="mid" aria-label="광고">
     <span class="ad-label">AD</span>
-    <p>광고 영역 — 본문 중간 반응형 광고 슬롯.</p>
-    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
   </aside>
 
   <section class="shell" id="rates">
@@ -555,8 +551,6 @@
 
   <aside class="ad-slot ad-bottom" data-ad-slot="bottom" aria-label="광고">
     <span class="ad-label">AD</span>
-    <p>광고 영역 — 콘텐츠 하단 반응형 광고 슬롯.</p>
-    <!-- 여기에 AdSense 반응형 광고 단위 코드를 붙여넣으세요. -->
   </aside>
 
   <section class="shell privacy" id="privacy">
@@ -794,7 +788,7 @@
     rows += trow('한도 초과로 공제 못 받는 납입액', r.overTotal > 0 ? won(r.overTotal) + ' — 공제 없이 과세이연·과세제외금액으로 먼저 인출' : '0원');
     rows += trow('연금계좌 연간 납입한도 1,800만원', (r.pension + r.irp > PENSION_PAY_YEAR_LIMIT ? '초과 ' + won(r.payOverLimit) : '이내') + ' (현재 ' + won(r.pension + r.irp) + (r.isa > 0 ? ' + 전환금액 ' + won(r.isa) + ' 별도' : '') + ')');
     rows += trow('적립 가정', manwon(r.creditAmt) + ' × ' + r.years + '년 · 연 ' + pct(r.r, 1) + ' → 적립금 ' + won(r.balance) + ' (원금 ' + won(r.principal) + ' + 운용수익 ' + won(r.earnings) + ')');
-    rows += trow('연금으로 받을 때 세금 (' + pct(r.pensionRate * 100, 1) + ')', won(r.pensionTax));
+    rows += trow('연금으로 받을 때 세금 (' + pct(r.pensionRate, 1) + ')', won(r.pensionTax));
     rows += trow('중도해지·연금외 수령 세금 (16.5%)', '<strong>' + won(r.penaltyTax) + '</strong>');
     rows += trow('연금 수령 vs 중도해지 세금 차이', won(r.penaltySaving) + ' 절약');
     rows += trow('누적 세액공제 환급액 (' + r.years + '년)', won(r.creditTotal));
@@ -841,14 +835,14 @@
     var comp = '';
     comp += trow('매년 납입하는 세액공제 대상 금액', won(r.creditAmt) + ' × ' + r.years + '년 = ' + won(r.principal));
     comp += trow('연 ' + pct(r.r, 1) + ' 운용 시 적립금 (' + r.years + '년)', won(r.balance) + ' (운용수익 ' + won(r.earnings) + ')');
-    comp += trow('연금 수령 시 세금 (' + pct(r.pensionRate * 100, 1) + ')', won(r.pensionTax));
+    comp += trow('연금 수령 시 세금 (' + pct(r.pensionRate, 1) + ')', won(r.pensionTax));
     comp += trow('중도해지 시 세금 (16.5%)', won(r.penaltyTax));
     comp += trow('연금으로 받아 아끼는 세금', '<strong>' + won(r.penaltySaving) + '</strong>', 'is-key');
     comp += trow('누적 세액공제 환급액 (' + r.years + '년, 지방세 포함)', won(r.creditTotal));
     comp += trow('연금 수령 시 세후 합계 (적립금 − 연금세 + 환급)', won(r.balance - r.pensionTax + r.creditTotal));
     comp += trow('중도해지 시 세후 합계 (적립금 − 16.5% + 환급)', won(r.balance - r.penaltyTax + r.creditTotal));
     el('compare-body').innerHTML = comp;
-    el('compare-caption').textContent = '지금 입력한 조건 — 연금으로 받을 때 vs 중도해지할 때 누적 세금 (' + manwon(r.creditAmt) + ' × ' + r.years + '년 · 연 ' + pct(r.r, 1) + ' · 연금소득세 ' + pct(r.pensionRate * 100, 1) + ')';
+    el('compare-caption').textContent = '지금 입력한 조건 — 연금으로 받을 때 vs 중도해지할 때 누적 세금 (' + manwon(r.creditAmt) + ' × ' + r.years + '년 · 연 ' + pct(r.r, 1) + ' · 연금소득세 ' + pct(r.pensionRate, 1) + ')';
   }
 
   window.PENSION = {
