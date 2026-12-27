@@ -11,6 +11,9 @@
   - LinkPrice 배너는 대출·신용 관련 5종에만 남김
   - 한국어 가이드 2편·허브, 일본어 가이드 1편·허브 (분량·JSON-LD·링크·PR 고지·푸터)
   - 사이트맵·llms.txt 갱신
+  - 2차 검토(2026-12-27) 반영: href="#" 0건, 허브 빈 제휴 카드 교체, JP 가이드
+    TradingView 카드 제거·PR 고지 정리·실례2 基礎控除67万円, 한국어 가이드 정정 로그 태그,
+    meta description 전 페이지 160자 이내, 번역체·한자·index.html·EEA·링크프라이스 정리
 """
 import json
 import re
@@ -141,6 +144,7 @@ for slug in KO_GUIDES:
     check(f"KO 가이드 공식 링크: {slug}", 'class="source-links"' in h and ("nts.go.kr" in h or "law.go.kr" in h))
     check(f"KO 가이드 관련 계산기 CTA: {slug}", 'href="../../tools/' in h)
     check(f"KO 가이드 정정 로그: {slug}", "guide-log" in h and "2026-12-27" in h)
+    check(f"KO 가이드 정정 로그 태그 구분: {slug}", "[본문 정정]" in h and "[연관 계산기 정정]" in h)
     check(f"KO 가이드 푸터 about/privacy/terms: {slug}", all(f'href="../../{x}"' in h for x in ("about.html", "privacy.html", "terms.html")))
     check(f"KO 가이드 canonical: {slug}", f'<link rel="canonical" href="{HUB}guides/{slug}/">' in h)
     blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
@@ -177,15 +181,21 @@ if jg.exists():
     h = read(jg)
     art = h[h.find("<article"):h.find("</article>")]
     chars = len(re.sub(r"\s+", "", text_only(art)))
-    check("JP 가이드 분량 2,000~3,500자", 2000 <= chars <= 3500, f"{chars}자(공백 제외, 본문)")
+    check("JP 가이드 분량 2,000~4,500자", 2000 <= chars <= 4500, f"{chars}자(공백 제외, 본문)")
+    check("JP 가이드 실례2 基礎控除67万円 단계", "基礎控除は104万円ではなく<strong>67万円</strong>" in h and "520 − 105 − 67 − 38 − 38" in h)
+    check("JP 가이드 실례1 조정控除 명확화", "23万8,000円から調整控除2,500円を差し引いて23万5,500円" in h)
+    check("JP 가이드 실례3 초과 기부 자부담", "約21,118円" in h)
+    check("JP 가이드 基礎控除67万円 구간(489万円超)", "489万円を超え655万円以下で67万円" in h)
+    check("JP 가이드 원스톱 2027-01-10 일요일 처리", "2027年1月10日（日）" in h and "1月12日（火）" in h)
     check("JP 가이드 요약 박스", 'class="note"' in h and "結論" in h)
     check("JP 가이드 비교표", "<table" in h and "年収500万円" in h)
     check("JP 가이드 계산기 재현 예시", "57,000円" in h and "シミュレーター" in h)
     check("JP 가이드 *.go.jp 공식 링크", len(re.findall(r'href="https://[^"]*\.go\.jp[^"]*"', h)) >= 4 and 'rel="noopener noreferrer"' in h)
     check("JP 가이드 PR 상단 고지", h.find("本ページはプロモーション（PR・広告）を含みます") < h.find("<article"))
-    check("JP 가이드 PR 하단 고지 2회 이상", h.count("本ページはプロモーション（PR・広告）を含みます") >= 3)
-    check("JP 가이드 Amazon associate", "tag=moneysetsuzei-22" in h and "Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。" in h)
-    check("JP 가이드 TradingView affiliate", "aff_id=1178378" in h and 'rel="noopener noreferrer sponsored"' in h)
+    check("JP 가이드 PR 고지 1회(상단)+Amazon 開示", h.count("本ページはプロモーション（PR・広告）を含みます") == 1 and "Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。" in h)
+    check("JP 가이드 Amazon associate", "tag=moneysetsuzei-22" in h)
+    check("JP 가이드 TradingView 제거", "tradingview" not in h.lower() and "aff_id=1178378" not in h)
+    check("JP 가이드 정정 이력 2차 보완", "基礎控除67万円" in h and "2027年1月10日" in h)
     check("JP 가이드 canonical", '<link rel="canonical" href="https://neminiss.github.io/jp/guides/furusato-2026-guide/">' in h)
     check("JP 가이드 푸터 about/privacy/terms", all(f'href="/jp/{x}"' in h for x in ("about.html", "privacy.html", "terms.html")))
     blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
@@ -218,6 +228,53 @@ hub_llms = read(ROOT / "llms.txt")
 check("허브 llms.txt 가이드", "guides/year-end-tax-checklist-2026/" in hub_llms and "guides/pension-saving-irp-isa-2026/" in hub_llms)
 root_llms = read(SITE / "llms.txt")
 check("루트 llms.txt JP 가이드", "jp/guides/furusato-2026-guide/" in root_llms and "jeolse-etf-hub/guides/" in root_llms)
+
+# 10. 2차 검토(2026-12-27) 잔여 결함 검사
+for base in (ROOT, SITE):
+    for p2 in base.rglob("*.html"):
+        if ".git" in p2.parts:
+            continue
+        check(f'href="#" 없음: {base.name}/{p2.relative_to(base)}', 'href="#"' not in read(p2))
+
+hub_index = read(ROOT / "index.html")
+check("허브 빈 제휴 카드 제거", all(x not in hub_index for x in ('data-affiliate="broker-1"', 'data-affiliate="etf-list"', 'data-affiliate="book-1"', 'affiliate-disclosure')))
+check("허브 tools 섹션 가이드·계산기 카드", 'id="tools"' in hub_index and "guides/year-end-tax-checklist-2026/" in hub_index and "guides/pension-saving-irp-isa-2026/" in hub_index and "tools/dividend-etf-tax/" in hub_index)
+check("허브 내비 라벨 정리", '제휴·도구' not in hub_index and '가이드·도구' in hub_index)
+check("허브 실손 보험다모아 운영 주체", "손해보험협회와 생명보험협회가 공동 운영하는" in read(ROOT / "tools/silson-insurance/index.html") and "보험개발원이 운영하는" not in read(ROOT / "tools/silson-insurance/index.html"))
+check("허브 실손 보험다모아 링크", 'href="https://www.e-insmarket.or.kr"' in read(ROOT / "tools/silson-insurance/index.html"))
+
+# meta description: 모든 html 페이지 160자 이내
+over = []
+for base in (ROOT, SITE):
+    for p2 in base.rglob("*.html"):
+        if ".git" in p2.parts:
+            continue
+        m2 = re.search(r'<meta name="description" content="([^"]*)"', read(p2))
+        if m2:
+            import html as H2
+            d2 = H2.unescape(m2.group(1))
+            if len(d2) > 160:
+                over.append((str(p2.relative_to(base)), len(d2)))
+check("meta description 전 페이지 160자 이내", not over, str(over[:5]))
+check("meta description 180자 초과 0개", all(n <= 180 for _, n in over))
+
+# 번역체·한자·링크 정리
+jp_about = read(SITE / "jp/about.html")
+check("JP about 번역체 정리", "生成型AI" not in jp_about and "個人計算機" not in jp_about and "生成AI" in jp_about and "個別計算機" in jp_about)
+check("루트 about 일본 국세청 한글 표기", "日本国税庁" not in read(SITE / "about.html") and "일본 국세청" in read(SITE / "about.html"))
+hub_about = read(ROOT / "about.html")
+check("허브 about 일본 국세청 한글 표기", "日本国税庁" not in hub_about and "일본 국세청" in hub_about)
+check("허브 about index.html 링크 제거", 'href="index.html' not in hub_about and hub_about.count('href="./') >= 8)
+jp_priv = read(SITE / "jp/privacy.html")
+check("JP privacy EU・EEA・英国・スイ스", "EU・EEA・英国・スイス" in jp_priv and "EU・EEA・英国・スイスの方へ" in jp_priv)
+check("허브 privacy 링크프라이스 명시", "링크프라이스(LinkPrice)" in read(ROOT / "privacy.html"))
+yg = read(ROOT / "guides/year-end-tax-checklist-2026/index.html")
+yg_body = yg.split('<ul class="guide-log">')[0]
+check("연말정산 가이드 고향사랑 13만 909원", "약 13만 909원" in yg_body and "13만 900원" not in yg_body)
+check("연말정산 가이드 월세 국세 기준 명시", "국세 기준 세액공제" in yg and "개인지방소득세 10%(17만원)" in yg)
+check("연말정산 계산기 FAQ 13만 909원", "국세 약 13만 909원" in read(ROOT / "tools/year-end-tax/index.html") and "13만 900원" not in read(ROOT / "tools/year-end-tax/index.html"))
+pg = read(ROOT / "guides/pension-saving-irp-isa-2026/index.html")
+check("연금 가이드 5년 요건 예외 정확 문구", "이연퇴직소득이 계좌에 있는 경우 5년 요건 예외" in pg and "ISA 만기 전환금액은 예외가 아니므로" in pg)
 
 for name, ok, detail in fails:
     print(f"FAIL: {name}  {detail}")
