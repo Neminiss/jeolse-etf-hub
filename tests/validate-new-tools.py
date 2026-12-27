@@ -7,6 +7,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ['youth-policy-loan', 'dividend-etf-tax', 'early-repay']
+NO_AFFILIATE_SLUGS = {
+    'real-estate-fee', 'gift-tax', 'national-pension', 'car-insurance', 'freelancer-tax',
+    'dividend-etf-tax', 'severance-pay', 'lease-deposit-return', 'unemployment-benefit',
+    'housing-capital-gains', 'comprehensive-real-estate-tax', 'health-insurance-fee',
+    'ria-account', 'pension-saving-irp', 'year-end-tax', 'salary-net',
+}
 BASE = 'https://neminiss.github.io/jeolse-etf-hub/tools/'
 
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
@@ -111,21 +117,28 @@ def check(slug):
         problems.append('애드센스 스크립트 없음')
     if 'data-ad-slot="top"' not in html or 'data-ad-slot="bottom"' not in html:
         problems.append('광고 슬롯 누락')
-    if '이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.' not in html:
-        problems.append('제휴 대가성 문구 누락')
-    if len(ck.aff_links) < 1:
-        problems.append('제휴 링크 없음')
-    for l in ck.aff_links:
-        if l.get('target') != '_blank' or 'noopener' not in l.get('rel', '') or 'sponsored' not in l.get('rel', ''):
-            problems.append('제휴 링크 rel/target 오류')
+    if slug in NO_AFFILIATE_SLUGS:
+        # 2026-12-27 애드센스 정비: 대출·신용·본인인증과 무관한 계산기에서는 링크프라이스 배너를 제거했다.
+        if 'click.linkprice.com' in html:
+            problems.append('관련성 낮은 제휴 링크가 남아 있음')
+        if '이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.' in html:
+            problems.append('제휴 고지 문구가 남아 있음')
+    else:
+        if '이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다.' not in html:
+            problems.append('제휴 대가성 문구 누락')
+        if len(ck.aff_links) < 1:
+            problems.append('제휴 링크 없음')
+        for l in ck.aff_links:
+            if l.get('target') != '_blank' or 'noopener' not in l.get('rel', '') or 'sponsored' not in l.get('rel', ''):
+                problems.append('제휴 링크 rel/target 오류')
+        for l in ck.aff_links:
+            if 'click.linkprice.com' not in l.get('href', ''):
+                problems.append('링크프라이스 링크 형식 오류')
+            if 'a=A100711830' not in l.get('href', ''):
+                problems.append('어필리에이트 코드 누락')
     for need in ['../../about.html', '../../privacy.html', '../../terms.html']:
         if f'href="{need}"' not in html:
             problems.append(f'약관 링크 없음: {need}')
-    for l in ck.aff_links:
-        if 'click.linkprice.com' not in l.get('href', ''):
-            problems.append('링크프라이스 링크 형식 오류')
-        if 'a=A100711830' not in l.get('href', ''):
-            problems.append('어필리에이트 코드 누락')
 
     # JSON-LD
     if not ck.jsonld:

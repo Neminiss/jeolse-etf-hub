@@ -158,12 +158,11 @@ for needle in ("연금저축", "IRP", "900만원", "600만원", "16.5%", "13.2%"
                "과세제외금액", "부득이한 사유", "D-4", "2026년 12월 27일", "198만원",
                "158만 4,000원", "148만 5,000원", "118만 8,000원", "29만 7,000원", "128만 7,000원"):
     check(f"ko-pension: 핵심 문구 '{needle}'", needle in ko, "")
-check("ko-pension: 링크프라이스 올크레딧", "m=allcredit" in ko and "sponsored" in ko)
-check("ko-pension: 링크프라이스 NICE지키미", "m=mycredit1" in ko)
-check("ko-pension: 링크프라이스 한국정보인증", "m=signgate" in ko)
-check("ko-pension: 대가성 문구", "이 페이지의 제휴 링크를 통해 이용 시 일정 수수료를 지급받을 수 있습니다." in ko)
-check("ko-pension: .aff-box/.aff-btn", 'class="aff-box"' in ko and 'class="aff-btn' in ko)
-check("ko-pension: rel=noopener noreferrer sponsored", 'rel="noopener noreferrer sponsored"' in ko)
+# 2026-12-27 애드센스 정비: 대출·신용과 무관한 연금 계산기에서 링크프라이스 배너를 제거하고 공식 출처·가이드 링크로 대체
+check("ko-pension: 링크프라이스 배너 제거", "click.linkprice.com" not in ko and "class=\"aff-box\"" not in ko)
+check("ko-pension: 공식 출처 링크", 'class="source-links"' in ko and "nts.go.kr" in ko and "law.go.kr" in ko)
+check("ko-pension: 해설 가이드 링크", "../../guides/pension-saving-irp-isa-2026/" in ko)
+check("ko-pension: 해설 가이드 카드 제목", "이 계산기 해설 가이드 읽기" in ko)
 for link in ("../year-end-tax/", "../salary-net/", "../dividend-etf-tax/", "../health-insurance-fee/"):
     check(f"ko-pension: 내부 링크 {link}", link in ko)
 check("ko-pension: 계산기 폼", 'id="pension-form"' in ko and 'id="hero-value"' in ko and 'id="detail-body"' in ko

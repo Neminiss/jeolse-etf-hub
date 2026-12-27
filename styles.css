@@ -1065,6 +1065,48 @@ html[data-theme="light"] .aff-box {
 .prose .doc-callout strong { color: var(--text); }
 .prose .doc-callout p { margin: 0; font-size: inherit; }
 
+/* ---------------- 절세 가이드·공식 출처 링크 ---------------- */
+.section-more { margin: 18px 0 0; font-size: 0.9rem; font-weight: 700; }
+.section-more a { color: var(--accent); }
+.source-links {
+  margin: 14px 0 0;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.source-links p { margin: 0 0 6px; color: var(--text-soft); font-size: 0.86rem; font-weight: 700; }
+.source-links ul { margin: 0; padding-left: 18px; }
+.source-links li { margin: 3px 0; font-size: 0.84rem; line-height: 1.65; color: var(--text-soft); }
+.source-links a { text-decoration: underline; text-underline-offset: 2px; }
+.guide-summary {
+  margin: 18px 0 4px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+.guide-summary strong { color: var(--text); }
+.guide-summary ol, .guide-summary ul { margin: 6px 0 8px; padding-left: 20px; }
+.guide-summary li { margin: 4px 0; }
+.guide-log { margin: 10px 0 0; padding-left: 18px; font-size: 0.85rem; color: var(--muted); }
+.guide-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.formula, .prose .formula {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
 /* ---------------- 반응형 ---------------- */
 @media (max-width: 900px) {
   .calc-grid { grid-template-columns: minmax(0, 1fr); }
