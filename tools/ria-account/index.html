@@ -56,7 +56,7 @@
         "2027년 5월 1~31일 확정신고(해외주식은 예정신고 없음), 지방소득세 별도 신고, 2027년 매도분은 RIA 공제 없음 안내"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
         "name": "절세ETF허브",
@@ -102,7 +102,7 @@
         {
           "@type": "Question",
           "name": "1년 안에 인출하면 어떻게 되나요?",
-          "acceptedAnswer": { "@type": "Answer", "text": "공제를 적용받은 뒤 납입일부터 1년이 지나기 전에 납입한 금액을 인출하면 추징됩니다. 추징세액은 공제받은 금액 × 20%이고, 여기에 공제받은 과세연도의 과세표준신고일 다음 날부터 납부일까지의 일수 × 일 0.022%의 이자상당가산액이 더해집니다. 예를 들어 공제액 750만원을 180일 뒤 인출하면 추징세액 150만원에 이자 59,400원으로 1,559,400원입니다. 계좌보유자 사망, 천재지변, 3개월 이상 입원·요양이 필요한 상해·질병은 예외입니다." }
+          "acceptedAnswer": { "@type": "Answer", "text": "공제를 적용받은 뒤 납입일부터 1년이 지나기 전에 납입한 금액을 인출하면 추징됩니다. 추징세액은 공제받은 금액 × 20%이고, 여기에 공제받은 과세연도의 과세표준신고일 다음 날부터 추징세액 납부일까지의 일수 × 일 0.022%의 이자상당가산액이 더해집니다. 예를 들어 공제액 750만원을 1년 안에 인출하고 과세표준신고일 다음 날부터 180일 뒤에 추징세액을 납부하면 추징세액 150만원에 이자 59,400원으로 1,559,400원입니다. 계좌보유자 사망, 천재지변, 3개월 이상 입원·요양이 필요한 상해·질병은 예외입니다." }
         },
         {
           "@type": "Question",
@@ -265,12 +265,12 @@
             <h3 class="group-title">③ 1년 내 인출 추징 시뮬레이션</h3>
             <div class="field-row">
               <div class="field">
-                <label for="days">납입일부터 인출까지 경과일</label>
+                <label for="days">이자상당가산액 일수 (과세표준신고일 다음 날 ~ 납부일)</label>
                 <div class="input-wrap">
-                  <input id="days" type="number" inputmode="numeric" min="0" max="365" step="1" value="180">
+                  <input id="days" type="number" inputmode="numeric" min="0" max="730" step="1" value="180">
                   <span class="unit">일</span>
                 </div>
-                <p class="hint">납입일부터 1년(365일) 이내에 납입 원금을 인출하면 공제액 × 20%를 추징하고, 신고일 다음 날부터 납부일까지 일 0.022%의 이자상당가산액이 붙습니다. 사망·천재지변·3개월 이상 입원은 예외.</p>
+                <p class="hint">납입일부터 1년(365일) 이내에 납입 원금을 인출하면 공제액 × 20%를 추징합니다. 이자상당가산액은 조특법 시행령 제93조의12 제11항에 따라 <strong>공제받은 과세연도의 과세표준신고일 다음 날부터 그 추징세액 납부일까지</strong>의 일수 × 일 0.022%로 계산하므로, 이 칸에는 인출까지의 경과일이 아니라 그 기간의 일수를 넣습니다. 사망·천재지변·3개월 이상 입원은 예외.</p>
               </div>
             </div>
           </div>
@@ -312,7 +312,7 @@
   <section class="shell" id="rates">
     <div class="section-head">
       <h2>공제율·조정비율·납입한도 기준</h2>
-      <p>조세특례제한법 제91조의26(국내시장복귀계좌를 통한 투자에 대한 과세특례)·시행령 제93조의12와 소득세법 제103조·제104조·제110조. 확인일 2026년 12월 26일.</p>
+      <p>조세특례제한법 제91조의26(국내시장복귀계좌를 통한 투자에 대한 과세특례)·시행령 제93조의12와 소득세법 제103조·제104조·제110조. 확인일 2026년 12월 27일.</p>
     </div>
 
     <div class="calc-card">
@@ -467,7 +467,7 @@
       </details>
       <details>
         <summary>1년 안에 인출하면 어떻게 되나요?</summary>
-        <div class="faq-body"><p>공제를 적용받은 뒤 납입일부터 1년이 지나기 전에 납입한 금액을 인출하면 추징됩니다. 추징세액은 공제받은 금액 × 20%이고, 여기에 공제받은 과세연도의 과세표준신고일 다음 날부터 납부일까지의 일수 × 일 0.022%의 이자상당가산액이 더해집니다. 예를 들어 공제액 750만원을 180일 뒤 인출하면 추징세액 150만원에 이자 59,400원으로 1,559,400원입니다. 계좌보유자 사망, 천재지변, 3개월 이상 입원·요양이 필요한 상해·질병은 예외입니다.</p></div>
+        <div class="faq-body"><p>공제를 적용받은 뒤 납입일부터 1년이 지나기 전에 납입한 금액을 인출하면 추징됩니다. 추징세액은 공제받은 금액 × 20%이고, 여기에 공제받은 과세연도의 과세표준신고일 다음 날부터 추징세액 납부일까지의 일수 × 일 0.022%의 이자상당가산액이 더해집니다. 예를 들어 공제액 750만원을 1년 안에 인출하고 과세표준신고일 다음 날부터 180일 뒤에 추징세액을 납부하면 추징세액 150만원에 이자 59,400원으로 1,559,400원입니다. 계좌보유자 사망, 천재지변, 3개월 이상 입원·요양이 필요한 상해·질병은 예외입니다.</p></div>
       </details>
       <details>
         <summary>2027년에도 RIA 혜택이 있나요? 2027년에는 언제 신고하나요?</summary>
@@ -524,7 +524,7 @@
   <section class="shell privacy" id="privacy">
     <h2>개인정보와 쿠키</h2>
     <ul>
-      <li>계산기에 입력한 매도금액·양도차익·순매수금액·경과일은 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
+      <li>계산기에 입력한 매도금액·양도차익·순매수금액·가산 일수는 서버로 전송되지 않습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어지며 저장되지 않습니다.</li>
       <li>테마(라이트/다크) 선택만 브라우저 로컬 저장소에 보관됩니다. 언제든 브라우저 설정에서 삭제할 수 있습니다.</li>
       <li>이 사이트는 Google AdSense를 사용할 수 있으며, Google과 파트너는 쿠키를 사용해 이용자의 이전 방문 기록에 기반한 광고를 게재할 수 있습니다. Google의 광고 쿠키 사용 중지 방법은 <a href="https://policies.google.com/technologies/ads?hl=ko" rel="noopener" target="_blank">Google 광고 정책</a>에서 확인할 수 있습니다.</li>
     </ul>
@@ -630,7 +630,7 @@
     var general = taxOf(Math.max(0, gain - BASE_DEDUCT));
     var ria = taxOf(Math.max(0, gain - BASE_DEDUCT - deduction));
     var savings = general.total - ria.total;
-    var days = clamp(Math.round(num(o.days)), 0, 365);
+    var days = clamp(Math.round(num(o.days)), 0, 730);
     var recaptureTax = Math.floor(deduction * RECAPTURE_RATE + 1e-6);
     var recaptureInterest = Math.floor(recaptureTax * days * DAILY_RATE + 1e-6);
     return {
@@ -653,7 +653,7 @@
       buy1: num(el('buy1').value),
       buy2: num(el('buy2').value),
       buy3: num(el('buy3').value),
-      days: clamp(Math.round(num(el('days').value)), 0, 365)
+      days: clamp(Math.round(num(el('days').value)), 0, 730)
     };
   }
 
@@ -676,7 +676,7 @@
     badges.push(badge(r.ratio >= 1 - 1e-9 ? 'ok' : (r.ratio <= 1e-9 ? 'bad' : 'warn'), '조정비율 ' + pct(r.ratio, 1)));
     badges.push(badge(r.overLimit ? 'warn' : 'ok', r.overLimit ? '납입한도 5,000만원 초과 — 초과분 ' + won(r.limitExcess) + ' 공제 제외' : '납입한도 5,000만원 이내'));
     badges.push(badge(r.savings > 0 ? 'ok' : 'info', r.savings > 0 ? '절세 ' + won(r.savings) + ' (실효세율 ' + pct(r.ria.effective, 1) + ')' : '절세 효과 없음'));
-    if (r.deduction > 0) badges.push(badge('warn', '1년 내 ' + r.days + '일 인출 시 추징 ' + won(r.recaptureTotal)));
+    if (r.deduction > 0) badges.push(badge('warn', '1년 내 인출 시 추징 ' + won(r.recaptureTotal) + ' (가산 일수 ' + r.days + '일)'));
     el('ria-badges').innerHTML = badges.join('');
 
     var rows = '';
@@ -698,7 +698,7 @@
     rows += trow('양도소득 대비 실효세율 (RIA 적용)', pct(r.gain > 0 ? r.ria.total / r.gain : 0, 2));
     if (r.deduction > 0) {
       rows += trow('1년 내 인출 시 추징세액 (공제액 × 20%)', won(r.recaptureTax));
-      rows += trow('이자상당가산액 (' + r.days + '일 × 0.022%/일)', won(r.recaptureInterest));
+      rows += trow('이자상당가산액 (신고일 다음 날부터 ' + r.days + '일 × 0.022%/일)', won(r.recaptureInterest));
       rows += trow('추징 합계 (인출 시)', '<strong>' + won(r.recaptureTotal) + '</strong>');
     }
     el('detail-body').innerHTML = rows;
