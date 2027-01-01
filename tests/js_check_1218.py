@@ -146,8 +146,10 @@ check("세율 30억", ev(it, "window.INHERIT_TOOL.grossTax(%d)" % (30 * EOK)), 1
 check("세율 50억", ev(it, "window.INHERIT_TOOL.grossTax(%d)" % (50 * EOK)), 2040000000)
 
 check("금융재산 1,500만 전액", ev(it, "window.INHERIT_TOOL.financeDeduction(15000000)"), 15000000)
-check("금융재산 5,000만 20%", ev(it, "window.INHERIT_TOOL.financeDeduction(50000000)"), 10000000)
-check("금융재산 3억 2,000만", ev(it, "window.INHERIT_TOOL.financeDeduction(300000000)"), 20000000)
+# 상증세법 제22조 (2027-01-01 수정): 2,000만 초과 시 max(20%, 2,000만), 상한 2억
+check("금융재산 5,000만 → max(20%, 2,000만)=2,000만", ev(it, "window.INHERIT_TOOL.financeDeduction(50000000)"), 20000000)
+check("금융재산 3억 → 20%=6,000만", ev(it, "window.INHERIT_TOOL.financeDeduction(300000000)"), 60000000)
+check("금융재산 10억 → 상한 2억", ev(it, "window.INHERIT_TOOL.financeDeduction(1000000000)"), 200000000)
 check("배우자 지분 자녀2", ev(it, "window.INHERIT_TOOL.spouseShare(2)"), 3 / 7, 1e-9)
 check("배우자 지분 자녀1", ev(it, "window.INHERIT_TOOL.spouseShare(1)"), 0.6, 1e-9)
 

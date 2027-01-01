@@ -46,7 +46,7 @@
       "featureList": [
         "2026·2027년 4대보험 요율(2026년 국민연금 4.75%·건강보험 3.595%·장기요양 13.14%·고용 0.9%, 2027년 국민연금 5%·장기요양 13.90%) 적용",
         "2027년 국민연금(근로자 5%)·장기요양(건강보험료의 13.90%) 인상 반영",
-        "근로소득공제·인적공제·연금보험료공제·근로소득세액공제·자녀세액공제 반영",
+        "근로소득공제·인적공제·연금보험료공제·근로소득세액공제·자녀세액공제 반영(보험료 특별소득공제와 표준세액공제 중 유리한 쪽 자동 선택)",
         "공제 항목별 월 급여명세 상세와 연간 세금 계산",
         "연봉 3,000만~1억 5,000만원 구간별 실수령액 한눈표",
         "예상 퇴직금(세전) 계산"
@@ -74,7 +74,7 @@
           "name": "계산한 실수령액이 회사 급여명세서와 다른 이유는 무엇인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "이 계산기는 1년치 총급여를 기준으로 근로소득공제·인적공제·연금보험료공제·근로소득세액공제를 반영해 연간 결정세액을 구한 뒤 12로 나눕니다. 회사는 국세청 근로소득 간이세액표로 매달 원천징수하므로 월별 금액이 조금 다르고, 상여금·수당·야근수당, 부양가족 신고 내용, 특별세액공제(보험료·의료비·교육비·기부금)와 연말정산 결과에 따라 실제 금액이 달라집니다. 표시된 금액은 연말정산을 미리 반영한 평균값으로 보세요."
+            "text": "이 계산기는 1년치 총급여를 기준으로 근로소득공제·인적공제·연금보험료공제·근로소득세액공제를 반영해 연간 결정세액을 구한 뒤 12로 나눕니다. 건강·장기요양·고용보험료의 보험료 특별소득공제(소득세법 제52조)와 표준세액공제 13만원 중 세금이 적어지는 쪽을 자동으로 고릅니다. 회사는 국세청 근로소득 간이세액표로 매달 원천징수하므로 월별 금액이 조금 다르고, 상여금·수당·야근수당, 부양가족 신고 내용, 의료비·교육비·기부금 같은 특별세액공제와 연말정산 결과에 따라 실제 금액이 달라집니다. 표시된 금액은 연말정산을 미리 반영한 평균값으로 보세요."
           }
         },
         {
@@ -106,7 +106,7 @@
           "name": "부양가족과 자녀 수를 넣으면 세금이 얼마나 줄어드나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "부양가족 1명당 150만원의 인적공제가 과세표준에서 빠집니다. 소득세 15% 구간이면 1명당 연 22만5,000원, 지방소득세까지 약 24만7,500원이 줄어드는 효과입니다. 20세 이하 자녀가 있으면 자녀세액공제로 1명 25만원, 2명 55만원, 3명 이상은 55만원에 2명 초과 1명당 30만원을 더해 공제합니다(8세 이상 기준, 6세 이하 추가공제·출산입양공제는 별도)."
+            "text": "부양가족 1명당 150만원의 인적공제가 과세표준에서 빠집니다. 소득세 15% 구간이면 1명당 연 22만5,000원, 지방소득세까지 약 24만7,500원이 줄어드는 효과입니다. 20세 이하 자녀가 있으면 자녀세액공제로 1명 25만원, 2명 55만원, 3명 이상은 55만원에 2명 초과 1명당 40만원(2027년 귀속분부터, 2026년 귀속분은 30만원)을 더해 공제합니다(8세 이상 기준, 6세 이하 추가공제·출산입양공제는 별도)."
           }
         },
         {
@@ -278,7 +278,7 @@
                   <input id="children" type="number" inputmode="numeric" min="0" max="10" step="1" value="0">
                   <span class="unit">명</span>
                 </div>
-                <p class="hint">자녀세액공제 1명 25만·2명 55만·3명 이상 55만+30만/명</p>
+                <p class="hint">자녀세액공제 1명 25만·2명 55만·3명 이상 55만+40만/명(2027 귀속)</p>
               </div>
             </div>
             <label class="switch">
@@ -408,7 +408,7 @@
       <p>2026년 건강보험료율은 7.19%로 2025년 7.09%에서 0.1%포인트 올랐습니다(전년 대비 1.48% 인상). 직장가입자는 근로자와 사업주가 절반씩 부담하므로 근로자 부담은 3.595%입니다. 장기요양보험은 건강보험료의 13.14%(소득 대비 0.9448%)를 추가로 내고, 이 역시 절반씩 부담합니다. 2027년에는 건강보험료율 7.19%와 근로자 부담 3.595%가 그대로이고, 장기요양보험료율만 건강보험료의 13.90%(소득 대비 0.9994%, 5.78% 인상)로 오릅니다(2026.10.30. 장기요양위원회 의결, 2026.12.22. 국무회의 노인장기요양보험법 시행령 개정안 의결, 2027년 1월분부터 적용). 고용보험 실업급여는 1.8% 중 근로자 0.9%를 냅니다.</p>
 
       <h3>3. 근로소득세 — 간이세액표가 아니라 연간 계산으로</h3>
-      <p>이 계산기는 총급여에서 근로소득공제(총급여 구간별 70%~2%·한도 2,000만원), 인적공제(1명당 150만원), 연금보험료공제(국민연금 근로자분)를 빼 과세표준을 구하고 기본세율(6~45%)을 적용합니다. 여기서 근로소득세액공제(산출세액 130만원 이하 55%, 초과분 30%, 총급여별 한도 74만~20만원), 표준세액공제 13만원, 자녀세액공제를 빼 결정세액을 구한 뒤 12로 나눕니다. 회사는 국세청 간이세액표로 원천징수하므로 월별 금액은 조금 다를 수 있고, 연말정산에서 정산됩니다.</p>
+      <p>이 계산기는 총급여에서 근로소득공제(총급여 구간별 70%~2%·한도 2,000만원), 인적공제(1명당 150만원), 연금보험료공제(국민연금 근로자분)를 빼 과세표준을 구하고 기본세율(6~45%)을 적용합니다. 건강·장기요양·고용보험료는 <strong>보험료 특별소득공제</strong>(소득세법 제52조)로 빼는 방식과, 이를 빼지 않고 <strong>표준세액공제 13만원</strong>을 받는 방식 중 결정세액이 적은 쪽을 자동으로 고릅니다(특별소득공제를 받으면 표준세액공제는 받지 못합니다). 여기서 근로소득세액공제(산출세액 130만원 이하 55%, 초과분 30%, 총급여별 한도 74만~20만원)와 자녀세액공제를 빼 결정세액을 구한 뒤 12로 나눕니다. 자녀세액공제는 3명 이상일 때 55만원에 2명 초과 1명당 40만원(2027년 귀속분부터, 2026년 귀속분은 30만원)입니다. 회사는 국세청 간이세액표로 원천징수하므로 월별 금액은 조금 다를 수 있고, 연말정산에서 정산됩니다.</p>
 
       <h3>4. 비과세 식대 20만원과 부양가족</h3>
       <p>현물 식사를 제공하지 않는 근로자가 받는 월 20만원 이하 식사대는 비과세입니다. 비과세액은 총급여에서 빠져 소득세와 4대보험료를 함께 낮춥니다. 부양가족은 1명당 150만원 인적공제가 적용되고, 20세 이하 자녀가 있으면 자녀세액공제가 더해집니다. 부양가족이 늘면 4대보험료는 그대로이고 소득세만 줄어든다는 점도 기억해 두세요.</p>
@@ -427,7 +427,7 @@
         </table>
       </div>
       <p class="table-note">2027년에는 국민연금 10%(근로자 5.0%), 건강보험 7.19%(근로자 3.595%), 장기요양 0.9994%(건강보험료의 13.90%), 고용보험 1.8%(근로자 0.9%)로 바뀝니다. 장기요양보험료는 건강보험료 × (0.9994% ÷ 7.19%) = 건강보험료 × 13.90%로 계산하며, 근로자와 사업주가 절반씩 부담합니다. 산재보험은 그대로 사업주 전액 부담입니다.</p>
-      <p class="source-note">근거: 국민연금법 일부개정법률(법률 제20903호, 2025.4.2. 공포, 부칙 제4조), 국민건강보험공단 「2026년도 보험료율 인상 안내」, 보건복지부 「2026년 제5차 장기요양위원회」(2026.10.30.)·「2027년도 장기요양보험료율 확정」(2026.12.22. 국무회의, 노인장기요양보험법 시행령 개정안), 4대사회보험 정보연계센터 모의계산, 소득세법 제12조·제47조·제55조·제59조, 국세청 연말정산 안내. 2026년 장기요양 0.9448%(건강보험료의 13.14%), 2027년 0.9994%(13.90%)를 적용했습니다. 2027년 건강보험 월별 보험료 상·하한 고시는 아직 공고 전이어서 2026년 값을 사용했습니다.</p>
+      <p class="source-note">근거: 국민연금법 일부개정법률(법률 제20903호, 2025.4.2. 공포, 부칙 제4조), 국민건강보험공단 「2026년도 보험료율 인상 안내」, 보건복지부 「2026년 제5차 장기요양위원회」(2026.10.30.)·「2027년도 장기요양보험료율 확정」(2026.12.22. 국무회의, 노인장기요양보험법 시행령 개정안), 4대사회보험 정보연계센터 모의계산, 소득세법 제12조·제47조·제52조·제55조·제59조·제59조의2, 국세청 연말정산 안내. 2026년 장기요양 0.9448%(건강보험료의 13.14%), 2027년 0.9994%(13.90%)를 적용했습니다. 2027년 건강보험 월별 보험료 상·하한 고시는 아직 공고 전이어서 2026년 값을 사용했습니다. 숫자는 2027년 1월 1일 확인 기준입니다.</p>
     </div>
   </section>
 
@@ -439,7 +439,7 @@
     <div class="faq">
       <details>
         <summary>계산한 실수령액이 회사 급여명세서와 다른 이유는 무엇인가요?</summary>
-        <div class="faq-body"><p>이 계산기는 1년치 총급여로 연간 결정세액을 구해 12로 나눈 <strong>평균값</strong>입니다. 회사는 국세청 근로소득 간이세액표로 매달 원천징수하기 때문에 월별 금액이 조금 다르고, 상여금·수당·야근수당, 부양가족 신고 내용, 보험료·의료비·교육비·기부금 같은 특별세액공제와 연말정산 결과에 따라 실제 금액이 달라집니다. 큰 차이가 나면 회사 급여 담당자에게 부양가족·자녀 신고가 제대로 되어 있는지 확인하세요.</p></div>
+        <div class="faq-body"><p>이 계산기는 1년치 총급여로 연간 결정세액을 구해 12로 나눈 <strong>평균값</strong>입니다. 건강·장기요양·고용보험료의 보험료 특별소득공제와 표준세액공제 13만원 중 유리한 쪽을 반영합니다. 회사는 국세청 근로소득 간이세액표로 매달 원천징수하기 때문에 월별 금액이 조금 다르고, 상여금·수당·야근수당, 부양가족 신고 내용, 의료비·교육비·기부금 같은 특별세액공제와 연말정산 결과에 따라 실제 금액이 달라집니다. 큰 차이가 나면 회사 급여 담당자에게 부양가족·자녀 신고가 제대로 되어 있는지 확인하세요.</p></div>
       </details>
       <details>
         <summary>2026년 4대보험 요율은 얼마인가요?</summary>
@@ -455,7 +455,7 @@
       </details>
       <details>
         <summary>부양가족과 자녀 수를 넣으면 세금이 얼마나 줄어드나요?</summary>
-        <div class="faq-body"><p>부양가족 1명당 150만원이 과세표준에서 빠집니다. 15% 구간이면 연 22만5,000원, 지방소득세를 더하면 약 24만7,500원이 줄어듭니다. 자녀가 있으면 20세 이하(8세 이상) 기준으로 자녀세액공제 1명 25만원, 2명 55만원, 3명 이상 55만원+2명 초과 1명당 30만원이 적용됩니다. 6세 이하 자녀 추가공제와 출산·입양 세액공제는 별도이므로 이 계산기 결과보다 실제 절세가 더 클 수 있습니다.</p></div>
+        <div class="faq-body"><p>부양가족 1명당 150만원이 과세표준에서 빠집니다. 15% 구간이면 연 22만5,000원, 지방소득세를 더하면 약 24만7,500원이 줄어듭니다. 자녀가 있으면 20세 이하(8세 이상) 기준으로 자녀세액공제 1명 25만원, 2명 55만원, 3명 이상 55만원+2명 초과 1명당 40만원이 적용됩니다(2027년 귀속분부터, 2026년 귀속분은 30만원). 6세 이하 자녀 추가공제와 출산·입양 세액공제는 별도이므로 이 계산기 결과보다 실제 절세가 더 클 수 있습니다.</p></div>
       </details>
       <details>
         <summary>예상 퇴직금은 어떻게 계산되나요?</summary>
@@ -614,11 +614,13 @@
     return Math.max(200000, 500000 - (gross - 120000000) * 0.5);
   }
 
-  function childCredit(n) {
+  function childCredit(n, year) {
     if (n <= 0) return 0;
     if (n === 1) return 250000;
     if (n === 2) return 550000;
-    return 550000 + (n - 2) * 300000;
+    /* 소득세법 제59조의2①3호: 3명 이상 = 55만원 + 2명 초과 1명당 연 40만원(2027 귀속분부터). 2026 귀속분은 종전 30만원 */
+    var perChild = year === '2027' ? 400000 : 300000;
+    return 550000 + (n - 2) * perChild;
   }
 
   function calc(salaryWon, opts) {
@@ -641,15 +643,49 @@
     var deduction = laborDeduction(gross);
     var personal = 1500000 * Math.max(1, opts.deps);
     var npAnnual = np * 12;
-    var taxable = Math.max(0, gross - deduction - personal - npAnnual);
-    var calcTax = baseTax(taxable);
+    var baseTaxable = Math.max(0, gross - deduction - personal - npAnnual);
+    var child = opts.childTax ? childCredit(opts.children, opts.year) : 0;
 
-    var creditRaw = calcTax <= 1300000 ? calcTax * 0.55 : 715000 + (calcTax - 1300000) * 0.30;
-    var credit = Math.min(creditRaw, taxCreditLimit(gross));
+    function earnedCredit(calcValue) {
+      var rawCredit = calcValue <= 1300000 ? calcValue * 0.55 : 715000 + (calcValue - 1300000) * 0.30;
+      return { raw: rawCredit, credit: Math.min(rawCredit, taxCreditLimit(gross)) };
+    }
+
+    /* (a) 보험료 특별소득공제(소득세법 제52조: 건강·장기요양·고용보험료) — 이 경우 표준세액공제는 받지 못함 */
+    var insuranceAnnual = (health + ltc + emp) * 12;
+    var taxableInsurance = Math.max(0, baseTaxable - insuranceAnnual);
+    var calcTaxInsurance = baseTax(taxableInsurance);
+    var ecIns = earnedCredit(calcTaxInsurance);
+    var decidedInsurance = Math.max(0, calcTaxInsurance - (ecIns.credit + child));
+
+    /* (b) 특별소득공제 없이 표준세액공제 130,000원 */
+    var calcTaxStandard = baseTax(baseTaxable);
+    var ecStd = earnedCredit(calcTaxStandard);
     var standardCredit = 130000;
-    var child = opts.childTax ? childCredit(opts.children) : 0;
-    var creditTotal = credit + standardCredit + child;
-    var decided = Math.max(0, calcTax - creditTotal);
+    var decidedStandard = Math.max(0, calcTaxStandard - (ecStd.credit + standardCredit + child));
+
+    /* 두 방식 중 결정세액이 적은 쪽을 적용 */
+    var taxable, calcTax, creditRaw, credit, specialInsuranceDeduction, standardApplied, decided, deductionMethod;
+    if (decidedInsurance < decidedStandard) {
+      deductionMethod = 'insurance';
+      taxable = taxableInsurance;
+      calcTax = calcTaxInsurance;
+      creditRaw = ecIns.raw;
+      credit = ecIns.credit;
+      specialInsuranceDeduction = insuranceAnnual;
+      standardApplied = 0;
+      decided = decidedInsurance;
+    } else {
+      deductionMethod = 'standard';
+      taxable = baseTaxable;
+      calcTax = calcTaxStandard;
+      creditRaw = ecStd.raw;
+      credit = ecStd.credit;
+      specialInsuranceDeduction = 0;
+      standardApplied = standardCredit;
+      decided = decidedStandard;
+    }
+    var creditTotal = credit + standardApplied + child;
     var local = decided * 0.1;
 
     var monthIncomeTax = decided / 12;
@@ -668,7 +704,10 @@
       npBase: npBase,
       deduction: deduction, personal: personal, npAnnual: npAnnual,
       taxable: taxable, calcTax: calcTax,
-      creditRaw: creditRaw, credit: credit, standardCredit: standardCredit, child: child,
+      insuranceAnnual: insuranceAnnual, specialInsuranceDeduction: specialInsuranceDeduction,
+      deductionMethod: deductionMethod,
+      creditRaw: creditRaw, credit: credit, standardCredit: standardApplied, child: child,
+      creditTotal: creditTotal,
       decided: decided, local: local,
       monthIncomeTax: monthIncomeTax, monthLocal: monthLocal,
       monthDeduction: monthDeduction,
@@ -714,6 +753,7 @@
     if (r.npBase >= NP_MAX - 1) badges.push({ cls: 'warn', text: '국민연금 상한(659만원) 적용' });
     if (inp.meal > 20) badges.push({ cls: 'warn', text: '식대 20만원 초과분 과세' });
     if (r.child > 0) badges.push({ cls: 'ok', text: '자녀세액공제 ' + man(r.child) });
+    badges.push({ cls: 'info', text: r.deductionMethod === 'insurance' ? '보험료 특별소득공제 적용 (표준세액공제 대신)' : '표준세액공제 13만원 적용' });
     if (inp.deps > 1) badges.push({ cls: 'ok', text: '부양가족 ' + inp.deps + '명 공제' });
     if (r.effective >= 0.25) badges.push({ cls: 'danger', text: '실효 공제율 25% 이상' });
     var bh = '';
@@ -760,10 +800,11 @@
     arow('근로소득공제', '-' + won(r.deduction));
     arow('인적공제 (' + inp.deps + '명 × 150만원)', '-' + won(r.personal));
     arow('연금보험료공제 (국민연금)', '-' + won(r.npAnnual));
+    if (r.deductionMethod === 'insurance') arow('보험료 특별소득공제 (건강·장기요양·고용)', '-' + won(r.specialInsuranceDeduction));
     arow('과세표준', won(r.taxable), 'is-key');
     arow('산출세액 (기본세율)', won(r.calcTax));
     arow('근로소득세액공제 (한도 ' + man(taxCreditLimit(r.gross)) + ')', '-' + won(r.credit));
-    arow('표준세액공제', '-' + won(r.standardCredit));
+    if (r.standardCredit > 0) arow('표준세액공제', '-' + won(r.standardCredit));
     if (r.child > 0) arow('자녀세액공제', '-' + won(r.child));
     arow('결정세액', won(r.decided), 'is-key');
     arow('지방소득세 (10%)', won(r.local));
@@ -812,9 +853,11 @@
     el('cap-child').textContent = String(inp.children);
     el('cap-meal').textContent = fmt(inp.meal, 1);
 
-    el('salary-note').innerHTML = '<strong>계산 가정:</strong> 연간 총급여 기준으로 근로소득공제·인적공제·연금보험료공제와 근로소득세액공제·표준세액공제' +
+    el('salary-note').innerHTML = '<strong>계산 가정:</strong> 연간 총급여 기준으로 근로소득공제·인적공제·연금보험료공제와 근로소득세액공제' +
       (inp.childTax && inp.children > 0 ? '·자녀세액공제' : '') +
-      '를 반영했습니다. 신용카드·의료비·교육비·기부금·연금계좌 등 특별세액공제는 넣지 않았으므로 실제 결정세액은 더 낮을 수 있습니다. ' +
+      '를 반영했습니다. 건강·장기요양·고용보험료의 보험료 특별소득공제(소득세법 제52조, 이 경우 표준세액공제는 받지 못함)와 표준세액공제 13만원 중 세금이 적어지는 쪽을 자동으로 고릅니다 — 지금 입력은 ' +
+      (r.deductionMethod === 'insurance' ? '보험료 특별소득공제' : '표준세액공제 13만원') + ' 적용입니다. ' +
+      '신용카드·의료비·교육비·기부금·연금계좌 등 특별세액공제는 넣지 않았으므로 실제 결정세액은 더 낮을 수 있습니다. ' +
       '월 금액은 연간 금액을 12로 나눈 평균값입니다.';
   }
 

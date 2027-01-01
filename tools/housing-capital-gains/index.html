@@ -47,7 +47,7 @@
       "description": "양도가액·취득가액·필요경비·보유·거주기간·주택 수·조정대상지역 여부로 양도소득세와 지방소득세를 계산합니다. 2026년 12월 22일 공포된 소득세법(법률 제22151호)의 2027년 조정대상지역 다주택 중과 한시 완화(+5%p·+10%p), 2027년 장기거주 1주택 기본공제 2,500만원, 2028년 장기거주 소득공제 개편을 반영합니다.",
       "featureList": [
         "2027년 조정대상지역 다주택 중과 한시 완화 세율 (2주택 기본세율+5%p, 3주택 이상 +10%p, 2028년 +10/+15%p, 2029년 이후 +20/+30%p)",
-        "1세대 1주택 비과세(2년 이상 보유·양도가액 12억원 이하)와 고가주택 과세 비율 (양도차익 × (양도가액−12억)÷양도가액)",
+        "1세대 1주택 비과세(2년 이상 보유·양도가액 12억원 이하, 2017-08-03 이후 조정대상지역 취득분은 거주 2년 이상)와 고가주택 과세 비율 (양도차익 × (양도가액−12억)÷양도가액)",
         "장기보유특별공제: 1세대 1주택 보유 연 4%·거주 연 4%(최대 80%), 거주 2년 미만·다주택은 표1(연 2%·최대 30%)",
         "2028년부터 장기거주 소득공제 개편(보유 연 2%+거주 연 6%, 한도 20억)과 2029년 이후(거주 연 8%, 한도 10억)",
         "2027년 1월 1일 이후 양도분부터 10년 이상 거주·양도가액 30억원 이하 1세대 1주택 양도소득 기본공제 2,500만원",
@@ -57,7 +57,7 @@
         "고령자 지방이주 양도세 감면(2027년 50%·5억 한도 등) 선택 반영"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-      "dateModified": "2026-12-22",
+      "dateModified": "2027-01-01",
       "publisher": {
         "@type": "Organization",
         "name": "절세ETF허브",
@@ -297,17 +297,25 @@
                 <p class="hint">중과는 양도하는 주택이 조정대상지역일 때만 적용됩니다. 다른 주택은 어디에 있든 주택 수에 포함됩니다.</p>
               </div>
               <div class="field">
-                <label for="mode">양도 시기</label>
+                <label for="mode">양도 시기 (양도일에서 자동)</label>
                 <select id="mode">
                   <option value="2026">2026년 5월 10일~12월 31일 양도 (2027년 신고)</option>
                   <option value="2027" selected>2027년 양도</option>
                   <option value="2028">2028년 양도</option>
                   <option value="2029">2029년 이후 양도</option>
                 </select>
-                <p class="hint">시기에 따라 중과 가산세율·장기보유특별공제·기본공제가 달라집니다.</p>
+                <p class="hint">위 ‘양도일’의 연도에 따라 자동으로 정해집니다. 시기에 따라 중과 가산세율·장기보유특별공제·기본공제가 달라집니다.</p>
               </div>
             </div>
             <div class="field-row" style="margin-top:12px">
+              <div class="field">
+                <label for="acq-adjusted">취득 당시 조정대상지역이었나요?</label>
+                <select id="acq-adjusted">
+                  <option value="no" selected>아니요 (또는 2017-08-03 이전 취득)</option>
+                  <option value="yes">예 (2017-08-03 이후 취득 — 1주택 비과세에 거주 2년 요건)</option>
+                </select>
+                <p class="hint">소득세법 시행령 제154조: 취득 당시 조정대상지역인 주택은 거주 2년을 채워야 1세대 1주택 비과세됩니다. 양도일 현재 조정대상지역인지(위 선택)와는 다른 기준입니다.</p>
+              </div>
               <div class="field">
                 <label for="relief">감면 (1세대 1주택·2027~2028년 양도만)</label>
                 <select id="relief">
@@ -359,7 +367,7 @@
   <section class="shell" id="compare">
     <div class="section-head">
       <h2>같은 조건, 양도 시기별 세금 비교</h2>
-      <p>위에서 넣은 양도가액·취득가액·보유·거주기간·주택 수 그대로, 양도 시기만 바꾼 세액입니다. 지방소득세 10%를 포함했습니다.</p>
+      <p>위에서 넣은 양도가액·취득가액·보유·거주기간·주택 수는 그대로 두고, 양도일을 해당 연도의 같은 월·일로 옮겨(보유기간은 그 시점까지 늘어남) 계산한 세액입니다. 지방소득세 10%를 포함했습니다.</p>
     </div>
     <div class="calc-card">
       <div class="table-wrap">
@@ -411,7 +419,7 @@
   <section class="shell" id="rates">
     <div class="section-head">
       <h2>계산 근거가 되는 세율·공제표</h2>
-      <p>소득세법 제55조·제89조·제95조·제103조·제104조, 2026년 12월 22일 공포(법률 제22151호) 개정 내용. 2026년 12월 22일 확인 기준입니다.</p>
+      <p>소득세법 제55조·제89조·제95조·제103조·제104조, 같은 법 시행령 제154조, 2026년 12월 22일 공포(법률 제22151호) 개정 내용. 2027년 1월 1일 확인 기준입니다.</p>
     </div>
 
     <div class="calc-card">
@@ -521,7 +529,7 @@
       <h3>5. 감면과 지방소득세</h3>
       <p>2027~2028년에는 고령자 지방이주 감면(60세 이상 수도권→비수도권 2027년 50%·5억 한도)이 새로 생깁니다. 산출세액에서 감면을 뺀 뒤 그 10%를 개인지방소득세로 함께 냅니다. 예정신고 기한을 넘기면 무신고가산세 20%와 납부지연가산세(1일 10만분의 22)가 붙으니 주의하세요.</p>
 
-      <p class="source-note">근거: 소득세법(법률 제22151호, 2026.12.22. 공포, 2027.1.1. 시행) 제55조·제89조·제95조·제103조·제104조·제105조·제110조, 같은 법 부칙 제1조·제11조·제13조·제14조, 2026.12.2. 국회 본회의 의결 대안(의안번호 2223414), 2026.12.15. 국무회의 공포안(연합뉴스), 2026년 세제개편안 설명자료(재정경제부), 국회예산정책처 나보포커스 제187호(2026.12.8.). 숫자는 2026년 12월 22일 확인 기준이며, 시행령 개정으로 세부 요건이 확정됩니다.</p>
+      <p class="source-note">근거: 소득세법(법률 제22151호, 2026.12.22. 공포, 2027.1.1. 시행) 제55조·제89조·제95조·제103조·제104조·제105조·제110조, 같은 법 부칙 제1조·제11조·제13조·제14조, 2026.12.2. 국회 본회의 의결 대안(의안번호 2223414), 2026.12.15. 국무회의 공포안(연합뉴스), 2026년 세제개편안 설명자료(재정경제부), 국회예산정책처 나보포커스 제187호(2026.12.8.). 숫자는 2027년 1월 1일 확인 기준이며, 시행령 개정으로 세부 요건이 확정됩니다.</p>
       <div class="source-links">
         <p>공식 문서 원문으로 확인하기 (2026-12-27 HTTP 200 확인)</p>
         <ul>
@@ -690,7 +698,9 @@
     short2: 0.60,                /* 보유 1~2년 미만 */
     minHoldForLt: 36,            /* 장기보유특별공제 최소 보유 3년 */
     minResideForTable2: 24,      /* 표2 최소 거주 2년 */
-    minHoldStep: 24              /* 비과세·중과 판정 2년 */
+    minHoldStep: 24,             /* 비과세·중과 판정 2년 */
+    /* 시행령 제154조: 2017-08-03 이후 조정대상지역에서 취득한 주택은 2년 거주를 채워야 1세대 1주택 비과세 */
+    residenceReqStart: Date.UTC(2017, 7, 3)
   };
 
   var BRACKETS = [
@@ -737,6 +747,13 @@
   function iso(t) {
     var d = new Date(t);
     return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+  }
+  /* 양도일에서 양도 연도 모드를 유도: 2026·2027·2028, 2029년 이후는 '2029' */
+  function deriveModeFromSale(saleT) {
+    if (saleT === null || saleT === undefined) return null;
+    var y = new Date(saleT).getUTCFullYear();
+    if (y < 2026) return null;
+    return y >= 2029 ? '2029' : String(y);
   }
 
   function bracketFor(taxable) {
@@ -796,6 +813,8 @@
   function readForm() {
     var acqT = parseDate(el('acq-date').value);
     var saleT = parseDate(el('sale-date').value);
+    var selectedMode = MODES[el('mode').value] ? el('mode').value : '2027';
+    var derivedMode = deriveModeFromSale(saleT);
     return {
       sale: Math.max(0, num(el('sale').value) * W),
       acq: Math.max(0, num(el('acq').value) * W),
@@ -805,7 +824,10 @@
       resideMonths: Math.round(Math.max(0, num(el('reside').value)) * 12),
       houses: el('houses').value || '1',
       adjusted: el('adjusted').value === 'yes',
-      mode: MODES[el('mode').value] ? el('mode').value : '2027',
+      acqAdjusted: el('acq-adjusted') ? el('acq-adjusted').value === 'yes' : false,
+      /* 연도 모드는 양도일의 연도에서 자동으로 정해진다 */
+      mode: derivedMode || selectedMode,
+      selectedMode: selectedMode,
       relief: RELIEF[el('relief').value] ? el('relief').value : 'none'
     };
   }
@@ -819,6 +841,18 @@
     var gain = Math.max(0, p.sale - p.acq - p.cost);
 
     var isExempt = isOneHouse && holdMonths >= RULES.minHoldStep && p.sale <= RULES.bissceLimit && gain > 0;
+    /* 시행령 제154조: 취득 당시 조정대상지역(2017-08-03 이후 취득)이면 거주 2년을 채워야 비과세 */
+    var residenceRequired = isOneHouse && !!p.acqAdjusted && p.acqT !== null && p.acqT !== undefined && p.acqT >= RULES.residenceReqStart;
+    var residenceMet = !residenceRequired || resideMonths >= RULES.minResideForTable2;
+    if (!residenceMet) isExempt = false;
+    var exemptionReason = null;
+    if (residenceRequired && !residenceMet) exemptionReason = 'residence_under_2_years';
+    else if (!isExempt) {
+      if (!isOneHouse) exemptionReason = 'not_one_house';
+      else if (holdMonths < RULES.minHoldStep) exemptionReason = 'held_under_2_years';
+      else if (p.sale > RULES.bissceLimit) exemptionReason = 'sale_price_over_1_2b';
+      else if (gain <= 0) exemptionReason = 'no_gain';
+    }
     var isHighValue = isOneHouse && holdMonths >= RULES.minHoldStep && p.sale > RULES.bissceLimit;
     var highRatio = isHighValue ? (p.sale - RULES.bissceLimit) / p.sale : 1;
     var taxableGain = isExempt ? 0 : gain * highRatio;
@@ -853,12 +887,13 @@
       tax = shortTax;
       applied = '단기 ' + Math.round(sRate * 100) + '%';
       if (p.adjusted && isMulti) {
-        var fullExtra = p.houses === '3' ? 0.30 : 0.20;
+        /* 단기보유 + 다주택 조정대상지역: 짧은 보유기간 세율과 그 연도의 중과세율(모드별 가산율) 중 큰 쪽 */
+        var fullExtra = p.houses === '3' ? mode.surcharge3 : mode.surcharge2;
         var sur = surchargeTax(base, fullExtra);
         if (sur > tax) {
           tax = sur;
           surchargeExtra = fullExtra;
-          applied = base > 0 ? '중과 +' + Math.round(fullExtra * 100) + '%p' : '—';
+          applied = base > 0 ? '단기·중과 비교 +' + Math.round(fullExtra * 100) + '%p' : '—';
         }
       }
     } else if (isSurcharge) {
@@ -905,6 +940,10 @@
       resideYears: resideYears,
       gain: gain,
       isExempt: isExempt,
+      exemptionReason: exemptionReason,
+      residenceRequired: residenceRequired,
+      residenceMet: residenceMet,
+      acqAdjusted: !!p.acqAdjusted,
       isHighValue: isHighValue,
       highRatio: highRatio,
       taxableGain: taxableGain,
@@ -935,11 +974,13 @@
 
   function render() {
     var p = readForm();
+    var derivedMode = deriveModeFromSale(p.saleT);
+    if (derivedMode && el('mode')) el('mode').value = derivedMode;
     var r = compute(p, p.mode);
 
     el('hero-value').textContent = r.isExempt ? '0원 (비과세)' : won(r.total);
     el('hero-sub').textContent = r.isExempt
-      ? '1세대 1주택 · 보유 2년 이상 · 양도가액 12억원 이하 → 양도소득세 비과세'
+      ? '1세대 1주택 · 보유 2년 이상' + (r.residenceRequired ? ' · 취득 당시 조정대상지역 → 거주 2년 이상' : '') + ' · 양도가액 12억원 이하 → 양도소득세 비과세'
       : (r.gain > 0
         ? '양도차익 ' + shortWon(r.gain) + ' · 과세표준 ' + shortWon(r.base) + ' · 양도세 ' + shortWon(r.taxAfter) + ' + 지방소득세 ' + shortWon(r.local) + ' (' + r.mode.label + ')'
         : '양도차익이 없어 세액이 0원입니다 (양도가액·취득가액·필요경비 확인)');
@@ -947,6 +988,9 @@
     /* badges */
     var badges = [];
     if (r.isExempt) badges.push({ cls: 'ok', text: '1세대 1주택 비과세 (12억원 이하)' });
+    if (r.residenceRequired && !r.residenceMet) badges.push({ cls: 'danger', text: '취득 당시 조정대상지역 — 거주 2년 미충족으로 비과세 배제(시행령 §154)' });
+    else if (r.residenceRequired) badges.push({ cls: 'ok', text: '취득 당시 조정대상지역 — 거주 2년 요건 충족' });
+    if (r.exemptionReason === 'held_under_2_years') badges.push({ cls: 'info', text: '보유 2년 미만 — 1세대 1주택 비과세 대상 아님' });
     if (r.isHighValue) badges.push({ cls: 'info', text: '고가주택 — 과세 비율 ' + pct(r.highRatio, 1) + ' (12억원 초과분)' });
     if (r.isSurcharge) badges.push({ cls: 'warn', text: '조정대상지역 다주택 중과 — ' + (p.houses === '3' ? '3주택 이상' : '2주택') + ' +' + Math.round(r.surchargeExtra * 100) + '%p, 장특공제 배제' });
     else if (r.isMulti && p.adjusted) badges.push({ cls: 'info', text: '조정대상지역 다주택이지만 보유 2년 미만 — 단기세율과 비교' });
@@ -983,6 +1027,7 @@
     t += row('양도차익', won(r.gain), 'is-key');
     t += row('보유기간', r.holdYears + '년 ' + r.holdRem + '개월 (' + fmt(r.holdMonths) + '개월)');
     t += row('거주기간', r.resideYears + '년 ' + (r.resideMonths % 12) + '개월');
+    if (r.acqAdjusted) t += row('취득 당시 조정대상지역', r.residenceRequired ? ('예 — 거주 2년 요건 ' + (r.residenceMet ? '충족' : '미충족(비과세 배제)')) : '예 — 2017-08-03 전 취득이라 거주요건 없음');
     if (r.isExempt) {
       t += row('1세대 1주택 비과세', '적용 — 양도소득세 0원', 'is-win');
     } else {
@@ -1004,18 +1049,32 @@
     }
     el('detail-body').innerHTML = t;
     el('detail-caption').textContent = '양도소득세 계산 명세 — ' + r.mode.full + ' · 1세대 ' + (p.houses === '3' ? '3주택 이상' : p.houses + '주택') + ' · ' + (p.adjusted ? '조정대상지역' : '비조정대상지역');
-    el('hcg-note').textContent = '양도일은 잔금일과 등기접수일 중 빠른 날입니다. 2027·2028년 다주택 완화와 2026년 양도분 특례는 「보유기간 등을 고려하여 대통령령으로 정하는 주택」(정부안 기준 보유 2년 이상)이 대상이며, 시행령에서 세부 요건이 확정됩니다. 이 계산기는 표2 거주요건(2년)을 충족한 1세대 1주택을 전제로 합니다.';
+    el('hcg-note').textContent = '양도일은 잔금일과 등기접수일 중 빠른 날입니다. 양도 연도 모드(2026·2027·2028·2029)는 양도일에서 자동으로 정해집니다. 2027·2028년 다주택 완화와 2026년 양도분 특례는 「보유기간 등을 고려하여 대통령령으로 정하는 주택」(정부안 기준 보유 2년 이상)이 대상이며, 시행령에서 세부 요건이 확정됩니다. 취득 당시 조정대상지역(2017-08-03 이후 취득)인 1세대 1주택은 거주 2년을 채워야 비과세됩니다(소득세법 시행령 제154조).';
 
-    /* compare by mode */
+    /* compare by mode — 각 연도의 같은 월·일에 양도한다고 보고 보유기간을 그 시점까지 늘려 계산 */
+    function copyWithSaleYear(base, mk) {
+      var q = {};
+      for (var k in base) { if (Object.prototype.hasOwnProperty.call(base, k)) q[k] = base[k]; }
+      q.mode = mk;
+      if (base.saleT !== null && base.saleT !== undefined) {
+        var d = new Date(base.saleT);
+        var y = parseInt(mk, 10);
+        if (mk === '2029') y = Math.max(2029, d.getUTCFullYear());
+        var lastDay = new Date(Date.UTC(y, d.getUTCMonth() + 1, 0)).getUTCDate();
+        var shifted = Date.UTC(y, d.getUTCMonth(), Math.min(d.getUTCDate(), lastDay));
+        if (base.acqT === null || base.acqT === undefined || shifted > base.acqT) q.saleT = shifted;
+      }
+      return q;
+    }
     var modes = ['2026', '2027', '2028', '2029'];
     var cbody = '';
     var best = null;
     modes.forEach(function (mk) {
-      var q = compute(p, mk);
+      var q = compute(copyWithSaleYear(p, mk), mk);
       if (!best || q.total < best.total) best = { key: mk, total: q.total };
     });
     modes.forEach(function (mk) {
-      var q = compute(p, mk);
+      var q = compute(copyWithSaleYear(p, mk), mk);
       var isSel = mk === p.mode;
       var ltTxt = q.isExempt ? '비과세' : pct(q.lt.rate, 0);
       var surTxt = q.isExempt ? '—' : (q.surchargeExtra > 0 ? '+' + Math.round(q.surchargeExtra * 100) + '%p' : '없음');
@@ -1028,11 +1087,11 @@
         '<td class="amt"><strong>' + (q.isExempt ? '0원' : shortWon(q.total)) + '</strong></td></tr>';
     });
     el('compare-body').innerHTML = cbody;
-    el('compare-caption').textContent = '양도 시기별 비교 — 양도가액 ' + shortWon(p.sale) + ' · 취득가액 ' + shortWon(p.acq) + ' · 보유 ' + r.holdYears + '년 · 거주 ' + r.resideYears + '년 · 1세대 ' + (p.houses === '3' ? '3주택 이상' : p.houses + '주택') + ' · ' + (p.adjusted ? '조정대상지역' : '비조정대상지역');
+    el('compare-caption').textContent = '양도 시기별 비교 — 양도가액 ' + shortWon(p.sale) + ' · 취득가액 ' + shortWon(p.acq) + ' · 보유 ' + r.holdYears + '년 · 거주 ' + r.resideYears + '년 · 1세대 ' + (p.houses === '3' ? '3주택 이상' : p.houses + '주택') + ' · ' + (p.adjusted ? '조정대상지역' : '비조정대상지역') + ' · 각 연도의 같은 월·일에 양도한다고 보고 보유기간을 그 시점까지 늘려 계산';
     if (r.isExempt) {
       el('compare-note').textContent = '1세대 1주택 비과세(12억원 이하)에 해당해 모든 시기에서 양도소득세가 0원입니다.';
     } else {
-      var seq = modes.map(function (mk) { return { key: mk, total: compute(p, mk).total }; });
+      var seq = modes.map(function (mk) { return { key: mk, total: compute(copyWithSaleYear(p, mk), mk).total }; });
       var low = seq.reduce(function (a, b) { return b.total < a.total ? b : a; });
       var high = seq.reduce(function (a, b) { return b.total > a.total ? b : a; });
       if (high.total - low.total < 1) {
@@ -1050,7 +1109,7 @@
     prices.forEach(function (sp) {
       var q = compute({
         sale: sp, acq: p.acq, cost: p.cost, acqT: p.acqT, saleT: p.saleT,
-        resideMonths: p.resideMonths, houses: p.houses, adjusted: p.adjusted, mode: p.mode, relief: p.relief
+        resideMonths: p.resideMonths, houses: p.houses, adjusted: p.adjusted, acqAdjusted: p.acqAdjusted, mode: p.mode, relief: p.relief
       }, p.mode);
       var isSel = Math.abs(sp - p.sale) < 1;
       sbody += '<tr' + (isSel ? ' class="is-selected"' : '') + '><td>' + shortWon(sp) + (isSel ? ' (지금 입력)' : '') + '</td>' +
@@ -1074,6 +1133,7 @@
     surchargeTax: surchargeTax,
     ltRate: ltRate,
     monthsBetween: monthsBetween,
+    deriveModeFromSale: deriveModeFromSale,
     compute: compute,
     readForm: readForm,
     render: render

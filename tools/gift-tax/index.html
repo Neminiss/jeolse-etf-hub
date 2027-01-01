@@ -54,7 +54,7 @@
         "증여재산가액별 예상 납부세액 표와 관계별 공제·세율 기준표"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-      "dateModified": "2026-12-15",
+      "dateModified": "2027-01-01",
       "publisher": {
         "@type": "Organization",
         "name": "절세ETF허브",
@@ -285,7 +285,7 @@
                   <input id="marriage" type="number" inputmode="numeric" min="0" max="10000" step="100" value="0">
                   <span class="unit">만원</span>
                 </div>
-                <p class="hint">혼인신고 전후 2년·출생 2년 내 증여, 평생 1억 한도. 0이면 미적용</p>
+                <p class="hint">혼인신고 전후 2년·출생 2년 내 직계존속(부모·조부모)의 증여만. 평생 1억 한도. 0이면 미적용</p>
               </div>
             </div>
           </div>
@@ -479,7 +479,7 @@
           </tbody>
         </table>
       </div>
-      <p class="source-note">근거: 상속세 및 증여세법 제26조·제47조·제53조·제53조의2·제55조·제56조·제57조·제58조·제68조·제69조(2026년 시행), 상속세 및 증여세법 시행령 제46조의3, 국세청 「증여세 항목별 설명」. 2026년 12월 15일 확인 기준이며, 세법 개정이 국회를 통과하면 달라질 수 있습니다.</p>
+      <p class="source-note">근거: 상속세 및 증여세법 제26조·제47조·제53조·제53조의2·제55조·제56조·제57조·제58조·제68조·제69조(2026년 시행), 상속세 및 증여세법 시행령 제46조의3, 국세청 「증여세 항목별 설명」. 2027년 1월 1일 확인 기준이며, 세법 개정이 국회를 통과하면 달라질 수 있습니다.</p>
       <div class="source-links">
         <p>공식 문서 원문으로 확인하기 (2026-12-27 HTTP 200 확인)</p>
         <ul>
@@ -670,7 +670,9 @@
     var deduction = Math.min(taxValue, available);
 
     var marriageRoom = Math.max(0, taxValue - deduction);
-    var marriage = Math.min(Math.min(input.marriageUsed, MARRIAGE_CAP), marriageRoom);
+    /* 혼인·출산 증여재산공제(상증세법 제53조의2)는 직계존속(부모·조부모)이 증여하는 경우에만 적용 */
+    var marriageEligible = input.relation === 'ancestor';
+    var marriage = marriageEligible ? Math.min(Math.min(input.marriageUsed, MARRIAGE_CAP), marriageRoom) : 0;
 
     var base = Math.max(0, taxValue - deduction - marriage);
     var calculated = calcTax(base);
@@ -705,6 +707,7 @@
       available: available,
       deduction: deduction,
       marriage: marriage,
+      marriageEligible: marriageEligible,
       base: base,
       bracket: bracket(base),
       calculated: calculated,
@@ -753,6 +756,7 @@
     if (r.priorCounts) badges.push({ cls: 'warn', text: '10년 합산 적용' });
     if (r.skipRate > 0) badges.push({ cls: 'danger', text: '세대생략 할증 ' + pct(r.skipRate, 0) });
     if (r.marriage > 0) badges.push({ cls: 'ok', text: '혼인·출산 공제 ' + man(r.marriage) });
+    if (!r.marriageEligible && inp.marriageUsed > 0) badges.push({ cls: 'warn', text: '혼인·출산 공제는 직계존속(부모·조부모) 증여만 적용 — 이 관계는 미적용' });
     if (r.filingCredit > 0) badges.push({ cls: 'ok', text: '신고세액공제 3%' });
     if (r.available > r.deduction && r.payable > 0) badges.push({ cls: 'info', text: '공제 여유 ' + man(r.available - r.deduction) });
 
@@ -783,6 +787,7 @@
     row('증여세 과세가액', won(r.taxValue), 'is-key');
     row('증여재산공제 (한도 ' + man(r.limit) + ')', '-' + won(r.deduction));
     if (r.marriage > 0) row('혼인·출산 공제', '-' + won(r.marriage));
+    else if (!r.marriageEligible && inp.marriageUsed > 0) row('혼인·출산 공제', '미적용 (직계존속 증여만 해당)');
     row('과세표준', won(r.base), 'is-key');
     row('세율 · 누진공제', pct(r.bracket.rate, 0) + ' · ' + man(r.bracket.nu));
     row('산출세액', won(r.calculated));
@@ -794,6 +799,7 @@
 
     el('gift-note').innerHTML = '<strong>계산 가정:</strong> 증여재산가액은 시가로 평가된 금액이고, 비과세(생활비·교육비 등)와 과세가액 불산입은 없다고 보았습니다. ' +
       '10년 내 증여 합산은 같은 증여자(직계존속은 그 배우자 포함) 기준이며, 납부세액공제는 입력한 과거 과세표준·산출세액으로 한도만 계산했습니다. ' +
+      '혼인·출산 증여재산공제(상증세법 제53조의2)는 직계존속(부모·조부모)이 증여한 경우에만 적용됩니다. ' +
       '감정평가수수료, 재해손실공제와 지방소득세는 포함하지 않았습니다.';
 
     /* 한눈표 */

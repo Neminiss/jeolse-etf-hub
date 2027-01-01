@@ -49,14 +49,14 @@
         "기초공제 2억과 일괄공제 5억 자동 비교",
         "자녀 1인당 5,000만원·미성년자·연로자·장애인 인적공제",
         "배우자공제 최소 5억·법정상속분 한도·30억 상한",
-        "금융재산공제 2,000만원과 동거주택공제 6억 한도",
+        "금융재산공제(2,000만원 초과 시 20%, 최대 2억원)와 동거주택공제 6억 한도",
         "10년 사전증여 합산과 증여세액공제",
         "세대생략 할증 30%와 신고세액공제 3%",
         "재산 규모별(10·20·30·50억) 세액 비교표",
         "연부연납 10년·분납 가능 여부"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-      "dateModified": "2026-12-18",
+      "dateModified": "2027-01-01",
       "publisher": {
         "@type": "Organization",
         "name": "절세ETF허브",
@@ -256,6 +256,14 @@
               </div>
               <p class="hint">상속인에게 10년, 상속인이 아닌 사람에게 5년 이내 증여분을 상속재산에 가산합니다.</p>
             </div>
+            <div class="field">
+              <label for="prior-gift-ded">사전증여 때 받은 증여재산공제 (선택)</label>
+              <div class="input-wrap">
+                <input id="prior-gift-ded" type="number" inputmode="numeric" min="0" max="1000000" step="100" value="0">
+                <span class="unit">만원</span>
+              </div>
+              <p class="hint">그 사전증여에 대해 증여재산공제를 받았다면 그 금액. 상속공제 종합한도(상증세법 제24조)에서 사전증여 순액을 뺄 때 반영합니다. 모르면 0.</p>
+            </div>
             <div class="field-row">
               <div class="field">
                 <label for="gift-tax">그때 낸 증여세</label>
@@ -271,7 +279,7 @@
                   <input id="finance" type="number" inputmode="numeric" min="0" max="1000000" step="500" value="0">
                   <span class="unit">만원</span>
                 </div>
-                <p class="hint">예금·주식·보험금 등. 2,000만 이하면 전액, 1억 초과면 2,000만 공제.</p>
+                <p class="hint">예금·주식·보험금 등. 2,000만 이하면 전액, 2,000만 초과 시 20%(최소 2,000만)~최대 2억 공제.</p>
               </div>
             </div>
           </div>
@@ -301,7 +309,7 @@
                   <input id="minor-age" type="number" inputmode="numeric" min="0" max="18" step="1" value="10">
                   <span class="unit">세</span>
                 </div>
-                <p class="hint">1,000만원 × (19 − 나이)로 공제합니다.</p>
+                <p class="hint">가장 어린 자녀 나이 기준 단순 계산(1,000만원 × (19 − 나이) × 미성년자 수). 자녀별 나이가 다르면 아래 칸에.</p>
               </div>
               <div class="field">
                 <label for="elders">65세 이상 상속인</label>
@@ -311,6 +319,13 @@
                 </div>
                 <p class="hint">배우자는 제외, 1인당 5,000만원.</p>
               </div>
+            </div>
+            <div class="field">
+              <label for="minor-ages">미성년 자녀 나이 (선택, 쉼표로 구분)</label>
+              <div class="input-wrap">
+                <input id="minor-ages" type="text" inputmode="numeric" placeholder="예: 5, 15" value="">
+              </div>
+              <p class="hint">자녀별 나이를 넣으면 1명당 1,000만원 × (19 − 나이)로 따로 공제합니다. 비우면 위 '그중 미성년자'·'평균 나이'로 계산합니다.</p>
             </div>
             <label class="switch">
               <input type="checkbox" id="has-spouse" checked>
@@ -395,7 +410,7 @@
             <tr><th scope="row">장애인공제</th><td class="amt">1,000만원 × 기대여명 연수</td><td>상속인·동거가족. 이 계산기에서는 제외</td></tr>
             <tr class="is-key"><th scope="row">일괄공제</th><td class="amt">5억원</td><td>기초공제+인적공제 합계와 비교해 큰 금액 하나만</td></tr>
             <tr><th scope="row">배우자공제</th><td class="amt">5억~30억원</td><td>실제 받은 금액, 법정상속분 한도와 30억 중 작은 금액</td></tr>
-            <tr><th scope="row">금융재산공제</th><td class="amt">최대 2,000만원</td><td>순금융재산 2,000만 이하 전액, 1억 초과 2,000만</td></tr>
+            <tr><th scope="row">금융재산공제</th><td class="amt">최대 2억원</td><td>순금융재산 2,000만 이하 전액, 초과 시 20%(최소 2,000만)~2억</td></tr>
             <tr><th scope="row">동거주택공제</th><td class="amt">최대 6억원</td><td>무주택 1주택·10년 이상 동거 등 요건 충족 시</td></tr>
           </tbody>
         </table>
@@ -475,11 +490,11 @@
       <p>배우자공제는 실제 상속받은 금액을 공제하되, <strong>법정상속분으로 계산한 한도</strong>와 <strong>30억원</strong> 중 작은 금액까지만 됩니다(제19조). 실제 받은 금액이 5억원 미만이거나 없으면 5억원을 공제합니다.</p>
       <p>함정은 요건입니다. <strong>상속세 신고기한의 다음 날부터 6개월이 되는 날까지</strong> 배우자 몫으로 재산을 실제로 나누고 그 사실을 신고해야 합니다. 등기·명의개서가 필요한 재산은 그때까지 이전을 마쳐야 하므로, 분할이 늦어지면 공제가 5억원으로 줄어들 수 있습니다. 이 계산기는 배우자가 법정상속분대로 받는다고 가정합니다.</p>
 
-      <h3>5. 금융재산은 따로 2,000만원</h3>
-      <p>금융재산에서 금융채무를 뺀 순금융재산이 2,000만원 이하면 전액, 2,000만원 초과 1억원 이하면 20%, 1억원을 넘으면 2,000만원을 공제합니다(제22조). 예금·주식·보험금이 1억원을 넘는 집이라면 2,000만원이 사실상 상한입니다.</p>
+      <h3>5. 금융재산은 따로 공제 — 최대 2억원</h3>
+      <p>금융재산에서 금융채무를 뺀 순금융재산이 2,000만원 이하면 전액, 2,000만원을 넘으면 순금융재산의 20%와 2,000만원 중 큰 금액을 공제하고, 상한은 2억원입니다(제22조). 예를 들어 순금융재산 1억원이면 2,000만원, 10억원이면 2억원을 공제합니다.</p>
 
       <h3>6. 세율을 곱하고, 할증하고, 공제합니다</h3>
-      <p>과세표준에 10~50% 누진세율을 적용해 산출세액을 구합니다. 손자녀처럼 세대를 건너뛴 상속은 그 재산 비율만큼 30%(미성년 20억 초과 40%)를 더하고, 낸 증여세와 외국납부세액, 단기재상속세액을 빼며, 기한 내 신고하면 산출세액의 3%를 신고세액공제로 뺍니다. 산출세액이 50만원 미만이면 과세최저한으로 부과하지 않습니다.</p>
+      <p>과세표준에 10~50% 누진세율을 적용해 산출세액을 구합니다. 손자녀처럼 세대를 건너뛴 상속은 그 재산 비율만큼 30%(미성년 20억 초과 40%)를 더하고, 낸 증여세와 외국납부세액, 단기재상속세액을 빼며, 기한 내 신고하면 산출세액의 3%를 신고세액공제로 뺍니다. 과세표준이 50만원 미만이면 과세최저한으로 부과하지 않습니다.</p>
 
       <div class="table-wrap">
         <table class="summary-table">
@@ -494,7 +509,7 @@
         <p class="table-note">배우자가 있으면 10억원 이상이 공제되고, 없으면 5억원에서 멈춥니다. 같은 재산이라도 배우자 몫을 실제로 나누고 6개월 안에 신고했는지에 따라 세액이 3억원 가까이 달라집니다. 배우자가 전부 받는 단독 상속이면 법정상속분이 100%라 30억원까지 전액 공제되어 이 20억원 사례에서는 세금이 0원이 되지만, 그만큼 일괄공제 5억은 쓰지 못합니다.</p>
       </div>
 
-      <p class="source-note">근거: 상속세 및 증여세법(2026.1.2 시행) 제13조(사전증여 합산)·제14조(채무·공과금·장례비)·제18조(기초공제)·제19조(배우자공제)·제20조(그 밖의 인적공제)·제21조(일괄공제)·제22조(금융재산공제)·제23조의2(동거주택공제)·제26조(세율)·제27조(세대생략 할증)·제28조(증여세액공제)·제67조(신고기한)·제69조(신고세액공제)·제70조·제71조(분납·연부연납), 같은 법 시행령 제9조·제10조, 국세청 상속공제 안내, 국회 본회의 통과 상속세 및 증여세법 일부개정법률안(대안, 의안 2223416, 2026.12.2), 재정경제부 2026년 세제개편안(2026.8.3). 숫자는 2026년 12월 18일 확인 기준입니다.</p>
+      <p class="source-note">근거: 상속세 및 증여세법(2026.1.2 시행) 제13조(사전증여 합산)·제14조(채무·공과금·장례비)·제18조(기초공제)·제19조(배우자공제)·제20조(그 밖의 인적공제)·제21조(일괄공제)·제22조(금융재산공제)·제23조의2(동거주택공제)·제24조(공제 적용의 한도)·제25조(과세표준 및 과세최저한)·제26조(세율)·제27조(세대생략 할증)·제28조(증여세액공제)·제67조(신고기한)·제69조(신고세액공제)·제70조·제71조(분납·연부연납), 같은 법 시행령 제9조·제10조, 국세청 상속공제 안내, 국회 본회의 통과 상속세 및 증여세법 일부개정법률안(대안, 의안 2223416, 2026.12.2), 재정경제부 2026년 세제개편안(2026.8.3). 숫자는 2027년 1월 1일 확인 기준입니다.</p>
       <div class="source-links">
         <p>공식 문서 원문으로 확인하기 (2026-12-27 HTTP 200 확인)</p>
         <ul>
@@ -671,12 +686,24 @@
     return 0;
   }
 
-  /* 금융재산공제: 순금융재산 2,000만 이하 전액, 1억 이하 20%, 초과 2,000만 */
+  /* 금융재산공제(상증세법 제22조): 순금융재산 2,000만 이하 전액,
+     2,000만 초과 시 max(순금융재산×20%, 2,000만), 상한 2억 */
   function financeDeduction(net) {
     if (!(net > 0)) return 0;
     if (net <= 20000000) return net;
-    if (net <= 100000000) return net * 0.20;
-    return 20000000;
+    return Math.min(Math.max(net * 0.20, 20000000), 200000000);
+  }
+
+  function parseAges(raw) {
+    if (raw === null || raw === undefined) return null;
+    var parts = String(raw).split(/[^0-9]+/);
+    var ages = [];
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i] === '') continue;
+      var age = Number(parts[i]);
+      if (isFinite(age)) ages.push(age);
+    }
+    return ages.length ? ages : null;
   }
 
   /* 배우자 법정상속분: 1.5 / (자녀수 + 1.5) */
@@ -690,6 +717,7 @@
     var debt = Math.max(0, p.debt);
     var gift = Math.max(0, p.gift);
     var giftTaxPaid = Math.max(0, p.giftTaxPaid);
+    var giftDeduction = Math.max(0, p.priorGiftDeduction || 0);
 
     var afterDebt = Math.max(0, estate - debt);
     var taxableEstate = afterDebt + gift;   /* 상속세 과세가액 */
@@ -697,9 +725,23 @@
     var basic = 2 * EOK;
     var childrenDed = p.children * 50000000;
     var minorDed = 0;
-    if (p.minors > 0) {
+    var minorCount = 0;
+    var minorBasis = 'none';
+    if (p.minorAges && p.minorAges.length) {
+      /* 자녀별 나이(0~18세)를 넣으면 1명당 1,000만원 × (19 − 나이)를 따로 계산 */
+      for (var mi = 0; mi < p.minorAges.length; mi++) {
+        var age = Math.round(p.minorAges[mi]);
+        if (age >= 0 && age <= 18) {
+          minorDed += 10000000 * (19 - age);
+          minorCount += 1;
+        }
+      }
+      minorBasis = 'per_child_ages';
+    } else if (p.minors > 0) {
       var remain = Math.max(0, 19 - p.minorAge);
       minorDed = p.minors * 10000000 * remain;
+      minorCount = p.minors;
+      minorBasis = 'youngest_age_approximation';
     }
     var elderDed = p.elders * 50000000;
     var disabledDed = 0; /* 계산기에서는 제외 */
@@ -737,11 +779,20 @@
       spouseDed = Math.min(spouseDed, taxableEstate);
     }
 
-    var totalDed = Math.min(baseDed + finDed + houseDed + spouseDed, taxableEstate);
+    /* 상증세법 제24조 공제 적용의 한도: 과세가액 − (가산한 사전증여재산 − 그 증여의 증여재산공제).
+       상속세 과세가액이 5억원을 초과할 때만 적용합니다. */
+    var priorGiftAddedNet = Math.max(0, gift - giftDeduction);
+    var deductionCap = taxableEstate > 5 * EOK
+      ? Math.max(0, taxableEstate - priorGiftAddedNet)
+      : taxableEstate;
+    deductionCap = Math.min(deductionCap, taxableEstate);
+    var deductionRaw = baseDed + finDed + houseDed + spouseDed;
+    var totalDed = Math.min(deductionRaw, deductionCap);
     var taxBase = Math.max(0, taxableEstate - totalDed);
 
-    var gross = grossTax(taxBase);
-    if (gross < 500000) gross = 0;   /* 과세최저한 50만원 */
+    /* 상증세법 제25조 제2항: 과세표준이 50만원 미만이면 부과하지 않음 */
+    var belowTaxMinimum = taxBase < 500000;
+    var gross = belowTaxMinimum ? 0 : grossTax(taxBase);
 
     var surcharge = 0;
     if (p.skipGeneration && gross > 0) surcharge = gross * 0.30;
@@ -759,8 +810,11 @@
       afterDebt: afterDebt,
       taxableEstate: taxableEstate,
       basic: basic,
+      giftDeduction: giftDeduction,
       childrenDed: p.children * 50000000,
       minorDed: minorDed,
+      minorCount: minorCount,
+      minorBasis: minorBasis,
       elderDed: elderDed,
       personal: personal,
       baseDed: baseDed,
@@ -773,8 +827,11 @@
       spouseLimit: spouseLimit,
       spouseGot: spouseGot,
       spouseShare: p.hasSpouse ? spouseShare(p.children) : 0,
+      deductionCap: deductionCap,
+      deductionLimited: totalDed < deductionRaw,
       totalDed: totalDed,
       taxBase: taxBase,
+      belowTaxMinimum: belowTaxMinimum,
       gross: gross,
       surcharge: surcharge,
       giftCredit: giftCredit,
@@ -792,9 +849,11 @@
       gift: clamp(num(el('gift').value), 0, 1000000) * MAN,
       giftTaxPaid: clamp(num(el('gift-tax').value), 0, 500000) * MAN,
       finance: clamp(num(el('finance').value), 0, 1000000) * MAN,
+      priorGiftDeduction: clamp(num(el('prior-gift-ded').value), 0, 1000000) * MAN,
       children: Math.round(clamp(num(el('children').value), 0, 12)),
       minors: Math.round(clamp(num(el('minors').value), 0, 12)),
       minorAge: Math.round(clamp(num(el('minor-age').value), 0, 18)),
+      minorAges: parseAges(el('minor-ages').value),
       elders: Math.round(clamp(num(el('elders').value), 0, 6)),
       hasSpouse: el('has-spouse').checked,
       spouseGot: spouseGotRaw === '' ? 0 : clamp(num(spouseGotRaw), 0, 1000000) * MAN,
@@ -845,16 +904,18 @@
     t += row('총 상속재산가액', fmt(Math.round(r.estate / MAN)));
     if (r.debt > 0) t += row('채무·공과금·장례비 차감', '−' + fmt(Math.round(r.debt / MAN)));
     if (r.gift > 0) t += row('사전증여 재산 합산', '+' + fmt(Math.round(r.gift / MAN)));
+    if (r.giftDeduction > 0) t += row('사전증여 증여재산공제', '−' + fmt(Math.round(r.giftDeduction / MAN)));
     t += row('상속세 과세가액', fmt(Math.round(r.taxableEstate / MAN)), 'is-key');
     t += row('기초공제', fmt(r.basic / MAN));
     if (r.childrenDed > 0) t += row('자녀공제 (' + inp.children + '명)', fmt(r.childrenDed / MAN));
-    if (r.minorDed > 0) t += row('미성년자공제', fmt(Math.round(r.minorDed / MAN)));
+    if (r.minorDed > 0) t += row('미성년자공제' + (r.minorBasis === 'per_child_ages' ? ' (자녀별 나이 ' + r.minorCount + '명)' : ''), fmt(Math.round(r.minorDed / MAN)));
     if (r.elderDed > 0) t += row('연로자공제', fmt(r.elderDed / MAN));
     t += row('기초+인적공제 합계', fmt(Math.round(r.personal / MAN)));
     t += row('적용 기본공제 — ' + r.baseMode, fmt(r.baseDed / MAN));
     if (r.spouseDed > 0) t += row('배우자공제', fmt(Math.round(r.spouseDed / MAN)));
     if (r.finDed > 0) t += row('금융재산공제', fmt(Math.round(r.finDed / MAN)));
     if (r.houseDed > 0) t += row('동거주택공제', fmt(r.houseDed / MAN));
+    if (r.deductionLimited) t += row('공제 종합한도(제24조) — 과세가액 − 사전증여 순액', fmt(Math.round(r.deductionCap / MAN)));
     t += row('상속공제 합계', fmt(Math.round(r.totalDed / MAN)), 'is-total');
     t += row('과세표준', fmt(Math.round(r.taxBase / MAN)), 'is-key');
     t += row('산출세액', fmt(Math.round(r.gross / MAN)));
@@ -877,6 +938,9 @@
     } else {
       notes.push('배우자가 없으면 공제는 일괄공제 5억원에서 멈춥니다. 배우자 지분을 나누지 않으면 같은 재산이라도 세금이 크게 늘어납니다.');
     }
+    if (r.deductionLimited) notes.push('상속세 과세가액이 5억원을 넘어 공제 종합한도(상증세법 제24조)가 적용되었습니다. 가산한 사전증여재산에서 그 증여의 증여재산공제를 뺀 금액을 과세가액에서 뺀 금액까지만 공제됩니다.');
+    if (r.minorBasis === 'youngest_age_approximation' && inp.minors > 0) notes.push('미성년자공제는 가장 어린 자녀의 나이를 기준으로 단순 계산했습니다. 자녀마다 나이가 다르면 "미성년 자녀 나이" 칸에 쉼표로 나이를 모두 넣어 주세요(1명당 1,000만원 × (19 − 나이)).');
+    if (r.belowTaxMinimum && r.taxBase > 0) notes.push('과세표준이 50만원 미만이라 과세최저한(상증세법 제25조 제2항)으로 상속세를 부과하지 않습니다.');
     if (r.taxBase <= 0) notes.push('과세표준이 0원이라 상속세가 나오지 않습니다. 다만 상속재산이 공제선을 넘지 않아도 신고 의무가 있는 경우가 있고, 취득세·등기 비용은 별도입니다.');
     notes.push('재산 평가는 시가(감정가·매매사례가·보충적 평가)가 기준입니다. 이 계산기는 입력한 가액을 그대로 씁니다.');
     el('it-note').textContent = notes.join(' ');
@@ -890,8 +954,9 @@
     for (var i = 0; i < sizes.length; i++) {
       var p = {
         estate: sizes[i] * EOK, debt: inp.debt, gift: inp.gift, giftTaxPaid: inp.giftTaxPaid,
-        finance: Math.min(inp.finance, sizes[i] * EOK), children: inp.children, minors: inp.minors,
-        minorAge: inp.minorAge, elders: inp.elders, hasSpouse: inp.hasSpouse,
+        finance: Math.min(inp.finance, sizes[i] * EOK), priorGiftDeduction: inp.priorGiftDeduction,
+        children: inp.children, minors: inp.minors, minorAge: inp.minorAge, minorAges: inp.minorAges,
+        elders: inp.elders, hasSpouse: inp.hasSpouse,
         spouseGot: inp.spouseGot, house: inp.house, skipGeneration: inp.skipGeneration
       };
       var r = compute(p);
