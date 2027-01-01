@@ -212,8 +212,10 @@ s26 = salary_render("2026", "5000", "20")
 s27 = salary_render("2027", "5000", "20")
 # 2027-01-01: 보험료 특별소득공제 vs 표준세액공제 자동 선택 수정 반영 (보험료 공제가 유리한 구간은 월 실수령액이 늘어남)
 check("salary 2026 연봉 5,000만 월 실수령 3,553,723원", s26["hero"], "3,553,723원")
-check("salary 2027 연봉 5,000만 월 실수령 3,544,538원", s27["hero"], "3,544,538원")
-check("salary 5,000만 2026→2027 감소 9,185원", won_int(s26["hero"]) - won_int(s27["hero"]), 9185)
+check("salary 2027 연봉 5,000만 월 실수령 3,541,226원", s27["hero"], "3,541,226원")
+check("salary 5,000만 2026→2027 감소 12,497원", won_int(s26["hero"]) - won_int(s27["hero"]), 12497)
+check("salary 2027 5,000만 고용보험 라벨 1.0%", "고용보험 (1.0%)" in s27["monthly"] and "-39,667원" in s27["monthly"])
+check("salary 2027 rate-body 고용보험 1.0%", "1.0%" in s27["ratebody"] and "0.9%" not in s27["ratebody"])
 check("salary 2027 5,000만 장기요양 라벨 13.90%", "장기요양보험 (건보료의 13.90%)" in s27["monthly"])
 check("salary 2027 rate-body 13.90%", "건보료의 13.90%" in s27["ratebody"])
 check("salary 2027 rate-note 13.90%", "13.90%" in s27["ratenote"] and "2026년 수준" not in s27["ratenote"])
@@ -222,15 +224,15 @@ check("salary 2026 장기요양 라벨 13.14%", "장기요양보험 (건보료�
 s30_26 = salary_render("2026", "3000", "20")
 s30_27 = salary_render("2027", "3000", "20")
 check("salary 2026 3,000만 2,245,111원", s30_26["hero"], "2,245,111원")
-check("salary 2027 3,000만 2,239,159원", s30_27["hero"], "2,239,159원")
+check("salary 2027 3,000만 2,236,859원", s30_27["hero"], "2,236,859원")
 s70_26 = salary_render("2026", "7000", "20")
 s70_27 = salary_render("2027", "7000", "20")
 check("salary 2026 7,000만 4,823,906원", s70_26["hero"], "4,823,906원")
-check("salary 2027 7,000만 4,810,862원", s70_27["hero"], "4,810,862원")
+check("salary 2027 7,000만 4,806,158원", s70_27["hero"], "4,806,158원")
 s100_26 = salary_render("2026", "10000", "20")
 s100_27 = salary_render("2027", "10000", "20")
 check("salary 2026 1억 6,587,086원", s100_26["hero"], "6,587,086원")
-check("salary 2027 1억 6,573,325원", s100_27["hero"], "6,573,325원")
+check("salary 2027 1억 6,567,339원", s100_27["hero"], "6,567,339원")
 
 # 비과세 식대 0·보수월액 400만: 장기요양 2026 18,895원 → 2027 19,988원 (+1,093원)
 s400_26 = salary_render("2026", "4800", "0")
@@ -240,7 +242,9 @@ check("salary 400만 보수월액 장기요양 2027 19,988원", "-19,988원" in 
 check("salary 400만 장기요양 차이 1,093원", 19988 - 18895, 1093)
 check("salary 400만 국민연금 2026 190,000 / 2027 200,000",
       "-190,000원" in s400_26["monthly"] and "-200,000원" in s400_27["monthly"])
-check("salary 400만 세후 차이 9,263원", won_int(s400_26["hero"]) - won_int(s400_27["hero"]), 9263)
+check("salary 400만 세후 차이 12,603원", won_int(s400_26["hero"]) - won_int(s400_27["hero"]), 12603)
+check("salary 400만 고용보험 2026 36,000 / 2027 40,000",
+      "-36,000원" in s400_26["monthly"] and "-40,000원" in s400_27["monthly"])
 
 # health-insurance-fee와 요율 일치 확인
 HI_PATH = JEOLSE / "health-insurance-fee" / "index.html"
